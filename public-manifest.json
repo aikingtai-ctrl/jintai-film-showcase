@@ -3,9 +3,10 @@
   "repository": "aikingtai-ctrl/jintai-film-showcase",
   "releaseTag": "media-v1",
   "projects": [
+    "kingtai-shape-of-compute-134s",
     "qiliguli-holographic-logo-v5-10s",
-    "wdd-cowboy-stage-dance-152s",
-    "wdd-livehouse-yueding-v2-29s",
+    "wdd-cowboy-stage-dance-v2-152s",
+    "wdd-livehouse-yueding-v3-29s",
     "dongbei-myth-four-skits-v5-60s",
     "wdd-guozhuang-hualiu-v2-22s",
     "wdd-umbrella-fashion-swap-11s",
@@ -98,6 +99,56 @@
   ],
   "images": [
     {
+      "projectId": "kingtai-shape-of-compute-134s",
+      "path": "projects/kingtai-shape-of-compute-134s/media/img-8a0fcd5b02cd8693ff5c.jpg",
+      "bytes": 6834
+    },
+    {
+      "projectId": "kingtai-shape-of-compute-134s",
+      "path": "projects/kingtai-shape-of-compute-134s/media/img-084d7ce34bf8f2f08a61.png",
+      "bytes": 838536
+    },
+    {
+      "projectId": "kingtai-shape-of-compute-134s",
+      "path": "projects/kingtai-shape-of-compute-134s/media/img-c8dbb5a5563ec8f96de5.png",
+      "bytes": 709524
+    },
+    {
+      "projectId": "kingtai-shape-of-compute-134s",
+      "path": "projects/kingtai-shape-of-compute-134s/media/img-20176cc2d8b58b732131.jpg",
+      "bytes": 5184
+    },
+    {
+      "projectId": "kingtai-shape-of-compute-134s",
+      "path": "projects/kingtai-shape-of-compute-134s/media/img-748cf6ae74c8bf590c64.jpg",
+      "bytes": 7005
+    },
+    {
+      "projectId": "kingtai-shape-of-compute-134s",
+      "path": "projects/kingtai-shape-of-compute-134s/media/img-b34d4a2cea382cefe58a.jpg",
+      "bytes": 7364
+    },
+    {
+      "projectId": "kingtai-shape-of-compute-134s",
+      "path": "projects/kingtai-shape-of-compute-134s/media/img-d73fcf100d3bd3f26cc9.jpg",
+      "bytes": 6115
+    },
+    {
+      "projectId": "kingtai-shape-of-compute-134s",
+      "path": "projects/kingtai-shape-of-compute-134s/media/img-0a7ce8b4713638fcb55a.jpg",
+      "bytes": 7564
+    },
+    {
+      "projectId": "kingtai-shape-of-compute-134s",
+      "path": "projects/kingtai-shape-of-compute-134s/media/img-2c5cd7a2423db5d09190.jpg",
+      "bytes": 6774
+    },
+    {
+      "projectId": "kingtai-shape-of-compute-134s",
+      "path": "projects/kingtai-shape-of-compute-134s/media/img-bb3ff890f0dfbc2c99ab.jpg",
+      "bytes": 5583
+    },
+    {
       "projectId": "qiliguli-holographic-logo-v5-10s",
       "path": "projects/qiliguli-holographic-logo-v5-10s/media/img-ea2da1db0f4c06fc53fd.jpg",
       "bytes": 17652
@@ -108,154 +159,154 @@
       "bytes": 17652
     },
     {
-      "projectId": "wdd-cowboy-stage-dance-152s",
-      "path": "projects/wdd-cowboy-stage-dance-152s/media/img-415ac056129b799e7bc8.jpg",
-      "bytes": 38455
+      "projectId": "wdd-cowboy-stage-dance-v2-152s",
+      "path": "projects/wdd-cowboy-stage-dance-v2-152s/media/img-7acdd6d2999ff937b72e.jpg",
+      "bytes": 37709
     },
     {
-      "projectId": "wdd-cowboy-stage-dance-152s",
-      "path": "projects/wdd-cowboy-stage-dance-152s/media/img-320a5b2c71e5a701b7cd.jpg",
-      "bytes": 839355
+      "projectId": "wdd-cowboy-stage-dance-v2-152s",
+      "path": "projects/wdd-cowboy-stage-dance-v2-152s/media/img-5201881bbc0f8b2c9d9a.jpg",
+      "bytes": 812994
     },
     {
-      "projectId": "wdd-cowboy-stage-dance-152s",
-      "path": "projects/wdd-cowboy-stage-dance-152s/media/img-0f3bb3d25726a072ea91.jpg",
-      "bytes": 347740
+      "projectId": "wdd-cowboy-stage-dance-v2-152s",
+      "path": "projects/wdd-cowboy-stage-dance-v2-152s/media/img-cf2707f625c308d1e2cf.jpg",
+      "bytes": 564162
     },
     {
-      "projectId": "wdd-cowboy-stage-dance-152s",
-      "path": "projects/wdd-cowboy-stage-dance-152s/media/img-a5ee4c5f3c7cf5775b41.jpg",
-      "bytes": 37042
+      "projectId": "wdd-cowboy-stage-dance-v2-152s",
+      "path": "projects/wdd-cowboy-stage-dance-v2-152s/media/img-7f6e85f3daf79e85f8c1.jpg",
+      "bytes": 36446
     },
     {
-      "projectId": "wdd-cowboy-stage-dance-152s",
-      "path": "projects/wdd-cowboy-stage-dance-152s/media/img-ea537d2858d81407e999.jpg",
-      "bytes": 36408
+      "projectId": "wdd-cowboy-stage-dance-v2-152s",
+      "path": "projects/wdd-cowboy-stage-dance-v2-152s/media/img-773c457e19af69e46c25.jpg",
+      "bytes": 37762
     },
     {
-      "projectId": "wdd-cowboy-stage-dance-152s",
-      "path": "projects/wdd-cowboy-stage-dance-152s/media/img-76587f01f18cc2da0fb4.jpg",
-      "bytes": 32190
+      "projectId": "wdd-cowboy-stage-dance-v2-152s",
+      "path": "projects/wdd-cowboy-stage-dance-v2-152s/media/img-5b2dd0ebc60f56f9dd38.jpg",
+      "bytes": 30871
     },
     {
-      "projectId": "wdd-cowboy-stage-dance-152s",
-      "path": "projects/wdd-cowboy-stage-dance-152s/media/img-65cb599da60b16734b44.jpg",
-      "bytes": 29582
+      "projectId": "wdd-cowboy-stage-dance-v2-152s",
+      "path": "projects/wdd-cowboy-stage-dance-v2-152s/media/img-8d4a31746755a692af55.jpg",
+      "bytes": 26973
     },
     {
-      "projectId": "wdd-cowboy-stage-dance-152s",
-      "path": "projects/wdd-cowboy-stage-dance-152s/media/img-2f3e05d28f3bf28b1daa.jpg",
-      "bytes": 27674
+      "projectId": "wdd-cowboy-stage-dance-v2-152s",
+      "path": "projects/wdd-cowboy-stage-dance-v2-152s/media/img-94b6ab110c65d99f2173.jpg",
+      "bytes": 26879
     },
     {
-      "projectId": "wdd-cowboy-stage-dance-152s",
-      "path": "projects/wdd-cowboy-stage-dance-152s/media/img-c0883742a3db8b8ad9c7.jpg",
-      "bytes": 27596
+      "projectId": "wdd-cowboy-stage-dance-v2-152s",
+      "path": "projects/wdd-cowboy-stage-dance-v2-152s/media/img-f3cf019011894334a257.jpg",
+      "bytes": 25351
     },
     {
-      "projectId": "wdd-cowboy-stage-dance-152s",
-      "path": "projects/wdd-cowboy-stage-dance-152s/media/img-7c8b5424151a0cc9d83e.jpg",
-      "bytes": 30399
+      "projectId": "wdd-cowboy-stage-dance-v2-152s",
+      "path": "projects/wdd-cowboy-stage-dance-v2-152s/media/img-66a311056aab406e23f6.jpg",
+      "bytes": 29518
     },
     {
-      "projectId": "wdd-cowboy-stage-dance-152s",
-      "path": "projects/wdd-cowboy-stage-dance-152s/media/img-8cde8cbdfa2d05525040.jpg",
-      "bytes": 27032
+      "projectId": "wdd-cowboy-stage-dance-v2-152s",
+      "path": "projects/wdd-cowboy-stage-dance-v2-152s/media/img-2226b2a1ca52af2d0655.jpg",
+      "bytes": 26062
     },
     {
-      "projectId": "wdd-cowboy-stage-dance-152s",
-      "path": "projects/wdd-cowboy-stage-dance-152s/media/img-4a0b7c69d92b7c2e3234.jpg",
-      "bytes": 27526
+      "projectId": "wdd-cowboy-stage-dance-v2-152s",
+      "path": "projects/wdd-cowboy-stage-dance-v2-152s/media/img-81172916342e0184a287.jpg",
+      "bytes": 26574
     },
     {
-      "projectId": "wdd-cowboy-stage-dance-152s",
-      "path": "projects/wdd-cowboy-stage-dance-152s/media/img-70a5d6472738d50de5b3.jpg",
-      "bytes": 29919
+      "projectId": "wdd-cowboy-stage-dance-v2-152s",
+      "path": "projects/wdd-cowboy-stage-dance-v2-152s/media/img-f9dd88e9a7ec98f8e79d.jpg",
+      "bytes": 33441
     },
     {
-      "projectId": "wdd-cowboy-stage-dance-152s",
-      "path": "projects/wdd-cowboy-stage-dance-152s/media/img-356ad4b8e45e89d44318.jpg",
-      "bytes": 34452
+      "projectId": "wdd-cowboy-stage-dance-v2-152s",
+      "path": "projects/wdd-cowboy-stage-dance-v2-152s/media/img-a9973b2bf3d240008a4a.jpg",
+      "bytes": 34815
     },
     {
-      "projectId": "wdd-cowboy-stage-dance-152s",
-      "path": "projects/wdd-cowboy-stage-dance-152s/media/img-caad3220e525a719f2e2.jpg",
-      "bytes": 24959
+      "projectId": "wdd-cowboy-stage-dance-v2-152s",
+      "path": "projects/wdd-cowboy-stage-dance-v2-152s/media/img-f5c210e814805371173d.jpg",
+      "bytes": 24356
     },
     {
-      "projectId": "wdd-cowboy-stage-dance-152s",
-      "path": "projects/wdd-cowboy-stage-dance-152s/media/img-2fd513b0f2b401fae004.jpg",
-      "bytes": 29856
+      "projectId": "wdd-cowboy-stage-dance-v2-152s",
+      "path": "projects/wdd-cowboy-stage-dance-v2-152s/media/img-e8964650affc7b0ed5a2.jpg",
+      "bytes": 29322
     },
     {
-      "projectId": "wdd-cowboy-stage-dance-152s",
-      "path": "projects/wdd-cowboy-stage-dance-152s/media/img-bf5676a3d28bee34060b.jpg",
-      "bytes": 26716
+      "projectId": "wdd-cowboy-stage-dance-v2-152s",
+      "path": "projects/wdd-cowboy-stage-dance-v2-152s/media/img-50097549c7c90793b2cc.jpg",
+      "bytes": 25739
     },
     {
-      "projectId": "wdd-cowboy-stage-dance-152s",
-      "path": "projects/wdd-cowboy-stage-dance-152s/media/img-f1ab11f9f9572f10757e.jpg",
-      "bytes": 29987
+      "projectId": "wdd-cowboy-stage-dance-v2-152s",
+      "path": "projects/wdd-cowboy-stage-dance-v2-152s/media/img-00a7e75f833c920c0f01.jpg",
+      "bytes": 29520
     },
     {
-      "projectId": "wdd-livehouse-yueding-v2-29s",
-      "path": "projects/wdd-livehouse-yueding-v2-29s/media/img-307cdf809885010c588b.jpg",
-      "bytes": 23786
+      "projectId": "wdd-livehouse-yueding-v3-29s",
+      "path": "projects/wdd-livehouse-yueding-v3-29s/media/img-88e10386e41304d53f4d.jpg",
+      "bytes": 23446
     },
     {
-      "projectId": "wdd-livehouse-yueding-v2-29s",
-      "path": "projects/wdd-livehouse-yueding-v2-29s/media/img-095f971a37dcb9543f30.jpg",
-      "bytes": 758678
+      "projectId": "wdd-livehouse-yueding-v3-29s",
+      "path": "projects/wdd-livehouse-yueding-v3-29s/media/img-dc1850e434ac74102f01.jpg",
+      "bytes": 747831
     },
     {
-      "projectId": "wdd-livehouse-yueding-v2-29s",
-      "path": "projects/wdd-livehouse-yueding-v2-29s/media/img-281393c736ffbf9ff8c9.jpg",
-      "bytes": 364640
+      "projectId": "wdd-livehouse-yueding-v3-29s",
+      "path": "projects/wdd-livehouse-yueding-v3-29s/media/img-39b63bd18f5d8e2fbf2d.jpg",
+      "bytes": 231074
     },
     {
-      "projectId": "wdd-livehouse-yueding-v2-29s",
-      "path": "projects/wdd-livehouse-yueding-v2-29s/media/img-5c846914758c4428ed29.jpg",
-      "bytes": 29812
+      "projectId": "wdd-livehouse-yueding-v3-29s",
+      "path": "projects/wdd-livehouse-yueding-v3-29s/media/img-2221361e2ac35af97db8.jpg",
+      "bytes": 29668
     },
     {
-      "projectId": "wdd-livehouse-yueding-v2-29s",
-      "path": "projects/wdd-livehouse-yueding-v2-29s/media/img-d165bba9bd8ecc67b7b9.jpg",
-      "bytes": 25278
+      "projectId": "wdd-livehouse-yueding-v3-29s",
+      "path": "projects/wdd-livehouse-yueding-v3-29s/media/img-e3ec735fe04b8c92f6ac.jpg",
+      "bytes": 25140
     },
     {
-      "projectId": "wdd-livehouse-yueding-v2-29s",
-      "path": "projects/wdd-livehouse-yueding-v2-29s/media/img-9876a3fe07017ef96864.jpg",
-      "bytes": 30348
+      "projectId": "wdd-livehouse-yueding-v3-29s",
+      "path": "projects/wdd-livehouse-yueding-v3-29s/media/img-27a81758b4ece6e15553.jpg",
+      "bytes": 30326
     },
     {
-      "projectId": "wdd-livehouse-yueding-v2-29s",
-      "path": "projects/wdd-livehouse-yueding-v2-29s/media/img-1361130ca8d1fdbde8c2.jpg",
-      "bytes": 29736
+      "projectId": "wdd-livehouse-yueding-v3-29s",
+      "path": "projects/wdd-livehouse-yueding-v3-29s/media/img-114a8a65db66117006da.jpg",
+      "bytes": 29198
     },
     {
-      "projectId": "wdd-livehouse-yueding-v2-29s",
-      "path": "projects/wdd-livehouse-yueding-v2-29s/media/img-9ef060d528110bd63810.jpg",
-      "bytes": 26757
+      "projectId": "wdd-livehouse-yueding-v3-29s",
+      "path": "projects/wdd-livehouse-yueding-v3-29s/media/img-b63429e81e37a6003655.jpg",
+      "bytes": 26707
     },
     {
-      "projectId": "wdd-livehouse-yueding-v2-29s",
-      "path": "projects/wdd-livehouse-yueding-v2-29s/media/img-a7e37f4f821583e2ec43.jpg",
-      "bytes": 31751
+      "projectId": "wdd-livehouse-yueding-v3-29s",
+      "path": "projects/wdd-livehouse-yueding-v3-29s/media/img-43555d4d16cb6a3bd22e.jpg",
+      "bytes": 31052
     },
     {
-      "projectId": "wdd-livehouse-yueding-v2-29s",
-      "path": "projects/wdd-livehouse-yueding-v2-29s/media/img-08dd7c0c746710932437.jpg",
-      "bytes": 32406
+      "projectId": "wdd-livehouse-yueding-v3-29s",
+      "path": "projects/wdd-livehouse-yueding-v3-29s/media/img-efeceb451c325a5fb6a9.jpg",
+      "bytes": 31691
     },
     {
-      "projectId": "wdd-livehouse-yueding-v2-29s",
-      "path": "projects/wdd-livehouse-yueding-v2-29s/media/img-9f6c0f7112cfcb8685f2.jpg",
-      "bytes": 30209
+      "projectId": "wdd-livehouse-yueding-v3-29s",
+      "path": "projects/wdd-livehouse-yueding-v3-29s/media/img-7beeb69be8c55c7c07c9.jpg",
+      "bytes": 29529
     },
     {
-      "projectId": "wdd-livehouse-yueding-v2-29s",
-      "path": "projects/wdd-livehouse-yueding-v2-29s/media/img-122bd3b41a02a81e0a4e.jpg",
-      "bytes": 26759
+      "projectId": "wdd-livehouse-yueding-v3-29s",
+      "path": "projects/wdd-livehouse-yueding-v3-29s/media/img-f3f877b62afb496755ab.jpg",
+      "bytes": 26599
     },
     {
       "projectId": "dongbei-myth-four-skits-v5-60s",
@@ -6085,22 +6136,28 @@
   ],
   "media": [
     {
+      "projectId": "kingtai-shape-of-compute-134s",
+      "assetName": "kingtai-shape-of-compute-134s--793a05c3d22fc01b81f0.mp4",
+      "bytes": 18635374,
+      "url": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-shape-of-compute-134s--793a05c3d22fc01b81f0.mp4"
+    },
+    {
       "projectId": "qiliguli-holographic-logo-v5-10s",
       "assetName": "qiliguli-holographic-logo-v5-10s--cd4c28e241dbee5150be.mp4",
       "bytes": 3200306,
       "url": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/qiliguli-holographic-logo-v5-10s--cd4c28e241dbee5150be.mp4"
     },
     {
-      "projectId": "wdd-cowboy-stage-dance-152s",
-      "assetName": "wdd-cowboy-stage-dance-152s--27f6e4ac0bdf80a7a5ae.mp4",
-      "bytes": 488395217,
-      "url": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/wdd-cowboy-stage-dance-152s--27f6e4ac0bdf80a7a5ae.mp4"
+      "projectId": "wdd-cowboy-stage-dance-v2-152s",
+      "assetName": "wdd-cowboy-stage-dance-v2-152s--42bb0dffeb58d31819d3.mp4",
+      "bytes": 480246089,
+      "url": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/wdd-cowboy-stage-dance-v2-152s--42bb0dffeb58d31819d3.mp4"
     },
     {
-      "projectId": "wdd-livehouse-yueding-v2-29s",
-      "assetName": "wdd-livehouse-yueding-v2-29s--9f702a24326d8c412d81.mp4",
-      "bytes": 26494432,
-      "url": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/wdd-livehouse-yueding-v2-29s--9f702a24326d8c412d81.mp4"
+      "projectId": "wdd-livehouse-yueding-v3-29s",
+      "assetName": "wdd-livehouse-yueding-v3-29s--8955c90734237d650813.mp4",
+      "bytes": 26921315,
+      "url": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/wdd-livehouse-yueding-v3-29s--8955c90734237d650813.mp4"
     },
     {
       "projectId": "dongbei-myth-four-skits-v5-60s",

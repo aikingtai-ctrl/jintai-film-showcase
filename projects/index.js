@@ -1,7 +1,8 @@
 window.SHOWCASE_INDEX = [
+  "kingtai-shape-of-compute-134s",
   "qiliguli-holographic-logo-v5-10s",
-  "wdd-cowboy-stage-dance-152s",
-  "wdd-livehouse-yueding-v2-29s",
+  "wdd-cowboy-stage-dance-v2-152s",
+  "wdd-livehouse-yueding-v3-29s",
   "dongbei-myth-four-skits-v5-60s",
   "wdd-guozhuang-hualiu-v2-22s",
   "wdd-umbrella-fashion-swap-11s",
