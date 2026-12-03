@@ -1,4 +1,10 @@
 window.SHOWCASE_INDEX = [
+  "tailored-in-light-180s",
+  "last-ferry-rainy-night-60s",
+  "combat-hongkong-wooden-gallery-5s",
+  "combat-xianxia-moonlit-bridge-5s",
+  "combat-modern-parking-garage-5s",
+  "combat-fantasy-dharma-clash-5s",
   "kingtai-shape-of-compute-134s",
   "qiliguli-holographic-logo-v5-10s",
   "wdd-cowboy-stage-dance-v2-152s",
