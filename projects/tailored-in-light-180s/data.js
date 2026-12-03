@@ -43,7 +43,7 @@ window.registerProject({
     {
       "stage": "成片与验收",
       "tool": "MiniMax H3 SelfLift + ACE-Step 1.5 XL",
-      "note": "母带终版 终版；QA 图卡和本地来源账本已归档。"
+      "note": "母带终版；QA 图卡和本地来源账本已归档。"
     }
   ],
   "props": [
@@ -51,13 +51,13 @@ window.registerProject({
       "id": "QA01",
       "name": "qc_final_12frame_filmstrip",
       "image": "media/img-889aafc031070f0a809a.webp",
-      "desc": "母带终版 终版验收图卡；来源与哈希见本地账本。"
+      "desc": "母带终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA02",
       "name": "qc_all_18shots_heads_1to1",
       "image": "media/img-80dc7e4c0fc5b0c88762.webp",
-      "desc": "母带终版 终版验收图卡；来源与哈希见本地账本。"
+      "desc": "母带终版验收图卡；来源与哈希见本地账本。"
     }
   ],
   "shots": [

@@ -43,7 +43,7 @@ window.registerProject({
     {
       "stage": "成片与验收",
       "tool": "MiniMax H3 FeiHou v8 + ACE-Step 1.5 XL",
-      "note": "终版 终版；QA 图卡和本地来源账本已归档。"
+      "note": "终版；QA 图卡和本地来源账本已归档。"
     }
   ],
   "props": [
@@ -51,19 +51,19 @@ window.registerProject({
       "id": "QA01",
       "name": "final_master_10frames",
       "image": "media/img-8f7cdc709650b5639653.png",
-      "desc": "终版 终版验收图卡；来源与哈希见本地账本。"
+      "desc": "终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA02",
       "name": "qc_shots_01_05",
       "image": "media/img-0a6c869987674eaacc40.webp",
-      "desc": "终版 终版验收图卡；来源与哈希见本地账本。"
+      "desc": "终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA03",
       "name": "qc_shots_06_10",
       "image": "media/img-a353dc6400521fedd38d.webp",
-      "desc": "终版 终版验收图卡；来源与哈希见本地账本。"
+      "desc": "终版验收图卡；来源与哈希见本地账本。"
     }
   ],
   "shots": [
@@ -86,7 +86,8 @@ window.registerProject({
           "label": "final_master_10frames",
           "src": "media/img-8f7cdc709650b5639653.png"
         }
-      ]
+      ],
+      "dialogueText": "时间到了，我们该走了。"
     },
     {
       "id": "S02",
@@ -107,7 +108,8 @@ window.registerProject({
           "label": "final_master_10frames",
           "src": "media/img-8f7cdc709650b5639653.png"
         }
-      ]
+      ],
+      "dialogueText": ""
     },
     {
       "id": "S03",
@@ -128,7 +130,8 @@ window.registerProject({
           "label": "final_master_10frames",
           "src": "media/img-8f7cdc709650b5639653.png"
         }
-      ]
+      ],
+      "dialogueText": "他们比预计快了十分钟。"
     },
     {
       "id": "S04",
@@ -149,7 +152,8 @@ window.registerProject({
           "label": "final_master_10frames",
           "src": "media/img-8f7cdc709650b5639653.png"
         }
-      ]
+      ],
+      "dialogueText": ""
     },
     {
       "id": "S05",
@@ -170,7 +174,8 @@ window.registerProject({
           "label": "final_master_10frames",
           "src": "media/img-8f7cdc709650b5639653.png"
         }
-      ]
+      ],
+      "dialogueText": ""
     },
     {
       "id": "S06",
@@ -191,7 +196,8 @@ window.registerProject({
           "label": "final_master_10frames",
           "src": "media/img-8f7cdc709650b5639653.png"
         }
-      ]
+      ],
+      "dialogueText": "东西在我手里，码头见。"
     },
     {
       "id": "S07",
@@ -212,7 +218,8 @@ window.registerProject({
           "label": "final_master_10frames",
           "src": "media/img-8f7cdc709650b5639653.png"
         }
-      ]
+      ],
+      "dialogueText": ""
     },
     {
       "id": "S08",
@@ -233,7 +240,8 @@ window.registerProject({
           "label": "final_master_10frames",
           "src": "media/img-8f7cdc709650b5639653.png"
         }
-      ]
+      ],
+      "dialogueText": ""
     },
     {
       "id": "S09",
@@ -254,7 +262,8 @@ window.registerProject({
           "label": "final_master_10frames",
           "src": "media/img-8f7cdc709650b5639653.png"
         }
-      ]
+      ],
+      "dialogueText": "记住，天亮之前别回头。"
     },
     {
       "id": "S10",
@@ -275,7 +284,8 @@ window.registerProject({
           "label": "final_master_10frames",
           "src": "media/img-8f7cdc709650b5639653.png"
         }
-      ]
+      ],
+      "dialogueText": ""
     }
   ],
   "generation": {
