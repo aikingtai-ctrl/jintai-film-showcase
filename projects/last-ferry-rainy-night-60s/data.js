@@ -310,7 +310,7 @@ window.registerProject({
     {
       "name": "雨夜最后一班渡轮_60秒_FeiHou_v8_成片.mp4",
       "src": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/last-ferry-rainy-night-60s--839a1199beeee9694f87.mp4",
-      "note": "终版 终版 · 60.000s"
+      "note": "终版 · 60.000s"
     }
   ]
 });

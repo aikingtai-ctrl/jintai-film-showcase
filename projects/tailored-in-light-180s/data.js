@@ -462,7 +462,7 @@ window.registerProject({
     {
       "name": "光阴剪裁_TAILORED_IN_LIGHT_3分钟高定胶片时尚电影_1080p24_母带版.mp4",
       "src": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tailored-in-light-180s--12209183f9129a9b5849.mp4",
-      "note": "母带终版 终版 · 180.000s"
+      "note": "母带终版 · 180.000s"
     }
   ]
 });
