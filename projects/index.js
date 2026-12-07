@@ -1,4 +1,5 @@
 window.SHOWCASE_INDEX = [
+  "kingtai-ai-day-45s",
   "tailored-in-light-180s",
   "last-ferry-rainy-night-60s",
   "combat-hongkong-wooden-gallery-5s",

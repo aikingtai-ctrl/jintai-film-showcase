@@ -3,6 +3,7 @@
   "repository": "aikingtai-ctrl/jintai-film-showcase",
   "releaseTag": "media-v1",
   "projects": [
+    "kingtai-ai-day-45s",
     "tailored-in-light-180s",
     "last-ferry-rainy-night-60s",
     "combat-hongkong-wooden-gallery-5s",
@@ -104,6 +105,66 @@
     "demo-night-keeper"
   ],
   "images": [
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "path": "projects/kingtai-ai-day-45s/media/img-cba010b04315467ab162.jpg",
+      "bytes": 57857
+    },
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "path": "projects/kingtai-ai-day-45s/media/img-a6395f8585c45dd2c1fc.jpg",
+      "bytes": 884479
+    },
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "path": "projects/kingtai-ai-day-45s/media/img-c86268cba57b81f363c8.jpg",
+      "bytes": 1078240
+    },
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "path": "projects/kingtai-ai-day-45s/media/img-e067a670fa73daf07a5b.jpg",
+      "bytes": 56444
+    },
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "path": "projects/kingtai-ai-day-45s/media/img-0f69b963e6aebda9226d.jpg",
+      "bytes": 34057
+    },
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "path": "projects/kingtai-ai-day-45s/media/img-720684c760c2c07f83fb.jpg",
+      "bytes": 60928
+    },
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "path": "projects/kingtai-ai-day-45s/media/img-197dcc473b5b54e8d0f4.jpg",
+      "bytes": 27075
+    },
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "path": "projects/kingtai-ai-day-45s/media/img-d0af81a4c590dfbc5a4d.jpg",
+      "bytes": 62933
+    },
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "path": "projects/kingtai-ai-day-45s/media/img-f7d48b69bdb5a84a7861.jpg",
+      "bytes": 40633
+    },
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "path": "projects/kingtai-ai-day-45s/media/img-05aae06d671195528385.jpg",
+      "bytes": 61076
+    },
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "path": "projects/kingtai-ai-day-45s/media/img-c9c56f1cb9828e92dadf.jpg",
+      "bytes": 57578
+    },
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "path": "projects/kingtai-ai-day-45s/media/img-57f193cb143d37bab04b.jpg",
+      "bytes": 41613
+    },
     {
       "projectId": "tailored-in-light-180s",
       "path": "projects/tailored-in-light-180s/media/img-e3655fa895ae0b1172e6.jpg",
@@ -6376,6 +6437,66 @@
     }
   ],
   "media": [
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "assetName": "kingtai-ai-day-45s--897182a1d104b08a4d7e.mp4",
+      "bytes": 20772323,
+      "url": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-ai-day-45s--897182a1d104b08a4d7e.mp4"
+    },
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "assetName": "kingtai-ai-day-45s--75536ef4013355e5e932.mp4",
+      "bytes": 3727640,
+      "url": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-ai-day-45s--75536ef4013355e5e932.mp4"
+    },
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "assetName": "kingtai-ai-day-45s--eaf8363383dcf6c00e0e.mp4",
+      "bytes": 510839,
+      "url": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-ai-day-45s--eaf8363383dcf6c00e0e.mp4"
+    },
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "assetName": "kingtai-ai-day-45s--824a26011e5691f2eb47.mp4",
+      "bytes": 3991064,
+      "url": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-ai-day-45s--824a26011e5691f2eb47.mp4"
+    },
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "assetName": "kingtai-ai-day-45s--542744970413374600f7.mp4",
+      "bytes": 526318,
+      "url": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-ai-day-45s--542744970413374600f7.mp4"
+    },
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "assetName": "kingtai-ai-day-45s--987736987dfdb030ae1d.mp4",
+      "bytes": 3919071,
+      "url": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-ai-day-45s--987736987dfdb030ae1d.mp4"
+    },
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "assetName": "kingtai-ai-day-45s--6ad76d6e7fc20c3b58ea.mp4",
+      "bytes": 499923,
+      "url": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-ai-day-45s--6ad76d6e7fc20c3b58ea.mp4"
+    },
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "assetName": "kingtai-ai-day-45s--bfdc1941987135bc6168.mp4",
+      "bytes": 5917651,
+      "url": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-ai-day-45s--bfdc1941987135bc6168.mp4"
+    },
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "assetName": "kingtai-ai-day-45s--81651c0ae4fca20f6c81.mp4",
+      "bytes": 4032671,
+      "url": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-ai-day-45s--81651c0ae4fca20f6c81.mp4"
+    },
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "assetName": "kingtai-ai-day-45s--b41f4c2a383be8adf7cc.mp4",
+      "bytes": 427448,
+      "url": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-ai-day-45s--b41f4c2a383be8adf7cc.mp4"
+    },
     {
       "projectId": "tailored-in-light-180s",
       "assetName": "tailored-in-light-180s--12209183f9129a9b5849.mp4",
