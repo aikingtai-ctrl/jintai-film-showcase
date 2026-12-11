@@ -1,4 +1,5 @@
 window.SHOWCASE_INDEX = [
+  "storm-cathedral-symphonic-rock-v3-120s",
   "kingtai-ai-day-45s",
   "tailored-in-light-180s",
   "last-ferry-rainy-night-60s",

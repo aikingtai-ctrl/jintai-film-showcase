@@ -3,6 +3,7 @@
   "repository": "aikingtai-ctrl/jintai-film-showcase",
   "releaseTag": "media-v1",
   "projects": [
+    "storm-cathedral-symphonic-rock-v3-120s",
     "kingtai-ai-day-45s",
     "tailored-in-light-180s",
     "last-ferry-rainy-night-60s",
@@ -105,6 +106,186 @@
     "demo-night-keeper"
   ],
   "images": [
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-30896d3d4569e8f61392.jpg",
+      "bytes": 16932
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-427c656e205316ef2086.jpg",
+      "bytes": 144101
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-de99458c3dc3fe5b3cc9.jpg",
+      "bytes": 92988
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-ff6937894a90ce66f6f0.jpg",
+      "bytes": 27933
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-a534042ad8275f615149.jpg",
+      "bytes": 17597
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-2f65817ccd2e499a0399.jpg",
+      "bytes": 25427
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-66cd206dbff2067dcf74.jpg",
+      "bytes": 47350
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-8b844728d00c96ce4e28.jpg",
+      "bytes": 31946
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-08062bb7129d5a6988f1.jpg",
+      "bytes": 16659
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-6954a66fbdbbe03c0a17.jpg",
+      "bytes": 33426
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-37bcd70d94fd4f9a8a81.jpg",
+      "bytes": 17482
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-df2dd253286de87f73fa.jpg",
+      "bytes": 17260
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-545fb98d57fc2ea46d9a.jpg",
+      "bytes": 26858
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-0e29a991807b866fd375.jpg",
+      "bytes": 16506
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-146e4269432e6f38c607.jpg",
+      "bytes": 16132
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-f2649861c39172efdb1a.jpg",
+      "bytes": 15632
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-0e00967206892b32d6e1.jpg",
+      "bytes": 27920
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-8b09b735f264a2b9c200.jpg",
+      "bytes": 15429
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-c7c522e74a679b713439.jpg",
+      "bytes": 22337
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-b4986aa11078bc709251.jpg",
+      "bytes": 13467
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-b1e18ec481b9149f6e5a.jpg",
+      "bytes": 17483
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-dbd3debebe2782e539ca.jpg",
+      "bytes": 17296
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-2b7c2bfc28ade0f9f74e.jpg",
+      "bytes": 16964
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-bfb8a58d70e35133dc7e.jpg",
+      "bytes": 22805
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-bc048fd159a5ba636c02.jpg",
+      "bytes": 16824
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-2d4da012961907fb2b96.jpg",
+      "bytes": 20614
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-bbddd3774af5aeec95bb.jpg",
+      "bytes": 27753
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-ce195629971f5dccefe2.jpg",
+      "bytes": 15640
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-199ec9e36b0bc42013a6.jpg",
+      "bytes": 17077
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-e00c98101f5e50329426.jpg",
+      "bytes": 15193
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-9d5cfe34237d3404ae21.jpg",
+      "bytes": 25424
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-a913b415608cca870484.jpg",
+      "bytes": 17401
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-706e71cec5d3010989a4.jpg",
+      "bytes": 32828
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-2e11d2d877fae3bd5351.jpg",
+      "bytes": 15781
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-96bc4881a3d3a6316467.jpg",
+      "bytes": 23055
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "projects/storm-cathedral-symphonic-rock-v3-120s/media/img-d0f92b8b78ecbab5d543.jpg",
+      "bytes": 29196
+    },
     {
       "projectId": "kingtai-ai-day-45s",
       "path": "projects/kingtai-ai-day-45s/media/img-cba010b04315467ab162.jpg",
@@ -6434,9 +6615,515 @@
       "projectId": "demo-night-keeper",
       "path": "projects/demo-night-keeper/media/img-3a3d45e840ec9a7cec99.svg",
       "bytes": 984
+    },
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "path": "assets/posters/storm-cathedral-symphonic-rock-v3-120s.webp",
+      "bytes": 10844
+    },
+    {
+      "projectId": "kingtai-ai-day-45s",
+      "path": "assets/posters/kingtai-ai-day-45s.webp",
+      "bytes": 27684
+    },
+    {
+      "projectId": "tailored-in-light-180s",
+      "path": "assets/posters/tailored-in-light-180s.webp",
+      "bytes": 9990
+    },
+    {
+      "projectId": "last-ferry-rainy-night-60s",
+      "path": "assets/posters/last-ferry-rainy-night-60s.webp",
+      "bytes": 12844
+    },
+    {
+      "projectId": "combat-hongkong-wooden-gallery-5s",
+      "path": "assets/posters/combat-hongkong-wooden-gallery-5s.webp",
+      "bytes": 7186
+    },
+    {
+      "projectId": "combat-xianxia-moonlit-bridge-5s",
+      "path": "assets/posters/combat-xianxia-moonlit-bridge-5s.webp",
+      "bytes": 9692
+    },
+    {
+      "projectId": "combat-modern-parking-garage-5s",
+      "path": "assets/posters/combat-modern-parking-garage-5s.webp",
+      "bytes": 12696
+    },
+    {
+      "projectId": "combat-fantasy-dharma-clash-5s",
+      "path": "assets/posters/combat-fantasy-dharma-clash-5s.webp",
+      "bytes": 16930
+    },
+    {
+      "projectId": "kingtai-shape-of-compute-134s",
+      "path": "assets/posters/kingtai-shape-of-compute-134s.webp",
+      "bytes": 3730
+    },
+    {
+      "projectId": "qiliguli-holographic-logo-v5-10s",
+      "path": "assets/posters/qiliguli-holographic-logo-v5-10s.webp",
+      "bytes": 6140
+    },
+    {
+      "projectId": "wdd-cowboy-stage-dance-v2-152s",
+      "path": "assets/posters/wdd-cowboy-stage-dance-v2-152s.webp",
+      "bytes": 14818
+    },
+    {
+      "projectId": "wdd-livehouse-yueding-v3-29s",
+      "path": "assets/posters/wdd-livehouse-yueding-v3-29s.webp",
+      "bytes": 10464
+    },
+    {
+      "projectId": "dongbei-myth-four-skits-v5-60s",
+      "path": "assets/posters/dongbei-myth-four-skits-v5-60s.webp",
+      "bytes": 13070
+    },
+    {
+      "projectId": "wdd-guozhuang-hualiu-v2-22s",
+      "path": "assets/posters/wdd-guozhuang-hualiu-v2-22s.webp",
+      "bytes": 16012
+    },
+    {
+      "projectId": "wdd-umbrella-fashion-swap-11s",
+      "path": "assets/posters/wdd-umbrella-fashion-swap-11s.webp",
+      "bytes": 10838
+    },
+    {
+      "projectId": "wdd-solo-stage-v3-33s",
+      "path": "assets/posters/wdd-solo-stage-v3-33s.webp",
+      "bytes": 19370
+    },
+    {
+      "projectId": "wdd-xianxia-fate-v2-57s",
+      "path": "assets/posters/wdd-xianxia-fate-v2-57s.webp",
+      "bytes": 31850
+    },
+    {
+      "projectId": "wdd-heroic-stage-44s",
+      "path": "assets/posters/wdd-heroic-stage-44s.webp",
+      "bytes": 10412
+    },
+    {
+      "projectId": "wdd-hanfu-dance-v2-32s",
+      "path": "assets/posters/wdd-hanfu-dance-v2-32s.webp",
+      "bytes": 7126
+    },
+    {
+      "projectId": "wdd-london-comedy-v41-51s",
+      "path": "assets/posters/wdd-london-comedy-v41-51s.webp",
+      "bytes": 15270
+    },
+    {
+      "projectId": "wdd-office-revenge-v41-97s",
+      "path": "assets/posters/wdd-office-revenge-v41-97s.webp",
+      "bytes": 7514
+    },
+    {
+      "projectId": "dark-stage-dance-v4-14s",
+      "path": "assets/posters/dark-stage-dance-v4-14s.webp",
+      "bytes": 14700
+    },
+    {
+      "projectId": "redbull-guangxi-dance-v4-16s",
+      "path": "assets/posters/redbull-guangxi-dance-v4-16s.webp",
+      "bytes": 22928
+    },
+    {
+      "projectId": "zheergen-couture-v2-141s",
+      "path": "assets/posters/zheergen-couture-v2-141s.webp",
+      "bytes": 12058
+    },
+    {
+      "projectId": "pool-fall-businessman-v2-15s",
+      "path": "assets/posters/pool-fall-businessman-v2-15s.webp",
+      "bytes": 11540
+    },
+    {
+      "projectId": "rooftop-fire-recast-8s",
+      "path": "assets/posters/rooftop-fire-recast-8s.webp",
+      "bytes": 11016
+    },
+    {
+      "projectId": "wujia-village-recast-74s",
+      "path": "assets/posters/wujia-village-recast-74s.webp",
+      "bytes": 5084
+    },
+    {
+      "projectId": "study-duo-dance-v2-22s",
+      "path": "assets/posters/study-duo-dance-v2-22s.webp",
+      "bytes": 16392
+    },
+    {
+      "projectId": "h3-observatory-bullet-time-15s",
+      "path": "assets/posters/h3-observatory-bullet-time-15s.webp",
+      "bytes": 22600
+    },
+    {
+      "projectId": "h3-subway-saltlake-whippan-15s",
+      "path": "assets/posters/h3-subway-saltlake-whippan-15s.webp",
+      "bytes": 19420
+    },
+    {
+      "projectId": "h3-desert-pupil-sandstorm-15s",
+      "path": "assets/posters/h3-desert-pupil-sandstorm-15s.webp",
+      "bytes": 15004
+    },
+    {
+      "projectId": "h3-four-worlds-orbit-15s",
+      "path": "assets/posters/h3-four-worlds-orbit-15s.webp",
+      "bytes": 16086
+    },
+    {
+      "projectId": "please-answer-179s",
+      "path": "assets/posters/please-answer-179s.webp",
+      "bytes": 28844
+    },
+    {
+      "projectId": "office-raid-recast-25s",
+      "path": "assets/posters/office-raid-recast-25s.webp",
+      "bytes": 13430
+    },
+    {
+      "projectId": "deepwater-bluebeard-ep010",
+      "path": "assets/posters/deepwater-bluebeard-ep010.webp",
+      "bytes": 7380
+    },
+    {
+      "projectId": "deepwater-bluebeard-ep009",
+      "path": "assets/posters/deepwater-bluebeard-ep009.webp",
+      "bytes": 8692
+    },
+    {
+      "projectId": "deepwater-bluebeard-ep008",
+      "path": "assets/posters/deepwater-bluebeard-ep008.webp",
+      "bytes": 14994
+    },
+    {
+      "projectId": "deepwater-bluebeard-ep007",
+      "path": "assets/posters/deepwater-bluebeard-ep007.webp",
+      "bytes": 7010
+    },
+    {
+      "projectId": "deepwater-bluebeard-ep006",
+      "path": "assets/posters/deepwater-bluebeard-ep006.webp",
+      "bytes": 13904
+    },
+    {
+      "projectId": "deepwater-bluebeard-ep005",
+      "path": "assets/posters/deepwater-bluebeard-ep005.webp",
+      "bytes": 9948
+    },
+    {
+      "projectId": "deepwater-bluebeard-ep004",
+      "path": "assets/posters/deepwater-bluebeard-ep004.webp",
+      "bytes": 14234
+    },
+    {
+      "projectId": "deepwater-bluebeard-ep003",
+      "path": "assets/posters/deepwater-bluebeard-ep003.webp",
+      "bytes": 10842
+    },
+    {
+      "projectId": "deepwater-bluebeard-ep002",
+      "path": "assets/posters/deepwater-bluebeard-ep002.webp",
+      "bytes": 10382
+    },
+    {
+      "projectId": "deepwater-bluebeard-ep001",
+      "path": "assets/posters/deepwater-bluebeard-ep001.webp",
+      "bytes": 12056
+    },
+    {
+      "projectId": "pegasus-comedy-recap-100s",
+      "path": "assets/posters/pegasus-comedy-recap-100s.webp",
+      "bytes": 10232
+    },
+    {
+      "projectId": "tuomashi-couture-h3-lc-123s",
+      "path": "assets/posters/tuomashi-couture-h3-lc-123s.webp",
+      "bytes": 12740
+    },
+    {
+      "projectId": "sanbengzi-luxury-h3-lc-136s",
+      "path": "assets/posters/sanbengzi-luxury-h3-lc-136s.webp",
+      "bytes": 20874
+    },
+    {
+      "projectId": "guangdong-stool-couture-h3-lc-149s",
+      "path": "assets/posters/guangdong-stool-couture-h3-lc-149s.webp",
+      "bytes": 7246
+    },
+    {
+      "projectId": "sichuan-apron-couture-h3-lc-145s",
+      "path": "assets/posters/sichuan-apron-couture-h3-lc-145s.webp",
+      "bytes": 22576
+    },
+    {
+      "projectId": "kingtai-zaojie-sanctuary-180s",
+      "path": "assets/posters/kingtai-zaojie-sanctuary-180s.webp",
+      "bytes": 10054
+    },
+    {
+      "projectId": "viggle-remake-h3-dual-showcase",
+      "path": "assets/posters/viggle-remake-h3-dual-showcase.webp",
+      "bytes": 20224
+    },
+    {
+      "projectId": "golf-night-dance-h3-15s",
+      "path": "assets/posters/golf-night-dance-h3-15s.webp",
+      "bytes": 19674
+    },
+    {
+      "projectId": "hechuan-platform-guide-105s",
+      "path": "assets/posters/hechuan-platform-guide-105s.webp",
+      "bytes": 24866
+    },
+    {
+      "projectId": "alley-pajama-duo-dance-h3-26s",
+      "path": "assets/posters/alley-pajama-duo-dance-h3-26s.webp",
+      "bytes": 36090
+    },
+    {
+      "projectId": "apocalyptic-bridge-escape-h3-15s",
+      "path": "assets/posters/apocalyptic-bridge-escape-h3-15s.webp",
+      "bytes": 10540
+    },
+    {
+      "projectId": "h3-micro-expression-dual-15s",
+      "path": "assets/posters/h3-micro-expression-dual-15s.webp",
+      "bytes": 34862
+    },
+    {
+      "projectId": "dont-press-jelly-key-90s",
+      "path": "assets/posters/dont-press-jelly-key-90s.webp",
+      "bytes": 20750
+    },
+    {
+      "projectId": "pixel-quest-arcade-30s",
+      "path": "assets/posters/pixel-quest-arcade-30s.webp",
+      "bytes": 34524
+    },
+    {
+      "projectId": "kingtai-inner-compute-30s",
+      "path": "assets/posters/kingtai-inner-compute-30s.webp",
+      "bytes": 3028
+    },
+    {
+      "projectId": "pianist-singer-h3-recast-120s",
+      "path": "assets/posters/pianist-singer-h3-recast-120s.webp",
+      "bytes": 9070
+    },
+    {
+      "projectId": "kingtai-yinian-wanxiang-mv-168s",
+      "path": "assets/posters/kingtai-yinian-wanxiang-mv-168s.webp",
+      "bytes": 30868
+    },
+    {
+      "projectId": "father-recast-lc-44s",
+      "path": "assets/posters/father-recast-lc-44s.webp",
+      "bytes": 10540
+    },
+    {
+      "projectId": "tang-modao-dual-combat-10s",
+      "path": "assets/posters/tang-modao-dual-combat-10s.webp",
+      "bytes": 18976
+    },
+    {
+      "projectId": "abandoned-hall-greybox-h3-8s",
+      "path": "assets/posters/abandoned-hall-greybox-h3-8s.webp",
+      "bytes": 22538
+    },
+    {
+      "projectId": "genjutsu-street-portal-vfx-10s",
+      "path": "assets/posters/genjutsu-street-portal-vfx-10s.webp",
+      "bytes": 24056
+    },
+    {
+      "projectId": "success-father-recast-30s",
+      "path": "assets/posters/success-father-recast-30s.webp",
+      "bytes": 30064
+    },
+    {
+      "projectId": "token-god-recast-146s",
+      "path": "assets/posters/token-god-recast-146s.webp",
+      "bytes": 11226
+    },
+    {
+      "projectId": "benshan-dance-recast-47s",
+      "path": "assets/posters/benshan-dance-recast-47s.webp",
+      "bytes": 5836
+    },
+    {
+      "projectId": "night-market-daoist-30s",
+      "path": "assets/posters/night-market-daoist-30s.webp",
+      "bytes": 19854
+    },
+    {
+      "projectId": "ming-bts-duo-recast-20s",
+      "path": "assets/posters/ming-bts-duo-recast-20s.webp",
+      "bytes": 20706
+    },
+    {
+      "projectId": "sleepy-glasses-recast-7s",
+      "path": "assets/posters/sleepy-glasses-recast-7s.webp",
+      "bytes": 13394
+    },
+    {
+      "projectId": "prison-duo-recast-15s",
+      "path": "assets/posters/prison-duo-recast-15s.webp",
+      "bytes": 12286
+    },
+    {
+      "projectId": "homework-recast-repair-18s",
+      "path": "assets/posters/homework-recast-repair-18s.webp",
+      "bytes": 20888
+    },
+    {
+      "projectId": "didnt-expect-recast-58s",
+      "path": "assets/posters/didnt-expect-recast-58s.webp",
+      "bytes": 19288
+    },
+    {
+      "projectId": "olive-driver-recast-15s",
+      "path": "assets/posters/olive-driver-recast-15s.webp",
+      "bytes": 19810
+    },
+    {
+      "projectId": "dongbei-f4-duo-sync-16s",
+      "path": "assets/posters/dongbei-f4-duo-sync-16s.webp",
+      "bytes": 11098
+    },
+    {
+      "projectId": "ai-dance-trio-recast-15s",
+      "path": "assets/posters/ai-dance-trio-recast-15s.webp",
+      "bytes": 9672
+    },
+    {
+      "projectId": "yqsy-character-recast-8s",
+      "path": "assets/posters/yqsy-character-recast-8s.webp",
+      "bytes": 11798
+    },
+    {
+      "projectId": "glam-rock-doll-8s",
+      "path": "assets/posters/glam-rock-doll-8s.webp",
+      "bytes": 26462
+    },
+    {
+      "projectId": "shinjuku-shadow-chase-15s",
+      "path": "assets/posters/shinjuku-shadow-chase-15s.webp",
+      "bytes": 13570
+    },
+    {
+      "projectId": "campus-time-freeze-15s",
+      "path": "assets/posters/campus-time-freeze-15s.webp",
+      "bytes": 8180
+    },
+    {
+      "projectId": "yellow-armor-vine-break-15s",
+      "path": "assets/posters/yellow-armor-vine-break-15s.webp",
+      "bytes": 25342
+    },
+    {
+      "projectId": "vfx-twelve-motifs-combat-30s",
+      "path": "assets/posters/vfx-twelve-motifs-combat-30s.webp",
+      "bytes": 13792
+    },
+    {
+      "projectId": "xianxia-sword-array-30s",
+      "path": "assets/posters/xianxia-sword-array-30s.webp",
+      "bytes": 12678
+    },
+    {
+      "projectId": "metro-duo-recast-27s",
+      "path": "assets/posters/metro-duo-recast-27s.webp",
+      "bytes": 16984
+    },
+    {
+      "projectId": "kungfu-echo-21x9-onetake",
+      "path": "assets/posters/kungfu-echo-21x9-onetake.webp",
+      "bytes": 9608
+    },
+    {
+      "projectId": "kungfu-echo-8masters",
+      "path": "assets/posters/kungfu-echo-8masters.webp",
+      "bytes": 10734
+    },
+    {
+      "projectId": "fuxing-ep01-seedance25",
+      "path": "assets/posters/fuxing-ep01-seedance25.webp",
+      "bytes": 12564
+    },
+    {
+      "projectId": "beijing-courtyard-marbles",
+      "path": "assets/posters/beijing-courtyard-marbles.webp",
+      "bytes": 37058
+    },
+    {
+      "projectId": "white-tailcoat-fantasy-journey",
+      "path": "assets/posters/white-tailcoat-fantasy-journey.webp",
+      "bytes": 24164
+    },
+    {
+      "projectId": "jinyi-market-fight",
+      "path": "assets/posters/jinyi-market-fight.webp",
+      "bytes": 23284
+    },
+    {
+      "projectId": "jinyi-rooftop-chase",
+      "path": "assets/posters/jinyi-rooftop-chase.webp",
+      "bytes": 13478
+    },
+    {
+      "projectId": "jinyi-courtyard-duel",
+      "path": "assets/posters/jinyi-courtyard-duel.webp",
+      "bytes": 19242
+    },
+    {
+      "projectId": "tanghun-ep7",
+      "path": "assets/posters/tanghun-ep7.webp",
+      "bytes": 11918
+    },
+    {
+      "projectId": "crow-tragedy",
+      "path": "assets/posters/crow-tragedy.webp",
+      "bytes": 16138
+    },
+    {
+      "projectId": "no-rush-prompts-part2",
+      "path": "assets/posters/no-rush-prompts-part2.webp",
+      "bytes": 21270
+    },
+    {
+      "projectId": "scene-zero",
+      "path": "assets/posters/scene-zero.webp",
+      "bytes": 17392
+    },
+    {
+      "projectId": "qixi-anliu-7faces",
+      "path": "assets/posters/qixi-anliu-7faces.webp",
+      "bytes": 15002
+    },
+    {
+      "projectId": "tanghun-ep1",
+      "path": "assets/posters/tanghun-ep1.webp",
+      "bytes": 15458
+    },
+    {
+      "projectId": "no-rush-prompts-part1",
+      "path": "assets/posters/no-rush-prompts-part1.webp",
+      "bytes": 34176
     }
   ],
   "media": [
+    {
+      "projectId": "storm-cathedral-symphonic-rock-v3-120s",
+      "assetName": "storm-cathedral-symphonic-rock-v3-120s--d2dded679369ff8af3b6.mp4",
+      "bytes": 134638318,
+      "url": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/storm-cathedral-symphonic-rock-v3-120s--d2dded679369ff8af3b6.mp4"
+    },
     {
       "projectId": "kingtai-ai-day-45s",
       "assetName": "kingtai-ai-day-45s--897182a1d104b08a4d7e.mp4",

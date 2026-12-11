@@ -10,9 +10,16 @@
   const tcOf = (sh) => sh.tc || (sh.start != null ? `${fmtDur(sh.start)}–${fmtDur(sh.start + (sh.duration || 0))}` : "");
 
   function loadScript(src) {
-    return new Promise((res, rej) => { const s = document.createElement("script"); s.src = src + "?v=20261207-2"; s.onload = res; s.onerror = () => rej(new Error("加载失败 " + src)); document.head.appendChild(s); });
+    return new Promise((res, rej) => { const s = document.createElement("script"); s.src = src + "?v=20261211-1"; s.onload = res; s.onerror = () => rej(new Error("加载失败 " + src)); document.head.appendChild(s); });
   }
   async function loadAll() {
+    try {
+      await loadScript("projects/catalog.js");
+      if (Array.isArray(window.SHOWCASE_CATALOG)) {
+        window.SHOWCASE_CATALOG.forEach((p) => { P[p.id] = p; });
+        return window.SHOWCASE_CATALOG;
+      }
+    } catch (e) { console.warn(e.message); }
     await loadScript("projects/index.js");
     const ids = window.SHOWCASE_INDEX || [];
     await Promise.all(ids.map((id) => loadScript(`projects/${id}/data.js`).catch((e) => console.warn(e.message))));
@@ -22,7 +29,7 @@
   const protectedVideo = () => false;
   const releaseVideo = (src) => String(src || "").startsWith("https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/");
   const localVideo = (id, sources) => sources.map((src) => asset(id, src)).find((src) => src && (!/^https?:/i.test(src) || releaseVideo(src))) || "";
-  const previewVideo = (p) => localVideo(p.id, (p.shots || []).map((s) => s.video));
+  const previewVideo = (p) => localVideo(p.id, [(p.film || {}).src, ...(p.shots || []).map((s) => s.video)]);
   const autoPreviewVideo = (p) => localVideo(p.id, [(p.film || {}).src, ...(p.shots || []).map((s) => s.video)]);
   const playTitle = (p) => protectedVideo((p.film || {}).src || ((p.shots || []).find((s) => s.video) || {}).video || "") ? "在画布播放" : p.film && p.film.src ? "播放成片" : "逐镜连播";
   function setVideo(v, src, play) {
@@ -137,7 +144,7 @@
     ensureLightbox();
     const list = (await loadAll()).sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
     const grid = $("#grid"), stats = $("#stats");
-    const totalShots = list.reduce((n, p) => n + ((p.shots || []).length), 0);
+    const totalShots = list.reduce((n, p) => n + (p.shotCount ?? (p.shots || []).length), 0);
     const totalSec = list.reduce((n, p) => n + (+((p.meta || {}).durationSec) || +((p.film || {}).duration) || 0), 0);
     stats.innerHTML = `<div class="stat"><b>${list.length}</b><span>部作品</span></div><div class="stat"><b>${totalShots}</b><span>个镜头</span></div><div class="stat"><b>${fmtDur(totalSec)}</b><span>总时长</span></div>`;
     const storageKey = "showcase-auto-preview-v1";
@@ -154,6 +161,7 @@
     };
     const failedPreviews = new Set();
     const reducedMotion = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
+    const canHover = window.matchMedia ? window.matchMedia("(hover: hover) and (pointer: fine)").matches : true;
     let hoveredCard = null, suppressedHoverCard = null, activeCard = null, activeVideo = null, activeSource = "", previewQueued = false;
     const stopPreview = () => {
       const v = activeVideo;
@@ -172,7 +180,7 @@
       return { ratio: visible / Math.max(r.height, 1), distance: Math.abs((r.top + r.bottom) / 2 - window.innerHeight / 2) };
     };
     const pickPreview = () => {
-      if (document.hidden || $("#lb").classList.contains("on") || reducedMotion.matches) return null;
+      if (document.hidden || !canHover || $("#lb").classList.contains("on") || reducedMotion.matches) return null;
       const hoverSource = hoveredCard && (hoveredCard.dataset.autoplay === "true" ? hoveredCard.dataset.autoPreview : hoveredCard.dataset.preview || hoveredCard.dataset.autoPreview);
       const hover = posterVisibility(hoveredCard, hoverSource);
       if (hover && hover.ratio > .05) return { card: hoveredCard, src: hoverSource };
@@ -226,7 +234,7 @@
     };
     const tags = [...new Set(list.flatMap((p) => [p.modelShort, ...(p.tags || [])]).filter(Boolean))];
     $("#tags").innerHTML = tags.map((t) => `<span class="chip click" data-t="${esc(t)}">${esc(t)}</span>`).join("");
-    let q = "", tag = "";
+    let q = "", tag = "", visibleCount = 18;
     const draw = () => {
       stopPreview();
       hoveredCard = suppressedHoverCard = null;
@@ -234,19 +242,19 @@
         const hay = [p.title, p.subtitle, p.logline, p.modelShort, ...(p.tags || [])].join(" ").toLowerCase();
         return (!q || hay.includes(q)) && (!tag || [p.modelShort, ...(p.tags || [])].includes(tag));
       });
-      grid.innerHTML = rows.length ? rows.map((p) => {
+      grid.innerHTML = rows.length ? rows.slice(0, visibleCount).map((p, i) => {
         const preview = previewVideo(p), autoPreview = autoPreviewVideo(p), chosen = selectedIds.has(p.id);
         return `
         <a class="card" href="project.html?id=${encodeURIComponent(p.id)}" data-pid="${esc(p.id)}" data-preview="${esc(preview)}" data-auto-preview="${esc(autoPreview)}" data-autoplay="${chosen}">
-          <div class="poster"><img src="${esc(asset(p.id, p.poster))}" alt="" loading="lazy">${(p.film && p.film.src) || (p.shots || []).some((s) => s.video) ? `<button class="play" title="${playTitle(p)}" onclick="event.preventDefault();event.stopPropagation();openPlaylist('${esc(p.id)}')">▶</button>` : ""}${autoPreview ? `<button type="button" class="auto-preview-toggle${chosen ? " on" : ""}" data-autoplay-toggle aria-pressed="${chosen}" aria-label="${esc(`${chosen ? "关闭" : "开启"}《${p.title}》自动预览`)}" title="选中后进入画面时静音自动预览">${chosen ? "✓ 已选自动预览" : "自动预览"}</button>` : ""}<div class="dur">${fmtDur((p.meta || {}).durationSec || (p.film || {}).duration)}${p.film && p.film.src ? " · 成片" : ""}</div></div>
+          <div class="poster"><img src="${esc(asset(p.id, p.poster))}" alt="" loading="${i < 3 ? "eager" : "lazy"}" decoding="async">${(p.film && p.film.src) || (p.shots || []).some((s) => s.video) ? `<button class="play" title="${playTitle(p)}" onclick="event.preventDefault();event.stopPropagation();openPlaylist('${esc(p.id)}')">▶</button>` : ""}${autoPreview ? `<button type="button" class="auto-preview-toggle${chosen ? " on" : ""}" data-autoplay-toggle aria-pressed="${chosen}" aria-label="${esc(`${chosen ? "关闭" : "开启"}《${p.title}》自动预览`)}" title="选中后进入画面时静音自动预览">${chosen ? "✓ 已选自动预览" : "自动预览"}</button>` : ""}<div class="dur">${fmtDur((p.meta || {}).durationSec || (p.film || {}).duration)}${p.film && p.film.src ? " · 成片" : ""}</div></div>
           <div class="body">
             <h3>${esc(p.title)}${p.demo ? '<span class="demo-badge">示例</span>' : ""}</h3>
             <div class="sub">${esc(p.subtitle || "")}</div>
             <div class="log">${esc(p.logline || "")}</div>
             <div class="chips">${[p.modelShort, ...(p.tags || [])].filter(Boolean).map((t) => `<span class="chip${t === p.modelShort ? " gold" : ""}">${esc(t)}</span>`).join("")}</div>
-            <div class="foot"><span>${(p.shots || []).length} 镜 · ${esc((p.meta || {}).resolution || "")}</span><span>${esc(p.date || "")}</span></div>
+            <div class="foot"><span>${p.shotCount ?? (p.shots || []).length} 镜 · ${esc((p.meta || {}).resolution || "")}</span><span>${esc(p.date || "")}</span></div>
           </div></a>`;
-      }).join("")
+      }).join("") + (rows.length > visibleCount ? `<button type="button" class="btn load-more" data-load-more>显示更多作品（剩余 ${rows.length - visibleCount} 部）</button>` : "")
         : `<div class="empty">没有匹配的作品。</div>`;
       updateSelectedButton();
       queuePreview();
@@ -257,6 +265,7 @@
       if (hoveredCard && !hoveredCard.contains(e.relatedTarget)) { hoveredCard = null; queuePreview(); }
     });
     grid.addEventListener("click", (e) => {
+      if (e.target.closest("[data-load-more]")) { visibleCount += 18; draw(); return; }
       const button = e.target.closest("[data-autoplay-toggle]");
       if (!button) return;
       e.preventDefault();
@@ -295,8 +304,8 @@
       requestPlaylistFullscreen();
       mountPlaylist($("#lb-media .playlist"), clips, { autoplay: true, repeat: false, hint: "已选作品连播", nav: "段" });
     });
-    $("#q").addEventListener("input", (e) => { q = e.target.value.trim().toLowerCase(); draw(); });
-    $("#tags").addEventListener("click", (e) => { const c = e.target.closest(".chip"); if (!c) return; tag = tag === c.dataset.t ? "" : c.dataset.t; [...$("#tags").children].forEach((x) => x.classList.toggle("on", x.dataset.t === tag)); draw(); });
+    $("#q").addEventListener("input", (e) => { q = e.target.value.trim().toLowerCase(); visibleCount = 18; draw(); });
+    $("#tags").addEventListener("click", (e) => { const c = e.target.closest(".chip"); if (!c) return; tag = tag === c.dataset.t ? "" : c.dataset.t; visibleCount = 18; [...$("#tags").children].forEach((x) => x.classList.toggle("on", x.dataset.t === tag)); draw(); });
     window.addEventListener("scroll", queuePreview, { passive: true });
     window.addEventListener("resize", queuePreview);
     window.addEventListener("pagehide", stopPreview);
@@ -335,7 +344,7 @@
     };
     const isAudioRef = (s) => /\.(mp3|wav|m4a|aac|ogg)$/i.test(s || "");
     const refsHtml = (sh) => (sh.refs || []).length ? `<div class="refs">${sh.refs.map((r) => `<figure>${isAudioRef(r.src) ? `<audio controls preload="none" src="${esc(A(r.src))}" style="width:100%;height:32px;margin-top:8px"></audio>` : `<img src="${esc(A(r.src))}" alt="" loading="lazy" onclick="openMedia('${esc(A(r.src))}','${esc(r.label)}')">`}<figcaption>${esc(r.label)}</figcaption></figure>`).join("")}</div>` : "";
-    const thumbEl = (sh) => sh.thumb ? `<img src="${esc(A(sh.thumb))}" alt="" loading="lazy">` : sh.video ? `<video src="${esc(A(sh.video))}#t=0.5" muted playsinline preload="metadata"></video>` : `<div class="nov">${esc(sh.status || "尚无画面")}</div>`;
+    const thumbEl = (sh) => sh.thumb ? `<img src="${esc(A(sh.thumb))}" alt="" loading="lazy" decoding="async">` : `<div class="nov">${sh.video ? "▶ 点击播放镜头" : esc(sh.status || "尚无画面")}</div>`;
     const mediaHtml = (sh, i) => `
       <div class="media" ${sh.video ? `onclick="openMedia(${jsArg(A(sh.video))},${jsArg(`${sh.id} · ${sh.action || ""}`)},true)"` : sh.thumb ? `onclick="openMedia(${jsArg(A(sh.thumb))},${jsArg(sh.id)})"` : ""}>
         ${thumbEl(sh)}
@@ -370,11 +379,11 @@
 
     /* 表格视图（分镜表） */
     const tableView = (list) => `<div class="tblwrap"><table class="shots"><thead><tr><th>#</th><th>画面</th><th>时码</th><th>景别 / 焦段</th><th>运镜</th><th>角色</th><th>动作</th><th>对白</th><th>音效</th><th>提示词</th></tr></thead><tbody>
-      ${list.map((sh, i) => `<tr><td class="mono">${esc(sh.id)}</td><td>${sh.thumb ? `<img src="${esc(A(sh.thumb))}" alt="" loading="lazy" onclick="openMedia('${esc(A(sh.video || sh.thumb))}','${esc(sh.id)}',${!!sh.video})">` : sh.video ? `<video src="${esc(A(sh.video))}#t=0.5" muted preload="metadata" onclick="openMedia('${esc(A(sh.video))}','${esc(sh.id)}',true)"></video>` : `<span class="dim tiny">${esc(sh.status || "")}</span>`}</td><td class="mono">${esc(tcOf(sh))}<br>${sh.duration || ""}s</td><td>${esc(sh.framing || "")}</td><td>${esc(sh.camera || "")}</td><td>${(sh.cast || []).map(esc).join("<br>")}</td><td>${esc(sh.action || "")}</td><td class="gold">${dialogueHtml(sh)}</td><td class="muted">${esc(sh.sound || "")}</td><td>${sh.prompt ? `<button class="btn sm" onclick="copyText(window.__PROJECTS['${esc(id)}'].shots.find(s=>s.id==='${esc(sh.id)}').prompt,'${esc(sh.id)}')">复制</button> <a class="btn sm" href="#shot-${esc(sh.id)}" onclick="setShotView('cards')">看</a>` : ""}</td></tr>`).join("")}
+      ${list.map((sh, i) => `<tr><td class="mono">${esc(sh.id)}</td><td>${sh.thumb ? `<img src="${esc(A(sh.thumb))}" alt="" loading="lazy" decoding="async" onclick="openMedia('${esc(A(sh.video || sh.thumb))}','${esc(sh.id)}',${!!sh.video})">` : sh.video ? `<button class="btn sm" type="button" onclick="openMedia(${jsArg(A(sh.video))},${jsArg(sh.id)},true)">▶ 播放</button>` : `<span class="dim tiny">${esc(sh.status || "")}</span>`}</td><td class="mono">${esc(tcOf(sh))}<br>${sh.duration || ""}s</td><td>${esc(sh.framing || "")}</td><td>${esc(sh.camera || "")}</td><td>${(sh.cast || []).map(esc).join("<br>")}</td><td>${esc(sh.action || "")}</td><td class="gold">${dialogueHtml(sh)}</td><td class="muted">${esc(sh.sound || "")}</td><td>${sh.prompt ? `<button class="btn sm" onclick="copyText(window.__PROJECTS['${esc(id)}'].shots.find(s=>s.id==='${esc(sh.id)}').prompt,'${esc(sh.id)}')">复制</button> <a class="btn sm" href="#shot-${esc(sh.id)}" onclick="setShotView('cards')">看</a>` : ""}</td></tr>`).join("")}
       </tbody></table></div>`;
 
     /* 缩略墙 */
-    const wallView = (list) => `<div class="wall">${list.map((sh, i) => `<div class="cell" onclick="${sh.video ? `openMedia('${esc(A(sh.video))}','${esc(sh.id)}',true)` : `location.hash='shot-${esc(sh.id)}';setShotView('cards')`}"><div class="top"><b>${i + 1}</b><span>${esc(sh.id)} · ${esc(sh.framing || "")}</span><span>${esc(tcOf(sh))}</span></div>${sh.thumb ? `<img src="${esc(A(sh.thumb))}" alt="" loading="lazy">` : sh.video ? `<video src="${esc(A(sh.video))}#t=0.5" muted preload="metadata"></video>` : `<div class="nov" style="aspect-ratio:16/9;display:grid;place-items:center;color:#555">${esc(sh.status || "尚无画面")}</div>`}<div class="cap">${esc(sh.action || "")}${sh.sound ? `<span class="sfx">SFX: ${esc(sh.sound)}</span>` : ""}</div></div>`).join("")}</div>`;
+    const wallView = (list) => `<div class="wall">${list.map((sh, i) => `<div class="cell" onclick="${sh.video ? `openMedia('${esc(A(sh.video))}','${esc(sh.id)}',true)` : `location.hash='shot-${esc(sh.id)}';setShotView('cards')`}"><div class="top"><b>${i + 1}</b><span>${esc(sh.id)} · ${esc(sh.framing || "")}</span><span>${esc(tcOf(sh))}</span></div>${sh.thumb ? `<img src="${esc(A(sh.thumb))}" alt="" loading="lazy" decoding="async">` : `<div class="nov" style="aspect-ratio:16/9;display:grid;place-items:center;color:#777">${sh.video ? "▶ 点击播放镜头" : esc(sh.status || "尚无画面")}</div>`}<div class="cap">${esc(sh.action || "")}${sh.sound ? `<span class="sfx">SFX: ${esc(sh.sound)}</span>` : ""}</div></div>`).join("")}</div>`;
 
     /* Clip 生成表（提交给视频模型的最小单元） */
     const clipView = (list) => `<p class="muted" style="margin:0 0 14px">全部 clip 使用 <b class="gold">${esc((p.generation || {}).model || p.model || "")}</b>${meta.resolution ? `，${esc(meta.resolution)}` : ""}${meta.fps ? `，${meta.fps} fps` : ""}。</p>` + list.map((sh, i) => `
