@@ -94,13 +94,13 @@ window.registerProject({
       "id": "QC-P1",
       "name": "S01–S10 分镜首中末抽检总板",
       "desc": "前半场多巴胺明场与水晶控台逐镜抽帧核验板。",
-      "image": "media/img-85f396a1576a3861effa.jpg"
+      "image": "media/img-85f396a1576a3861effa.webp"
     },
     {
       "id": "QC-P2",
       "name": "S11–S19 分镜首中末抽检总板",
       "desc": "后半场暗夜同心圆与破次元课桌 R2 精修核验板。",
-      "image": "media/img-2b355307f465d61c81e1.jpg"
+      "image": "media/img-2b355307f465d61c81e1.webp"
     }
   ],
   "shots": [
@@ -117,7 +117,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S01 2K 关键帧母图",
-          "src": "media/img-0ca2dfddd66491f36ee8.png"
+          "src": "media/img-0ca2dfddd66491f36ee8.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/dont-press-jelly-key-90s--44d622b1989bf2708615.mp4",
@@ -139,7 +139,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S02 2K 关键帧母图",
-          "src": "media/img-7a309277fa104dd3174c.png"
+          "src": "media/img-7a309277fa104dd3174c.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/dont-press-jelly-key-90s--18d8074f90544e883ddc.mp4",
@@ -161,7 +161,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S03 2K 关键帧母图",
-          "src": "media/img-71e4a2ec5cad10a1867a.png"
+          "src": "media/img-71e4a2ec5cad10a1867a.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/dont-press-jelly-key-90s--c5fa39ba302a3f1d2800.mp4",
@@ -183,7 +183,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S04 2K 关键帧母图",
-          "src": "media/img-e61a7319930934df3824.png"
+          "src": "media/img-e61a7319930934df3824.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/dont-press-jelly-key-90s--e597ccfab999b164388f.mp4",
@@ -205,7 +205,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S05 2K 关键帧母图",
-          "src": "media/img-16f8e6f01e75a421094a.png"
+          "src": "media/img-16f8e6f01e75a421094a.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/dont-press-jelly-key-90s--e1396015b748583675c2.mp4",
@@ -227,7 +227,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S06 2K 关键帧母图",
-          "src": "media/img-5bb708ca1d2fd4cc346d.png"
+          "src": "media/img-5bb708ca1d2fd4cc346d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/dont-press-jelly-key-90s--8130d12862d48622c314.mp4",
@@ -249,7 +249,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S07 2K 关键帧母图",
-          "src": "media/img-5a2ff88eefde39dd16a6.png"
+          "src": "media/img-5a2ff88eefde39dd16a6.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/dont-press-jelly-key-90s--da01e3bb38a48f4db4e2.mp4",
@@ -271,7 +271,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S08 2K 关键帧母图",
-          "src": "media/img-a12e2333f3a01e0bf9a5.png"
+          "src": "media/img-a12e2333f3a01e0bf9a5.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/dont-press-jelly-key-90s--cc580a8877b1546b5562.mp4",
@@ -293,7 +293,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S09 2K 关键帧母图",
-          "src": "media/img-ffcb0f59ae7ad5ec67ab.png"
+          "src": "media/img-ffcb0f59ae7ad5ec67ab.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/dont-press-jelly-key-90s--96760584198d9e883b6e.mp4",
@@ -315,7 +315,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S10 2K 关键帧母图",
-          "src": "media/img-aa4856c96d9438360086.png"
+          "src": "media/img-aa4856c96d9438360086.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/dont-press-jelly-key-90s--3cff1de22e801a096148.mp4",
@@ -337,7 +337,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S11 2K 关键帧母图",
-          "src": "media/img-91ad6b650e652d68de1e.png"
+          "src": "media/img-91ad6b650e652d68de1e.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/dont-press-jelly-key-90s--4fabc05b5558e6e0a7ba.mp4",
@@ -359,7 +359,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S12 2K 关键帧母图",
-          "src": "media/img-a917c397dac46abb2674.png"
+          "src": "media/img-a917c397dac46abb2674.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/dont-press-jelly-key-90s--1457207af8e8c93b9ce1.mp4",
@@ -381,7 +381,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S13 2K 关键帧母图",
-          "src": "media/img-ef3d5618a7d77cf8a6d7.png"
+          "src": "media/img-ef3d5618a7d77cf8a6d7.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/dont-press-jelly-key-90s--bfe9122d1c6b8690a359.mp4",
@@ -403,7 +403,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S14 2K 关键帧母图",
-          "src": "media/img-75032f6ea2bc57fd3c9e.png"
+          "src": "media/img-75032f6ea2bc57fd3c9e.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/dont-press-jelly-key-90s--d7e78d66cdc319f7605e.mp4",
@@ -425,7 +425,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S15 2K 关键帧母图",
-          "src": "media/img-519b712a40c206f26d4c.png"
+          "src": "media/img-519b712a40c206f26d4c.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/dont-press-jelly-key-90s--2bd03a76ca0518233eb0.mp4",
@@ -447,7 +447,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S16 2K 关键帧母图",
-          "src": "media/img-be075535f66b1fd21a03.png"
+          "src": "media/img-be075535f66b1fd21a03.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/dont-press-jelly-key-90s--af98f2b881c7dee7cd87.mp4",
@@ -469,7 +469,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S17 2K 关键帧母图",
-          "src": "media/img-d10b829268c9034887a8.png"
+          "src": "media/img-d10b829268c9034887a8.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/dont-press-jelly-key-90s--7b8518d0afe53399cff2.mp4",
@@ -491,7 +491,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S18 2K 关键帧母图",
-          "src": "media/img-4feb221b5b829d69598c.png"
+          "src": "media/img-4feb221b5b829d69598c.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/dont-press-jelly-key-90s--b74fe228cfcba2cd4003.mp4",
@@ -513,7 +513,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S19 2K 关键帧母图",
-          "src": "media/img-5698a56ea939988829e8.png"
+          "src": "media/img-5698a56ea939988829e8.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/dont-press-jelly-key-90s--d3c6726cbc62f0b83e0e.mp4",
@@ -548,12 +548,12 @@ window.registerProject({
     },
     {
       "name": "clips_qc_part1_S01_S10.jpg",
-      "src": "media/img-85f396a1576a3861effa.jpg",
+      "src": "media/img-85f396a1576a3861effa.webp",
       "note": "S01–S10 质检板"
     },
     {
       "name": "clips_qc_part2_S11_S19.jpg",
-      "src": "media/img-2b355307f465d61c81e1.jpg",
+      "src": "media/img-2b355307f465d61c81e1.webp",
       "note": "S11–S19 质检板"
     }
   ]

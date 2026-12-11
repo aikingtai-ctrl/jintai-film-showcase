@@ -50,19 +50,19 @@ window.registerProject({
     {
       "id": "QA01",
       "name": "11月23日_01_售楼部泳池落水_原片vs成片全片12拍1比1对比质检板",
-      "image": "media/img-81fc49ff2f2104c78697.jpg",
+      "image": "media/img-81fc49ff2f2104c78697.webp",
       "desc": "V2 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA02",
       "name": "11月23日_02_售楼部泳池落水_干湿过渡与露脸特写及接缝核验板",
-      "image": "media/img-f885a15907ab6f4afe48.jpg",
+      "image": "media/img-f885a15907ab6f4afe48.webp",
       "desc": "V2 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA03",
       "name": "11月23日_03_售楼部泳池落水_V1与V2焦距与透视比例1比1校正对比板",
-      "image": "media/img-d62d6c464afec6b07fce.jpg",
+      "image": "media/img-d62d6c464afec6b07fce.webp",
       "desc": "V2 终版验收图卡；来源与哈希见本地账本。"
     }
   ],
@@ -83,7 +83,7 @@ window.registerProject({
       "refs": [
         {
           "label": "11月23日_01_售楼部泳池落水_原片vs成片全片12拍1比1对比质检板",
-          "src": "media/img-81fc49ff2f2104c78697.jpg"
+          "src": "media/img-81fc49ff2f2104c78697.webp"
         }
       ]
     },
@@ -103,7 +103,7 @@ window.registerProject({
       "refs": [
         {
           "label": "11月23日_01_售楼部泳池落水_原片vs成片全片12拍1比1对比质检板",
-          "src": "media/img-81fc49ff2f2104c78697.jpg"
+          "src": "media/img-81fc49ff2f2104c78697.webp"
         }
       ]
     },
@@ -123,7 +123,7 @@ window.registerProject({
       "refs": [
         {
           "label": "11月23日_01_售楼部泳池落水_原片vs成片全片12拍1比1对比质检板",
-          "src": "media/img-81fc49ff2f2104c78697.jpg"
+          "src": "media/img-81fc49ff2f2104c78697.webp"
         }
       ]
     },
@@ -143,7 +143,7 @@ window.registerProject({
       "refs": [
         {
           "label": "11月23日_01_售楼部泳池落水_原片vs成片全片12拍1比1对比质检板",
-          "src": "media/img-81fc49ff2f2104c78697.jpg"
+          "src": "media/img-81fc49ff2f2104c78697.webp"
         }
       ]
     }

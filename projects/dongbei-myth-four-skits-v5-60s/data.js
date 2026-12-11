@@ -60,19 +60,19 @@ window.registerProject({
     {
       "id": "QA01",
       "name": "QA01_V32_All12Shots_Overview",
-      "image": "media/img-0c8a0b5a05fa1591a9b9.jpg",
+      "image": "media/img-0c8a0b5a05fa1591a9b9.webp",
       "desc": "V32 Fix7 终版验收图卡；来源记录保存在私有档案。"
     },
     {
       "id": "QA02",
       "name": "QA07_V32_Fix9_Audit",
-      "image": "media/img-096d9d74688d3987aec1.jpg",
+      "image": "media/img-096d9d74688d3987aec1.webp",
       "desc": "V32 Fix7 终版验收图卡；来源记录保存在私有档案。"
     },
     {
       "id": "QA03",
       "name": "QA11_Fix6_Audit",
-      "image": "media/img-05f4ddddf41a257886ae.jpg",
+      "image": "media/img-05f4ddddf41a257886ae.webp",
       "desc": "V32 Fix7 终版验收图卡；来源记录保存在私有档案。"
     },
     {
@@ -100,7 +100,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V32_All12Shots_Overview",
-          "src": "media/img-0c8a0b5a05fa1591a9b9.jpg"
+          "src": "media/img-0c8a0b5a05fa1591a9b9.webp"
         }
       ]
     },
@@ -121,7 +121,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V32_All12Shots_Overview",
-          "src": "media/img-0c8a0b5a05fa1591a9b9.jpg"
+          "src": "media/img-0c8a0b5a05fa1591a9b9.webp"
         }
       ]
     },
@@ -142,7 +142,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V32_All12Shots_Overview",
-          "src": "media/img-0c8a0b5a05fa1591a9b9.jpg"
+          "src": "media/img-0c8a0b5a05fa1591a9b9.webp"
         }
       ]
     },
@@ -163,7 +163,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V32_All12Shots_Overview",
-          "src": "media/img-0c8a0b5a05fa1591a9b9.jpg"
+          "src": "media/img-0c8a0b5a05fa1591a9b9.webp"
         }
       ]
     },
@@ -184,7 +184,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V32_All12Shots_Overview",
-          "src": "media/img-0c8a0b5a05fa1591a9b9.jpg"
+          "src": "media/img-0c8a0b5a05fa1591a9b9.webp"
         }
       ]
     },
@@ -205,7 +205,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V32_All12Shots_Overview",
-          "src": "media/img-0c8a0b5a05fa1591a9b9.jpg"
+          "src": "media/img-0c8a0b5a05fa1591a9b9.webp"
         }
       ]
     },
@@ -226,7 +226,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V32_All12Shots_Overview",
-          "src": "media/img-0c8a0b5a05fa1591a9b9.jpg"
+          "src": "media/img-0c8a0b5a05fa1591a9b9.webp"
         }
       ]
     },
@@ -247,7 +247,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V32_All12Shots_Overview",
-          "src": "media/img-0c8a0b5a05fa1591a9b9.jpg"
+          "src": "media/img-0c8a0b5a05fa1591a9b9.webp"
         }
       ]
     },
@@ -268,7 +268,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V32_All12Shots_Overview",
-          "src": "media/img-0c8a0b5a05fa1591a9b9.jpg"
+          "src": "media/img-0c8a0b5a05fa1591a9b9.webp"
         }
       ]
     },
@@ -289,7 +289,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V32_All12Shots_Overview",
-          "src": "media/img-0c8a0b5a05fa1591a9b9.jpg"
+          "src": "media/img-0c8a0b5a05fa1591a9b9.webp"
         }
       ]
     },
@@ -310,7 +310,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V32_All12Shots_Overview",
-          "src": "media/img-0c8a0b5a05fa1591a9b9.jpg"
+          "src": "media/img-0c8a0b5a05fa1591a9b9.webp"
         }
       ]
     },
@@ -331,7 +331,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V32_All12Shots_Overview",
-          "src": "media/img-0c8a0b5a05fa1591a9b9.jpg"
+          "src": "media/img-0c8a0b5a05fa1591a9b9.webp"
         }
       ]
     },
@@ -352,7 +352,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V32_All12Shots_Overview",
-          "src": "media/img-0c8a0b5a05fa1591a9b9.jpg"
+          "src": "media/img-0c8a0b5a05fa1591a9b9.webp"
         }
       ]
     },
@@ -373,7 +373,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V32_All12Shots_Overview",
-          "src": "media/img-0c8a0b5a05fa1591a9b9.jpg"
+          "src": "media/img-0c8a0b5a05fa1591a9b9.webp"
         }
       ]
     },
@@ -394,7 +394,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V32_All12Shots_Overview",
-          "src": "media/img-0c8a0b5a05fa1591a9b9.jpg"
+          "src": "media/img-0c8a0b5a05fa1591a9b9.webp"
         }
       ]
     },
@@ -415,7 +415,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V32_All12Shots_Overview",
-          "src": "media/img-0c8a0b5a05fa1591a9b9.jpg"
+          "src": "media/img-0c8a0b5a05fa1591a9b9.webp"
         }
       ]
     },
@@ -436,7 +436,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V32_All12Shots_Overview",
-          "src": "media/img-0c8a0b5a05fa1591a9b9.jpg"
+          "src": "media/img-0c8a0b5a05fa1591a9b9.webp"
         }
       ]
     },
@@ -457,7 +457,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V32_All12Shots_Overview",
-          "src": "media/img-0c8a0b5a05fa1591a9b9.jpg"
+          "src": "media/img-0c8a0b5a05fa1591a9b9.webp"
         }
       ]
     },
@@ -478,7 +478,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V32_All12Shots_Overview",
-          "src": "media/img-0c8a0b5a05fa1591a9b9.jpg"
+          "src": "media/img-0c8a0b5a05fa1591a9b9.webp"
         }
       ]
     }

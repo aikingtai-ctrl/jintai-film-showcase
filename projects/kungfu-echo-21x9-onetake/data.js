@@ -75,7 +75,7 @@ window.registerProject({
       "id": "REF-2",
       "name": "Ref2 · 左半阵四人（P01–P04）现代便装近景锚定图",
       "desc": "计春华（黑袖酒红夹克）、董志华（黑白拼肩连帽卫衣）、杜玉明（黑西装白立领衬衫）、王赤（卡其工装夹克）。",
-      "image": "media/img-13282ae07f3efe7f7567.jpg",
+      "image": "media/img-13282ae07f3efe7f7567.webp",
       "uses": 1
     },
     {
@@ -91,7 +91,7 @@ window.registerProject({
       "id": "QC-V4-CMP",
       "name": "V4 去灰超清精调前后对比图",
       "desc": "Seedance 2.5 V4 直出原片 vs 2520×1080 去灰超清精调版画质对比。",
-      "image": "media/img-d1071ead6892c5d740db.jpg",
+      "image": "media/img-d1071ead6892c5d740db.webp",
       "uses": 1
     },
     {
@@ -167,7 +167,7 @@ window.registerProject({
         },
         {
           "label": "@image2 左半阵四人锚定图",
-          "src": "media/img-13282ae07f3efe7f7567.jpg"
+          "src": "media/img-13282ae07f3efe7f7567.webp"
         },
         {
           "label": "@image3 右半阵四人锚定图",
@@ -175,7 +175,7 @@ window.registerProject({
         },
         {
           "label": "V4去灰超清前后对比",
-          "src": "media/img-d1071ead6892c5d740db.jpg"
+          "src": "media/img-d1071ead6892c5d740db.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kungfu-echo-21x9-onetake--dd39383adb965a373467.mp4",
@@ -253,7 +253,7 @@ window.registerProject({
     {
       "name": "V4 去灰超清精调前后对比图",
       "note": "画质精调对比图",
-      "src": "media/img-d1071ead6892c5d740db.jpg"
+      "src": "media/img-d1071ead6892c5d740db.webp"
     },
     {
       "name": "AI Video Canvas · 画布 349",

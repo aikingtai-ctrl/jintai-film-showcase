@@ -63,11 +63,11 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-d159dc46ec2bcb114023.png"
+          "src": "media/img-d159dc46ec2bcb114023.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-723847ce44e915993f01.png"
+          "src": "media/img-723847ce44e915993f01.webp"
         },
         {
           "label": "上传参考图",

@@ -65,15 +65,15 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-4cf98f87b23a3f378577.png"
+          "src": "media/img-4cf98f87b23a3f378577.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-641b20afa83d869a04fd.png"
+          "src": "media/img-641b20afa83d869a04fd.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-c0f0d8a03bf8bed61af3.png"
+          "src": "media/img-c0f0d8a03bf8bed61af3.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/dongbei-f4-duo-sync-16s--47523cd291f8d07882cd.mp4",
@@ -109,12 +109,12 @@ window.registerProject({
     {
       "name": "角色一新版造型卡",
       "note": "图 3 人物 · 森林绿夹克",
-      "src": "media/img-d8018ad1d8a817471ba7.png"
+      "src": "media/img-d8018ad1d8a817471ba7.webp"
     },
     {
       "name": "角色二新版造型卡",
       "note": "图 4 人物 · 焦糖开衫",
-      "src": "media/img-1c9f42bcf96ecd2a49c4.png"
+      "src": "media/img-1c9f42bcf96ecd2a49c4.webp"
     },
     {
       "name": "原视频参考",

@@ -72,13 +72,13 @@ window.registerProject({
       "id": "QA-4V",
       "name": "影视四联标准检视板_v2 (9.56 PASS)",
       "desc": "含品牌合规色卡、声谱包络、14 镜矩阵与 4 处 1:1 像素核验。",
-      "image": "media/img-11f0600d21d1eb3860ea.jpg"
+      "image": "media/img-11f0600d21d1eb3860ea.webp"
     },
     {
       "id": "QC-14",
       "name": "14 镜全量关键帧接触表_v2",
       "desc": "全片 S01–S14 逐镜关键帧与时间轴总表。",
-      "image": "media/img-5a5aef319fbe02a51128.jpg"
+      "image": "media/img-5a5aef319fbe02a51128.webp"
     }
   ],
   "shots": [
@@ -94,7 +94,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14镜关键帧接触表",
-          "src": "media/img-5a5aef319fbe02a51128.jpg"
+          "src": "media/img-5a5aef319fbe02a51128.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/hechuan-platform-guide-105s--a790c3254030e96a703b.mp4",
@@ -115,7 +115,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14镜关键帧接触表",
-          "src": "media/img-5a5aef319fbe02a51128.jpg"
+          "src": "media/img-5a5aef319fbe02a51128.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/hechuan-platform-guide-105s--68e38fc5fff80899dd70.mp4",
@@ -136,7 +136,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14镜关键帧接触表",
-          "src": "media/img-5a5aef319fbe02a51128.jpg"
+          "src": "media/img-5a5aef319fbe02a51128.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/hechuan-platform-guide-105s--12a6e3bdc6ee09e270da.mp4",
@@ -157,7 +157,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14镜关键帧接触表",
-          "src": "media/img-5a5aef319fbe02a51128.jpg"
+          "src": "media/img-5a5aef319fbe02a51128.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/hechuan-platform-guide-105s--f3560112add71cefdba5.mp4",
@@ -178,7 +178,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14镜关键帧接触表",
-          "src": "media/img-5a5aef319fbe02a51128.jpg"
+          "src": "media/img-5a5aef319fbe02a51128.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/hechuan-platform-guide-105s--c9811739755f3b23bed1.mp4",
@@ -199,7 +199,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14镜关键帧接触表",
-          "src": "media/img-5a5aef319fbe02a51128.jpg"
+          "src": "media/img-5a5aef319fbe02a51128.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/hechuan-platform-guide-105s--8168c6ff5c9acd24225f.mp4",
@@ -220,7 +220,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14镜关键帧接触表",
-          "src": "media/img-5a5aef319fbe02a51128.jpg"
+          "src": "media/img-5a5aef319fbe02a51128.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/hechuan-platform-guide-105s--3f88005270ac01e3a9bd.mp4",
@@ -241,7 +241,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14镜关键帧接触表",
-          "src": "media/img-5a5aef319fbe02a51128.jpg"
+          "src": "media/img-5a5aef319fbe02a51128.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/hechuan-platform-guide-105s--c689633bbea55a494d7e.mp4",
@@ -262,7 +262,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14镜关键帧接触表",
-          "src": "media/img-5a5aef319fbe02a51128.jpg"
+          "src": "media/img-5a5aef319fbe02a51128.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/hechuan-platform-guide-105s--c80cdf8dc7f087c6fcea.mp4",
@@ -283,7 +283,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14镜关键帧接触表",
-          "src": "media/img-5a5aef319fbe02a51128.jpg"
+          "src": "media/img-5a5aef319fbe02a51128.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/hechuan-platform-guide-105s--cab4f02d13a332b8065c.mp4",
@@ -304,7 +304,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14镜关键帧接触表",
-          "src": "media/img-5a5aef319fbe02a51128.jpg"
+          "src": "media/img-5a5aef319fbe02a51128.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/hechuan-platform-guide-105s--97e4d10869aaa2c719f4.mp4",
@@ -325,7 +325,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14镜关键帧接触表",
-          "src": "media/img-5a5aef319fbe02a51128.jpg"
+          "src": "media/img-5a5aef319fbe02a51128.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/hechuan-platform-guide-105s--603911bce5a28891091d.mp4",
@@ -346,7 +346,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14镜关键帧接触表",
-          "src": "media/img-5a5aef319fbe02a51128.jpg"
+          "src": "media/img-5a5aef319fbe02a51128.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/hechuan-platform-guide-105s--c4b13c45c973b4883e30.mp4",
@@ -367,7 +367,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14镜关键帧接触表",
-          "src": "media/img-5a5aef319fbe02a51128.jpg"
+          "src": "media/img-5a5aef319fbe02a51128.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/hechuan-platform-guide-105s--9cdb35b4ea26ee982133.mp4",
@@ -405,12 +405,12 @@ window.registerProject({
     },
     {
       "name": "影视四联标准检视板_v2.jpg",
-      "src": "media/img-11f0600d21d1eb3860ea.jpg",
+      "src": "media/img-11f0600d21d1eb3860ea.webp",
       "note": "9.56 分终审检视板"
     },
     {
       "name": "14镜全量关键帧接触表_v2.jpg",
-      "src": "media/img-5a5aef319fbe02a51128.jpg",
+      "src": "media/img-5a5aef319fbe02a51128.webp",
       "note": "14 镜全量接触表"
     }
   ]

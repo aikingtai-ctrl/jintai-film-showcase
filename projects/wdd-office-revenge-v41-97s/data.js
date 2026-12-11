@@ -50,13 +50,13 @@ window.registerProject({
     {
       "id": "QA01",
       "name": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-      "image": "media/img-d9d9131f4e346385cb0d.jpg",
+      "image": "media/img-d9d9131f4e346385cb0d.webp",
       "desc": "V4.1 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA02",
       "name": "QA02_职场反杀_V4整场一致终版_关键特写2.5x核验板",
-      "image": "media/img-20fec1c04ec736f2b755.jpg",
+      "image": "media/img-20fec1c04ec736f2b755.webp",
       "desc": "V4.1 终版验收图卡；来源与哈希见本地账本。"
     },
     {
@@ -84,7 +84,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -105,7 +105,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -126,7 +126,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -147,7 +147,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -168,7 +168,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -189,7 +189,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -210,7 +210,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -231,7 +231,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -252,7 +252,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -273,7 +273,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -294,7 +294,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -315,7 +315,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -336,7 +336,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -357,7 +357,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -378,7 +378,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -399,7 +399,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -420,7 +420,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -441,7 +441,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -462,7 +462,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -483,7 +483,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -504,7 +504,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -525,7 +525,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -546,7 +546,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -567,7 +567,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -588,7 +588,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -609,7 +609,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -630,7 +630,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -651,7 +651,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -672,7 +672,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -693,7 +693,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -714,7 +714,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -735,7 +735,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -756,7 +756,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -777,7 +777,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -798,7 +798,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     },
@@ -819,7 +819,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_职场反杀_V4整场一致终版_全片16帧对比表",
-          "src": "media/img-d9d9131f4e346385cb0d.jpg"
+          "src": "media/img-d9d9131f4e346385cb0d.webp"
         }
       ]
     }

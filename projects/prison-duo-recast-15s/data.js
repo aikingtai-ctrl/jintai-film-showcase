@@ -73,7 +73,7 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-15464d4b278605b2b3de.png"
+          "src": "media/img-15464d4b278605b2b3de.webp"
         },
         {
           "label": "上传参考图",
@@ -81,11 +81,11 @@ window.registerProject({
         },
         {
           "label": "上传参考图",
-          "src": "media/img-811fe50d238faaed4167.png"
+          "src": "media/img-811fe50d238faaed4167.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-58ae72530e66bdb31ca1.png"
+          "src": "media/img-58ae72530e66bdb31ca1.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/prison-duo-recast-15s--15066cc924bc01961330.mp4",

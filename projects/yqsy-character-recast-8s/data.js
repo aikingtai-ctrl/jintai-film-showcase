@@ -64,11 +64,11 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-dfcaf2908bbb704f065b.png"
+          "src": "media/img-dfcaf2908bbb704f065b.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-a7b5c8394e95881c1e2e.png"
+          "src": "media/img-a7b5c8394e95881c1e2e.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/yqsy-character-recast-8s--69735446cd0e7efffd53.mp4",

@@ -50,19 +50,19 @@ window.registerProject({
     {
       "id": "QA01",
       "name": "11月13日_04_天台烈焰大片_H3成片十二帧抽检表",
-      "image": "media/img-f46fea76c00d3cf40c8b.jpg",
+      "image": "media/img-f46fea76c00d3cf40c8b.webp",
       "desc": "交付版 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA02",
       "name": "11月13日_05_原片视频1vs成片图2_关键名场面1比1对比表",
-      "image": "media/img-60eede9995e22650ee05.jpg",
+      "image": "media/img-60eede9995e22650ee05.webp",
       "desc": "交付版 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA03",
       "name": "11月13日_00_主角暗夜烈焰硬汉造型设计定妆总卡",
-      "image": "media/img-64dcaeaa74080d2f6f5a.png",
+      "image": "media/img-64dcaeaa74080d2f6f5a.webp",
       "desc": "交付版 终版验收图卡；来源与哈希见本地账本。"
     }
   ],
@@ -83,7 +83,7 @@ window.registerProject({
       "refs": [
         {
           "label": "11月13日_04_天台烈焰大片_H3成片十二帧抽检表",
-          "src": "media/img-f46fea76c00d3cf40c8b.jpg"
+          "src": "media/img-f46fea76c00d3cf40c8b.webp"
         }
       ]
     },
@@ -103,7 +103,7 @@ window.registerProject({
       "refs": [
         {
           "label": "11月13日_04_天台烈焰大片_H3成片十二帧抽检表",
-          "src": "media/img-f46fea76c00d3cf40c8b.jpg"
+          "src": "media/img-f46fea76c00d3cf40c8b.webp"
         }
       ]
     }

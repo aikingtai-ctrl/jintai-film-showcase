@@ -71,7 +71,7 @@ window.registerProject({
       "id": "QC-12",
       "name": "十二镜真片成片抽帧检视板",
       "desc": "覆盖 S01–S12 全流程的实拍成片抽帧核验图。",
-      "image": "media/img-2fc46dded79f15e47c03.jpg"
+      "image": "media/img-2fc46dded79f15e47c03.webp"
     }
   ],
   "shots": [
@@ -440,7 +440,7 @@ window.registerProject({
     },
     {
       "name": "04_十二镜真片成片抽帧检视板.jpg",
-      "src": "media/img-2fc46dded79f15e47c03.jpg",
+      "src": "media/img-2fc46dded79f15e47c03.webp",
       "note": "十二镜真片成片抽帧检视板"
     }
   ]

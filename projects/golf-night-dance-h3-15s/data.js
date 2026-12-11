@@ -66,8 +66,8 @@ window.registerProject({
       "name": "高尔夫运动造型总卡",
       "role": "主角总卡",
       "look": "银框细金属眼镜配高尔夫休闲运动服饰。",
-      "image": "media/img-1b8b0952306949a3d86a.png",
-      "ref": "media/img-b388357e246aec7d1e16.png",
+      "image": "media/img-1b8b0952306949a3d86a.webp",
+      "ref": "media/img-b388357e246aec7d1e16.webp",
       "uses": 1
     },
     {
@@ -75,7 +75,7 @@ window.registerProject({
       "name": "高尔夫半身特写灰底母图",
       "role": "面部细锁锚点",
       "look": "短卷发与鼻梁眼镜细节对齐。",
-      "image": "media/img-1ae8deee9d30ea7e886e.png",
+      "image": "media/img-1ae8deee9d30ea7e886e.webp",
       "uses": 1
     }
   ],
@@ -84,7 +84,7 @@ window.registerProject({
       "id": "SCN-GOLF",
       "name": "夜间高尔夫首帧与热舞目标板",
       "desc": "锁死夜灯照明光路与人物站位比例。",
-      "image": "media/img-8e0bfe9876b0b3bb7d48.png",
+      "image": "media/img-8e0bfe9876b0b3bb7d48.webp",
       "uses": 1
     }
   ],
@@ -93,13 +93,13 @@ window.registerProject({
       "id": "QC-12",
       "name": "成片十二帧跨时段抽检表",
       "desc": "覆盖 0–15s 跳跃摆臂与眼镜稳定性的 12 帧网格核验。",
-      "image": "media/img-b7f595f6b2c0b13c96d7.jpg"
+      "image": "media/img-b7f595f6b2c0b13c96d7.webp"
     },
     {
       "id": "QC-V1V2",
       "name": "V1 僵笑 vs V2 自然神态 1:1 对比表",
       "desc": "V1 与 V2 五官肌肉自然度放大对比。",
-      "image": "media/img-3683a83c5075a2cdd997.jpg"
+      "image": "media/img-3683a83c5075a2cdd997.webp"
     }
   ],
   "shots": [
@@ -115,11 +115,11 @@ window.registerProject({
       "refs": [
         {
           "label": "夜间高尔夫首帧与热舞目标板",
-          "src": "media/img-8e0bfe9876b0b3bb7d48.png"
+          "src": "media/img-8e0bfe9876b0b3bb7d48.webp"
         },
         {
           "label": "V1僵笑 vs V2自然神态对比表",
-          "src": "media/img-3683a83c5075a2cdd997.jpg"
+          "src": "media/img-3683a83c5075a2cdd997.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/golf-night-dance-h3-15s--b8e2c5430796f3ea826a.mp4",
@@ -157,17 +157,17 @@ window.registerProject({
     },
     {
       "name": "7703565034052519923_01_主角高尔夫运动造型设计定妆总卡.png",
-      "src": "media/img-1b8b0952306949a3d86a.png",
+      "src": "media/img-1b8b0952306949a3d86a.webp",
       "note": "造型总卡"
     },
     {
       "name": "7703565034052519923_03_高尔夫热舞_H3成片十二帧抽检表.jpg",
-      "src": "media/img-b7f595f6b2c0b13c96d7.jpg",
+      "src": "media/img-b7f595f6b2c0b13c96d7.webp",
       "note": "十二帧抽检表"
     },
     {
       "name": "7703565034052519923_04_V1僵笑vsV2自然神态_面部1比1精修对比表.jpg",
-      "src": "media/img-3683a83c5075a2cdd997.jpg",
+      "src": "media/img-3683a83c5075a2cdd997.webp",
       "note": "V1/V2 精修对比"
     }
   ]

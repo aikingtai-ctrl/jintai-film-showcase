@@ -68,7 +68,7 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-d7751e0a21cd29695310.png"
+          "src": "media/img-d7751e0a21cd29695310.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/jinyi-market-fight--a6904caaad75204bfa6b.mp4",

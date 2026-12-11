@@ -64,7 +64,7 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-459271e3962821fd57e4.png"
+          "src": "media/img-459271e3962821fd57e4.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/sleepy-glasses-recast-7s--032cb0c76f22eaa0d020.mp4",

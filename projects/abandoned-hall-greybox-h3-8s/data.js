@@ -72,7 +72,7 @@ window.registerProject({
       "name": "CHR_01 · 左翼女探员（林）",
       "role": "近景 OTS 主导",
       "look": "齐颌短发、黑战术背心、右前臂手电与银色手枪。",
-      "image": "media/img-d8a5639959919ab2a3c6.png",
+      "image": "media/img-d8a5639959919ab2a3c6.webp",
       "uses": 4
     },
     {
@@ -80,7 +80,7 @@ window.registerProject({
       "name": "CHR_02 · 右翼男搭档（陈）",
       "role": "+2.0m 前哨火力",
       "look": "寸头、军绿野战夹克黑背心、哑光黑手枪。",
-      "image": "media/img-a6b2fbf6027bf9909dfe.png",
+      "image": "media/img-a6b2fbf6027bf9909dfe.webp",
       "uses": 4
     }
   ],
@@ -89,7 +89,7 @@ window.registerProject({
       "id": "SCN-01",
       "name": "SCN_01 · 废弃潮湿工业展馆",
       "desc": "裂缝积水混凝土地面、承重柱、锈蚀玻璃隔断与钢梯。",
-      "image": "media/img-b90cfce1833071bd5af4.png",
+      "image": "media/img-b90cfce1833071bd5af4.webp",
       "uses": 4
     }
   ],
@@ -98,7 +98,7 @@ window.registerProject({
       "id": "BLUEPRINT",
       "name": "正交米制俯视空间蓝图 (m)",
       "desc": "16.5m × 24.0m 空间布局、轨迹长度 5.666m 与 0.5947m 净空标注。",
-      "image": "media/img-d5f721b890915c6ee331.png"
+      "image": "media/img-d5f721b890915c6ee331.webp"
     },
     {
       "id": "AUDIT-4V",
@@ -110,7 +110,7 @@ window.registerProject({
       "id": "R3-8PT",
       "name": "Round 3 候选 8 点位对比表",
       "desc": "4 路候选跨 8 帧位均匀一致抽检。",
-      "image": "media/img-eda05cfc5551ddd0fc5c.jpg"
+      "image": "media/img-eda05cfc5551ddd0fc5c.webp"
     }
   ],
   "shots": [
@@ -242,7 +242,7 @@ window.registerProject({
     },
     {
       "name": "Orthographic_Metric_Blueprint_m.png",
-      "src": "media/img-d5f721b890915c6ee331.png",
+      "src": "media/img-d5f721b890915c6ee331.webp",
       "note": "正交米制蓝图"
     }
   ]

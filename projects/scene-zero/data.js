@@ -31,7 +31,7 @@ window.registerProject({
       "id": "R01",
       "name": "R01_她_角色设定板",
       "kind": "人物",
-      "image": "media/img-15c8b2af34c2aa54e8c6.png",
+      "image": "media/img-15c8b2af34c2aa54e8c6.webp",
       "uses": 16,
       "nodeId": "kay_gehMHHMl8eQtFrkUM",
       "audio": ""
@@ -40,7 +40,7 @@ window.registerProject({
       "id": "R02",
       "name": "R02_片中角色_角色设定板",
       "kind": "人物",
-      "image": "media/img-e36cd9faae2a63ef0340.png",
+      "image": "media/img-e36cd9faae2a63ef0340.webp",
       "uses": 10,
       "nodeId": "gPUgP00xA8Dt34FWRpmBs"
     },
@@ -48,7 +48,7 @@ window.registerProject({
       "id": "R03",
       "name": "R03_学生_角色设定板",
       "kind": "人物",
-      "image": "media/img-a81505b8e951106f80a6.png",
+      "image": "media/img-a81505b8e951106f80a6.webp",
       "uses": 10,
       "nodeId": "rjGNVMxepJw4HGwtgCV40"
     },
@@ -56,7 +56,7 @@ window.registerProject({
       "id": "R04",
       "name": "R04_教师_角色设定板",
       "kind": "人物",
-      "image": "media/img-821780192037003e0f80.png",
+      "image": "media/img-821780192037003e0f80.webp",
       "uses": 10,
       "nodeId": "Q7cC16qsGWREu6__qJuS_"
     },
@@ -64,7 +64,7 @@ window.registerProject({
       "id": "R05",
       "name": "R05_表演者_角色设定板",
       "kind": "人物",
-      "image": "media/img-c0a61fa99e6cedab6dec.png",
+      "image": "media/img-c0a61fa99e6cedab6dec.webp",
       "uses": 8,
       "nodeId": "m1o_SD8Zpy3hyhzxu95Mf"
     },
@@ -72,7 +72,7 @@ window.registerProject({
       "id": "R06",
       "name": "R06_摄影学生_角色设定板",
       "kind": "人物",
-      "image": "media/img-719e86d0fdf04b06b428.png",
+      "image": "media/img-719e86d0fdf04b06b428.webp",
       "uses": 9,
       "nodeId": "xcmGAYvyRf4jFWZ9Hk-C-"
     },
@@ -80,7 +80,7 @@ window.registerProject({
       "id": "R07",
       "name": "R07_美术学生_角色设定板",
       "kind": "人物",
-      "image": "media/img-335eff14e1451289230b.png",
+      "image": "media/img-335eff14e1451289230b.webp",
       "uses": 9,
       "nodeId": "_F-f3rRDE0zfsv0T70nBC"
     },
@@ -88,7 +88,7 @@ window.registerProject({
       "id": "R08",
       "name": "R08_录音学生_角色设定板",
       "kind": "人物",
-      "image": "media/img-2f4002acda6c575ef000.png",
+      "image": "media/img-2f4002acda6c575ef000.webp",
       "uses": 7,
       "nodeId": "hJYAweRyBbQO6Jt0kWv57"
     },
@@ -96,7 +96,7 @@ window.registerProject({
       "id": "R09",
       "name": "R09_金泰创作人员_角色设定板",
       "kind": "人物",
-      "image": "media/img-09eced8251c172376fd8.png",
+      "image": "media/img-09eced8251c172376fd8.webp",
       "uses": 3,
       "nodeId": "JDEf8bP3-6nosggpEKqZv"
     },
@@ -104,7 +104,7 @@ window.registerProject({
       "id": "R10",
       "name": "R10_场记人员_无脸服装参考_角色设定板",
       "kind": "人物",
-      "image": "media/img-847f825a52cc5f0ee907.png",
+      "image": "media/img-847f825a52cc5f0ee907.webp",
       "uses": 0,
       "nodeId": "5Mrf0ssX5isVAoMfdgbUo"
     },
@@ -112,7 +112,7 @@ window.registerProject({
       "id": "R11",
       "name": "R11_签约嘉宾_服装参考_角色设定板",
       "kind": "人物",
-      "image": "media/img-c51981587c0c7a61a210.png",
+      "image": "media/img-c51981587c0c7a61a210.webp",
       "uses": 0,
       "nodeId": "2gGYSx0GYieYcaAusN102"
     },
@@ -120,7 +120,7 @@ window.registerProject({
       "id": "角色 #22",
       "name": "角色 #22",
       "kind": "人物",
-      "image": "media/img-dbc386f178fac879cd6e.png",
+      "image": "media/img-dbc386f178fac879cd6e.webp",
       "uses": 4,
       "nodeId": "_Ooyv0A5GaH3YHhbjCSdW"
     },
@@ -128,7 +128,7 @@ window.registerProject({
       "id": "角色 #34",
       "name": "角色 #34",
       "kind": "人物",
-      "image": "media/img-6df3b4428783dec5dc59.png",
+      "image": "media/img-6df3b4428783dec5dc59.webp",
       "uses": 4,
       "nodeId": "sBJBbgiCKtkWw8yVmKXWW"
     },
@@ -136,7 +136,7 @@ window.registerProject({
       "id": "角色 #35",
       "name": "角色 #35",
       "kind": "人物",
-      "image": "media/img-eb410ecbb0dc47379c7a.png",
+      "image": "media/img-eb410ecbb0dc47379c7a.webp",
       "uses": 4,
       "nodeId": "EdvyxPBLfwStAx2LVEfcS"
     },
@@ -144,7 +144,7 @@ window.registerProject({
       "id": "角色 #36",
       "name": "角色 #36",
       "kind": "人物",
-      "image": "media/img-d1136a43b7bc3b135cc9.png",
+      "image": "media/img-d1136a43b7bc3b135cc9.webp",
       "uses": 4,
       "nodeId": "mupk6lO-b7CtP0cTlHopu"
     },
@@ -152,7 +152,7 @@ window.registerProject({
       "id": "角色 #37",
       "name": "角色 #37",
       "kind": "人物",
-      "image": "media/img-a7759a4e39a4b0951f15.png",
+      "image": "media/img-a7759a4e39a4b0951f15.webp",
       "uses": 3,
       "nodeId": "_BnYVkK63s4JlF8XyglGF"
     },
@@ -160,7 +160,7 @@ window.registerProject({
       "id": "角色 #38",
       "name": "角色 #38",
       "kind": "人物",
-      "image": "media/img-c1af5e0e4fb1847c6a69.png",
+      "image": "media/img-c1af5e0e4fb1847c6a69.webp",
       "uses": 1,
       "nodeId": "Xrr51zi-JCjoHHfqP7f1z"
     }
@@ -170,7 +170,7 @@ window.registerProject({
       "id": "01_办公区_创意汇流_",
       "name": "01_办公区_创意汇流_21比9",
       "kind": "场景",
-      "image": "media/img-8e22adb02740806b1082.png",
+      "image": "media/img-8e22adb02740806b1082.webp",
       "uses": 0,
       "nodeId": "d_lJAZzdfvHqOYLLpjjfH"
     },
@@ -178,7 +178,7 @@ window.registerProject({
       "id": "02_共创工位_创意被接",
       "name": "02_共创工位_创意被接住_21比9",
       "kind": "场景",
-      "image": "media/img-be6cd5c22d69a8e546f3.png",
+      "image": "media/img-be6cd5c22d69a8e546f3.webp",
       "uses": 0,
       "nodeId": "2rPrUAjtuM2mu9uZqb2hd"
     },
@@ -186,7 +186,7 @@ window.registerProject({
       "id": "03_机房通道_无声运转",
       "name": "03_机房通道_无声运转_21比9",
       "kind": "场景",
-      "image": "media/img-5ded18afcb9bb01fa857.png",
+      "image": "media/img-5ded18afcb9bb01fa857.webp",
       "uses": 0,
       "nodeId": "-toRB64Mw-H3Kb4Xjq469"
     },
@@ -194,7 +194,7 @@ window.registerProject({
       "id": "04_机柜_算力承接_2",
       "name": "04_机柜_算力承接_21比9",
       "kind": "场景",
-      "image": "media/img-3b171a11b2ab870f8ed0.png",
+      "image": "media/img-3b171a11b2ab870f8ed0.webp",
       "uses": 0,
       "nodeId": "A_lIy4b2-4CxuddnHqFug"
     },
@@ -202,7 +202,7 @@ window.registerProject({
       "id": "05_签约全景_电影走向",
       "name": "05_签约全景_电影走向现实_21比9",
       "kind": "场景",
-      "image": "media/img-3751bef7bac64442bfb6.png",
+      "image": "media/img-3751bef7bac64442bfb6.webp",
       "uses": 1,
       "nodeId": "gRwJBHq3yJylKPv-puNWX"
     },
@@ -210,7 +210,7 @@ window.registerProject({
       "id": "06_签约桌面_白纸成为",
       "name": "06_签约桌面_白纸成为现实_21比9",
       "kind": "场景",
-      "image": "media/img-f27d9ec4ee609210eac3.png",
+      "image": "media/img-f27d9ec4ee609210eac3.webp",
       "uses": 0,
       "nodeId": "Cp854cPuHeNLE0OZdqcnS"
     },
@@ -218,7 +218,7 @@ window.registerProject({
       "id": "S01",
       "name": "S01_场景_未来城_21比9",
       "kind": "场景",
-      "image": "media/img-90202466818301f88d34.png",
+      "image": "media/img-90202466818301f88d34.webp",
       "uses": 3,
       "nodeId": "5GKoB9Lxf9FN8sw5Y2nA3"
     },
@@ -226,7 +226,7 @@ window.registerProject({
       "id": "S02",
       "name": "S02_场景_未来片场_21比9",
       "kind": "场景",
-      "image": "media/img-7a15be5b55a8308e5096.png",
+      "image": "media/img-7a15be5b55a8308e5096.webp",
       "uses": 11,
       "nodeId": "Ts5jn5RSzlLyymp3NnLdi"
     },
@@ -234,7 +234,7 @@ window.registerProject({
       "id": "S03",
       "name": "S03_场景_风雪古城_21比9",
       "kind": "场景",
-      "image": "media/img-eecacf8537b8fa49e025.png",
+      "image": "media/img-eecacf8537b8fa49e025.webp",
       "uses": 4,
       "nodeId": "S2Ey5H1cHuKRcI1mWR_oc"
     },
@@ -242,7 +242,7 @@ window.registerProject({
       "id": "S04",
       "name": "S04_场景_光门_21比9",
       "kind": "场景",
-      "image": "media/img-d61878e7dad5ba5fe293.png",
+      "image": "media/img-d61878e7dad5ba5fe293.webp",
       "uses": 7,
       "nodeId": "lfuqE3zcgVJpfUviLPHIX"
     },
@@ -250,7 +250,7 @@ window.registerProject({
       "id": "S05",
       "name": "S05_场景_时间通道_21比9",
       "kind": "场景",
-      "image": "media/img-6807e4d8a07a1a114ee1.png",
+      "image": "media/img-6807e4d8a07a1a114ee1.webp",
       "uses": 2,
       "nodeId": "zZdEgmh9xcAPdOG5wfQVH"
     },
@@ -258,7 +258,7 @@ window.registerProject({
       "id": "S06",
       "name": "S06_场景_手稿桌_21比9",
       "kind": "场景",
-      "image": "media/img-8547def09e0e2c580125.png",
+      "image": "media/img-8547def09e0e2c580125.webp",
       "uses": 3,
       "nodeId": "EdhakMi8gLKh3pLxS4oFj"
     },
@@ -266,7 +266,7 @@ window.registerProject({
       "id": "S07",
       "name": "S07_场景_创意墙_21比9",
       "kind": "场景",
-      "image": "media/img-50b4c18cdf52bf753cba.png",
+      "image": "media/img-50b4c18cdf52bf753cba.webp",
       "uses": 2,
       "nodeId": "Qltq0Qf_G66lmvGkLk-od"
     },
@@ -274,7 +274,7 @@ window.registerProject({
       "id": "S08",
       "name": "S08_场景_训练棚_21比9",
       "kind": "场景",
-      "image": "media/img-8c9e0f2a947aadec8146.png",
+      "image": "media/img-8c9e0f2a947aadec8146.webp",
       "uses": 2,
       "nodeId": "jwRkvsJuGohCiw94jam14"
     },
@@ -282,7 +282,7 @@ window.registerProject({
       "id": "S09",
       "name": "S09_场景_美术桌_21比9",
       "kind": "场景",
-      "image": "media/img-459b98dfa3487ce0347c.png",
+      "image": "media/img-459b98dfa3487ce0347c.webp",
       "uses": 1,
       "nodeId": "R2l8dtS36ZfZBzdxa1q3K"
     },
@@ -290,7 +290,7 @@ window.registerProject({
       "id": "S10",
       "name": "S10_场景_预演空间_21比9",
       "kind": "场景",
-      "image": "media/img-053ee32d6f30e1ac6498.png",
+      "image": "media/img-053ee32d6f30e1ac6498.webp",
       "uses": 4,
       "nodeId": "OlIeE2jEbj1qVMiL8478-"
     },
@@ -298,7 +298,7 @@ window.registerProject({
       "id": "S11",
       "name": "S11_场景_录音间_21比9",
       "kind": "场景",
-      "image": "media/img-99443daa44b3c9da01bb.png",
+      "image": "media/img-99443daa44b3c9da01bb.webp",
       "uses": 1,
       "nodeId": "6Q6nybJWyk0IpwovoS2w6"
     },
@@ -306,7 +306,7 @@ window.registerProject({
       "id": "S12",
       "name": "S12_场景_共创工作台_21比9",
       "kind": "场景",
-      "image": "media/img-077c15fa39ea3ec28051.png",
+      "image": "media/img-077c15fa39ea3ec28051.webp",
       "uses": 4,
       "nodeId": "NaPR5A4BSoNIkdnjU6zT_"
     },
@@ -314,7 +314,7 @@ window.registerProject({
       "id": "S13",
       "name": "S13_场景_档案屏_21比9",
       "kind": "场景",
-      "image": "media/img-5c41a9c539b484b8bc56.png",
+      "image": "media/img-5c41a9c539b484b8bc56.webp",
       "uses": 3,
       "nodeId": "9ZtezeuaGlN3NutT3TUvt"
     },
@@ -322,7 +322,7 @@ window.registerProject({
       "id": "S14",
       "name": "S14_场景_签约桌_21比9",
       "kind": "场景",
-      "image": "media/img-294b844beb965a326dcf.png",
+      "image": "media/img-294b844beb965a326dcf.webp",
       "uses": 1,
       "nodeId": "Bz_T0wG0V3RMwrtveYeyg"
     },
@@ -330,7 +330,7 @@ window.registerProject({
       "id": "S15",
       "name": "S15_场景_仪式舞台_21比9",
       "kind": "场景",
-      "image": "media/img-0d3f49cc0f614706a3ad.png",
+      "image": "media/img-0d3f49cc0f614706a3ad.webp",
       "uses": 0,
       "nodeId": "Jt3hoNzPM6jcQpj6tgaQp"
     }
@@ -457,7 +457,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S01_场景_未来城_21比9",
-          "src": "media/img-90202466818301f88d34.png"
+          "src": "media/img-90202466818301f88d34.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--861f8f42a5b1054c375b.mp4",
@@ -489,7 +489,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S02_场景_未来片场_21比9",
-          "src": "media/img-7a15be5b55a8308e5096.png"
+          "src": "media/img-7a15be5b55a8308e5096.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--cde40c05b9a12c23729c.mp4",
@@ -523,11 +523,11 @@ window.registerProject({
       "refs": [
         {
           "label": "S02_场景_未来片场_21比9",
-          "src": "media/img-7a15be5b55a8308e5096.png"
+          "src": "media/img-7a15be5b55a8308e5096.webp"
         },
         {
           "label": "R01_她_角色设定板",
-          "src": "media/img-15c8b2af34c2aa54e8c6.png"
+          "src": "media/img-15c8b2af34c2aa54e8c6.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--15b8ba669b31bf546f88.mp4",
@@ -561,11 +561,11 @@ window.registerProject({
       "refs": [
         {
           "label": "R01_她_角色设定板",
-          "src": "media/img-15c8b2af34c2aa54e8c6.png"
+          "src": "media/img-15c8b2af34c2aa54e8c6.webp"
         },
         {
           "label": "S01_场景_未来城_21比9",
-          "src": "media/img-90202466818301f88d34.png"
+          "src": "media/img-90202466818301f88d34.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--64709d4ad977ffac60ad.mp4",
@@ -599,11 +599,11 @@ window.registerProject({
       "refs": [
         {
           "label": "S03_场景_风雪古城_21比9",
-          "src": "media/img-eecacf8537b8fa49e025.png"
+          "src": "media/img-eecacf8537b8fa49e025.webp"
         },
         {
           "label": "R02_片中角色_角色设定板",
-          "src": "media/img-e36cd9faae2a63ef0340.png"
+          "src": "media/img-e36cd9faae2a63ef0340.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--87036ddabfe9e3d83a21.mp4",
@@ -637,11 +637,11 @@ window.registerProject({
       "refs": [
         {
           "label": "R02_片中角色_角色设定板",
-          "src": "media/img-e36cd9faae2a63ef0340.png"
+          "src": "media/img-e36cd9faae2a63ef0340.webp"
         },
         {
           "label": "S03_场景_风雪古城_21比9",
-          "src": "media/img-eecacf8537b8fa49e025.png"
+          "src": "media/img-eecacf8537b8fa49e025.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--e7d57391719ac705e210.mp4",
@@ -675,11 +675,11 @@ window.registerProject({
       "refs": [
         {
           "label": "R02_片中角色_角色设定板",
-          "src": "media/img-e36cd9faae2a63ef0340.png"
+          "src": "media/img-e36cd9faae2a63ef0340.webp"
         },
         {
           "label": "S04_场景_光门_21比9",
-          "src": "media/img-d61878e7dad5ba5fe293.png"
+          "src": "media/img-d61878e7dad5ba5fe293.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--726ee7f70198998f3ab7.mp4",
@@ -713,11 +713,11 @@ window.registerProject({
       "refs": [
         {
           "label": "S04_场景_光门_21比9",
-          "src": "media/img-d61878e7dad5ba5fe293.png"
+          "src": "media/img-d61878e7dad5ba5fe293.webp"
         },
         {
           "label": "R02_片中角色_角色设定板",
-          "src": "media/img-e36cd9faae2a63ef0340.png"
+          "src": "media/img-e36cd9faae2a63ef0340.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--855ef542b8d52eb199f5.mp4",
@@ -751,11 +751,11 @@ window.registerProject({
       "refs": [
         {
           "label": "S04_场景_光门_21比9",
-          "src": "media/img-d61878e7dad5ba5fe293.png"
+          "src": "media/img-d61878e7dad5ba5fe293.webp"
         },
         {
           "label": "R02_片中角色_角色设定板",
-          "src": "media/img-e36cd9faae2a63ef0340.png"
+          "src": "media/img-e36cd9faae2a63ef0340.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--5503a287c2d95671a288.mp4",
@@ -789,11 +789,11 @@ window.registerProject({
       "refs": [
         {
           "label": "S03_场景_风雪古城_21比9",
-          "src": "media/img-eecacf8537b8fa49e025.png"
+          "src": "media/img-eecacf8537b8fa49e025.webp"
         },
         {
           "label": "R02_片中角色_角色设定板",
-          "src": "media/img-e36cd9faae2a63ef0340.png"
+          "src": "media/img-e36cd9faae2a63ef0340.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--30fd57b878d971adce95.mp4",
@@ -831,11 +831,11 @@ window.registerProject({
         },
         {
           "label": "R01_她_角色设定板",
-          "src": "media/img-15c8b2af34c2aa54e8c6.png"
+          "src": "media/img-15c8b2af34c2aa54e8c6.webp"
         },
         {
           "label": "S02_场景_未来片场_21比9",
-          "src": "media/img-7a15be5b55a8308e5096.png"
+          "src": "media/img-7a15be5b55a8308e5096.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--c77873c38346e46402e4.mp4",
@@ -867,7 +867,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S04_场景_光门_21比9",
-          "src": "media/img-d61878e7dad5ba5fe293.png"
+          "src": "media/img-d61878e7dad5ba5fe293.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--22685bd19a86a40c47aa.mp4",
@@ -906,11 +906,11 @@ window.registerProject({
       "refs": [
         {
           "label": "S04_场景_光门_21比9",
-          "src": "media/img-d61878e7dad5ba5fe293.png"
+          "src": "media/img-d61878e7dad5ba5fe293.webp"
         },
         {
           "label": "R01_她_角色设定板",
-          "src": "media/img-15c8b2af34c2aa54e8c6.png"
+          "src": "media/img-15c8b2af34c2aa54e8c6.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--af90f383b6a8862b416e.mp4",
@@ -942,7 +942,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S05_场景_时间通道_21比9",
-          "src": "media/img-6807e4d8a07a1a114ee1.png"
+          "src": "media/img-6807e4d8a07a1a114ee1.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--662ab5b64c75cf30e017.mp4",
@@ -976,11 +976,11 @@ window.registerProject({
       "refs": [
         {
           "label": "R03_学生_角色设定板",
-          "src": "media/img-a81505b8e951106f80a6.png"
+          "src": "media/img-a81505b8e951106f80a6.webp"
         },
         {
           "label": "S06_场景_手稿桌_21比9",
-          "src": "media/img-8547def09e0e2c580125.png"
+          "src": "media/img-8547def09e0e2c580125.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--80365212290311a743f6.mp4",
@@ -1014,11 +1014,11 @@ window.registerProject({
       "refs": [
         {
           "label": "R03_学生_角色设定板",
-          "src": "media/img-a81505b8e951106f80a6.png"
+          "src": "media/img-a81505b8e951106f80a6.webp"
         },
         {
           "label": "S06_场景_手稿桌_21比9",
-          "src": "media/img-8547def09e0e2c580125.png"
+          "src": "media/img-8547def09e0e2c580125.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--9008ec1958030930f114.mp4",
@@ -1052,11 +1052,11 @@ window.registerProject({
       "refs": [
         {
           "label": "R03_学生_角色设定板",
-          "src": "media/img-a81505b8e951106f80a6.png"
+          "src": "media/img-a81505b8e951106f80a6.webp"
         },
         {
           "label": "S06_场景_手稿桌_21比9",
-          "src": "media/img-8547def09e0e2c580125.png"
+          "src": "media/img-8547def09e0e2c580125.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--5efd993f70323d7f7129.mp4",
@@ -1090,23 +1090,23 @@ window.registerProject({
       "refs": [
         {
           "label": "R04_教师_角色设定板",
-          "src": "media/img-821780192037003e0f80.png"
+          "src": "media/img-821780192037003e0f80.webp"
         },
         {
           "label": "R06_摄影学生_角色设定板",
-          "src": "media/img-719e86d0fdf04b06b428.png"
+          "src": "media/img-719e86d0fdf04b06b428.webp"
         },
         {
           "label": "R03_学生_角色设定板",
-          "src": "media/img-a81505b8e951106f80a6.png"
+          "src": "media/img-a81505b8e951106f80a6.webp"
         },
         {
           "label": "R07_美术学生_角色设定板",
-          "src": "media/img-335eff14e1451289230b.png"
+          "src": "media/img-335eff14e1451289230b.webp"
         },
         {
           "label": "S07_场景_创意墙_21比9",
-          "src": "media/img-50b4c18cdf52bf753cba.png"
+          "src": "media/img-50b4c18cdf52bf753cba.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--358bdfcc5d68ffe9dc12.mp4",
@@ -1140,11 +1140,11 @@ window.registerProject({
       "refs": [
         {
           "label": "S07_场景_创意墙_21比9",
-          "src": "media/img-50b4c18cdf52bf753cba.png"
+          "src": "media/img-50b4c18cdf52bf753cba.webp"
         },
         {
           "label": "R02_片中角色_角色设定板",
-          "src": "media/img-e36cd9faae2a63ef0340.png"
+          "src": "media/img-e36cd9faae2a63ef0340.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--c4cd0d3945815f0777ab.mp4",
@@ -1178,15 +1178,15 @@ window.registerProject({
       "refs": [
         {
           "label": "S08_场景_训练棚_21比9",
-          "src": "media/img-8c9e0f2a947aadec8146.png"
+          "src": "media/img-8c9e0f2a947aadec8146.webp"
         },
         {
           "label": "R06_摄影学生_角色设定板",
-          "src": "media/img-719e86d0fdf04b06b428.png"
+          "src": "media/img-719e86d0fdf04b06b428.webp"
         },
         {
           "label": "R05_表演者_角色设定板",
-          "src": "media/img-c0a61fa99e6cedab6dec.png"
+          "src": "media/img-c0a61fa99e6cedab6dec.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--cc11e63e76389fc23718.mp4",
@@ -1220,19 +1220,19 @@ window.registerProject({
       "refs": [
         {
           "label": "R05_表演者_角色设定板",
-          "src": "media/img-c0a61fa99e6cedab6dec.png"
+          "src": "media/img-c0a61fa99e6cedab6dec.webp"
         },
         {
           "label": "R07_美术学生_角色设定板",
-          "src": "media/img-335eff14e1451289230b.png"
+          "src": "media/img-335eff14e1451289230b.webp"
         },
         {
           "label": "R06_摄影学生_角色设定板",
-          "src": "media/img-719e86d0fdf04b06b428.png"
+          "src": "media/img-719e86d0fdf04b06b428.webp"
         },
         {
           "label": "S08_场景_训练棚_21比9",
-          "src": "media/img-8c9e0f2a947aadec8146.png"
+          "src": "media/img-8c9e0f2a947aadec8146.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--20cc1df372c807ac1368.mp4",
@@ -1266,11 +1266,11 @@ window.registerProject({
       "refs": [
         {
           "label": "R07_美术学生_角色设定板",
-          "src": "media/img-335eff14e1451289230b.png"
+          "src": "media/img-335eff14e1451289230b.webp"
         },
         {
           "label": "S09_场景_美术桌_21比9",
-          "src": "media/img-459b98dfa3487ce0347c.png"
+          "src": "media/img-459b98dfa3487ce0347c.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--1e19e1a2b6261a94ca50.mp4",
@@ -1302,7 +1302,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S10_场景_预演空间_21比9",
-          "src": "media/img-053ee32d6f30e1ac6498.png"
+          "src": "media/img-053ee32d6f30e1ac6498.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--030ca9f565d05a1f4242.mp4",
@@ -1336,11 +1336,11 @@ window.registerProject({
       "refs": [
         {
           "label": "S11_场景_录音间_21比9",
-          "src": "media/img-99443daa44b3c9da01bb.png"
+          "src": "media/img-99443daa44b3c9da01bb.webp"
         },
         {
           "label": "R08_录音学生_角色设定板",
-          "src": "media/img-2f4002acda6c575ef000.png"
+          "src": "media/img-2f4002acda6c575ef000.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--34845912d028b14b7130.mp4",
@@ -1372,7 +1372,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S13_场景_档案屏_21比9",
-          "src": "media/img-5c41a9c539b484b8bc56.png"
+          "src": "media/img-5c41a9c539b484b8bc56.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--57dee99d9576ff58a817.mp4",
@@ -1409,35 +1409,35 @@ window.registerProject({
       "refs": [
         {
           "label": "R08_录音学生_角色设定板",
-          "src": "media/img-2f4002acda6c575ef000.png"
+          "src": "media/img-2f4002acda6c575ef000.webp"
         },
         {
           "label": "R01_她_角色设定板",
-          "src": "media/img-15c8b2af34c2aa54e8c6.png"
+          "src": "media/img-15c8b2af34c2aa54e8c6.webp"
         },
         {
           "label": "R06_摄影学生_角色设定板",
-          "src": "media/img-719e86d0fdf04b06b428.png"
+          "src": "media/img-719e86d0fdf04b06b428.webp"
         },
         {
           "label": "R07_美术学生_角色设定板",
-          "src": "media/img-335eff14e1451289230b.png"
+          "src": "media/img-335eff14e1451289230b.webp"
         },
         {
           "label": "R03_学生_角色设定板",
-          "src": "media/img-a81505b8e951106f80a6.png"
+          "src": "media/img-a81505b8e951106f80a6.webp"
         },
         {
           "label": "R05_表演者_角色设定板",
-          "src": "media/img-c0a61fa99e6cedab6dec.png"
+          "src": "media/img-c0a61fa99e6cedab6dec.webp"
         },
         {
           "label": "R04_教师_角色设定板",
-          "src": "media/img-821780192037003e0f80.png"
+          "src": "media/img-821780192037003e0f80.webp"
         },
         {
           "label": "S12_场景_共创工作台_21比9",
-          "src": "media/img-077c15fa39ea3ec28051.png"
+          "src": "media/img-077c15fa39ea3ec28051.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--e71243dd8a3085cbc4fc.mp4",
@@ -1471,39 +1471,39 @@ window.registerProject({
       "refs": [
         {
           "label": "R07_美术学生_角色设定板",
-          "src": "media/img-335eff14e1451289230b.png"
+          "src": "media/img-335eff14e1451289230b.webp"
         },
         {
           "label": "R01_她_角色设定板",
-          "src": "media/img-15c8b2af34c2aa54e8c6.png"
+          "src": "media/img-15c8b2af34c2aa54e8c6.webp"
         },
         {
           "label": "R04_教师_角色设定板",
-          "src": "media/img-821780192037003e0f80.png"
+          "src": "media/img-821780192037003e0f80.webp"
         },
         {
           "label": "R06_摄影学生_角色设定板",
-          "src": "media/img-719e86d0fdf04b06b428.png"
+          "src": "media/img-719e86d0fdf04b06b428.webp"
         },
         {
           "label": "R05_表演者_角色设定板",
-          "src": "media/img-c0a61fa99e6cedab6dec.png"
+          "src": "media/img-c0a61fa99e6cedab6dec.webp"
         },
         {
           "label": "R02_片中角色_角色设定板",
-          "src": "media/img-e36cd9faae2a63ef0340.png"
+          "src": "media/img-e36cd9faae2a63ef0340.webp"
         },
         {
           "label": "S12_场景_共创工作台_21比9",
-          "src": "media/img-077c15fa39ea3ec28051.png"
+          "src": "media/img-077c15fa39ea3ec28051.webp"
         },
         {
           "label": "R03_学生_角色设定板",
-          "src": "media/img-a81505b8e951106f80a6.png"
+          "src": "media/img-a81505b8e951106f80a6.webp"
         },
         {
           "label": "R08_录音学生_角色设定板",
-          "src": "media/img-2f4002acda6c575ef000.png"
+          "src": "media/img-2f4002acda6c575ef000.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--f7e28e65f5a940c86724.mp4",
@@ -1537,19 +1537,19 @@ window.registerProject({
       "refs": [
         {
           "label": "S03_场景_风雪古城_21比9",
-          "src": "media/img-eecacf8537b8fa49e025.png"
+          "src": "media/img-eecacf8537b8fa49e025.webp"
         },
         {
           "label": "S05_场景_时间通道_21比9",
-          "src": "media/img-6807e4d8a07a1a114ee1.png"
+          "src": "media/img-6807e4d8a07a1a114ee1.webp"
         },
         {
           "label": "S02_场景_未来片场_21比9",
-          "src": "media/img-7a15be5b55a8308e5096.png"
+          "src": "media/img-7a15be5b55a8308e5096.webp"
         },
         {
           "label": "S12_场景_共创工作台_21比9",
-          "src": "media/img-077c15fa39ea3ec28051.png"
+          "src": "media/img-077c15fa39ea3ec28051.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--bd377075aa1a6e0307d6.mp4",
@@ -1583,35 +1583,35 @@ window.registerProject({
       "refs": [
         {
           "label": "R05_表演者_角色设定板",
-          "src": "media/img-c0a61fa99e6cedab6dec.png"
+          "src": "media/img-c0a61fa99e6cedab6dec.webp"
         },
         {
           "label": "R04_教师_角色设定板",
-          "src": "media/img-821780192037003e0f80.png"
+          "src": "media/img-821780192037003e0f80.webp"
         },
         {
           "label": "R07_美术学生_角色设定板",
-          "src": "media/img-335eff14e1451289230b.png"
+          "src": "media/img-335eff14e1451289230b.webp"
         },
         {
           "label": "S12_场景_共创工作台_21比9",
-          "src": "media/img-077c15fa39ea3ec28051.png"
+          "src": "media/img-077c15fa39ea3ec28051.webp"
         },
         {
           "label": "R08_录音学生_角色设定板",
-          "src": "media/img-2f4002acda6c575ef000.png"
+          "src": "media/img-2f4002acda6c575ef000.webp"
         },
         {
           "label": "R06_摄影学生_角色设定板",
-          "src": "media/img-719e86d0fdf04b06b428.png"
+          "src": "media/img-719e86d0fdf04b06b428.webp"
         },
         {
           "label": "R01_她_角色设定板",
-          "src": "media/img-15c8b2af34c2aa54e8c6.png"
+          "src": "media/img-15c8b2af34c2aa54e8c6.webp"
         },
         {
           "label": "R03_学生_角色设定板",
-          "src": "media/img-a81505b8e951106f80a6.png"
+          "src": "media/img-a81505b8e951106f80a6.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--1514777a1cebb33fea4f.mp4",
@@ -1645,11 +1645,11 @@ window.registerProject({
       "refs": [
         {
           "label": "R02_片中角色_角色设定板",
-          "src": "media/img-e36cd9faae2a63ef0340.png"
+          "src": "media/img-e36cd9faae2a63ef0340.webp"
         },
         {
           "label": "S10_场景_预演空间_21比9",
-          "src": "media/img-053ee32d6f30e1ac6498.png"
+          "src": "media/img-053ee32d6f30e1ac6498.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--2ee5ab7201938a0c3ada.mp4",
@@ -1681,7 +1681,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S10_场景_预演空间_21比9",
-          "src": "media/img-053ee32d6f30e1ac6498.png"
+          "src": "media/img-053ee32d6f30e1ac6498.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--7f9be846d53d80834834.mp4",
@@ -1720,11 +1720,11 @@ window.registerProject({
       "refs": [
         {
           "label": "R01_她_角色设定板",
-          "src": "media/img-15c8b2af34c2aa54e8c6.png"
+          "src": "media/img-15c8b2af34c2aa54e8c6.webp"
         },
         {
           "label": "S02_场景_未来片场_21比9",
-          "src": "media/img-7a15be5b55a8308e5096.png"
+          "src": "media/img-7a15be5b55a8308e5096.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--dcf0f72f7d3fbc89e25f.mp4",
@@ -1763,11 +1763,11 @@ window.registerProject({
       "refs": [
         {
           "label": "S02_场景_未来片场_21比9",
-          "src": "media/img-7a15be5b55a8308e5096.png"
+          "src": "media/img-7a15be5b55a8308e5096.webp"
         },
         {
           "label": "R01_她_角色设定板",
-          "src": "media/img-15c8b2af34c2aa54e8c6.png"
+          "src": "media/img-15c8b2af34c2aa54e8c6.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--0dfe98f6b9084ff7d743.mp4",
@@ -1801,11 +1801,11 @@ window.registerProject({
       "refs": [
         {
           "label": "S02_场景_未来片场_21比9",
-          "src": "media/img-7a15be5b55a8308e5096.png"
+          "src": "media/img-7a15be5b55a8308e5096.webp"
         },
         {
           "label": "R01_她_角色设定板",
-          "src": "media/img-15c8b2af34c2aa54e8c6.png"
+          "src": "media/img-15c8b2af34c2aa54e8c6.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--2e19f408d28972924b68.mp4",
@@ -1868,35 +1868,35 @@ window.registerProject({
       "refs": [
         {
           "label": "R06_摄影学生_角色设定板",
-          "src": "media/img-719e86d0fdf04b06b428.png"
+          "src": "media/img-719e86d0fdf04b06b428.webp"
         },
         {
           "label": "S02_场景_未来片场_21比9",
-          "src": "media/img-7a15be5b55a8308e5096.png"
+          "src": "media/img-7a15be5b55a8308e5096.webp"
         },
         {
           "label": "R05_表演者_角色设定板",
-          "src": "media/img-c0a61fa99e6cedab6dec.png"
+          "src": "media/img-c0a61fa99e6cedab6dec.webp"
         },
         {
           "label": "R08_录音学生_角色设定板",
-          "src": "media/img-2f4002acda6c575ef000.png"
+          "src": "media/img-2f4002acda6c575ef000.webp"
         },
         {
           "label": "R01_她_角色设定板",
-          "src": "media/img-15c8b2af34c2aa54e8c6.png"
+          "src": "media/img-15c8b2af34c2aa54e8c6.webp"
         },
         {
           "label": "R03_学生_角色设定板",
-          "src": "media/img-a81505b8e951106f80a6.png"
+          "src": "media/img-a81505b8e951106f80a6.webp"
         },
         {
           "label": "R04_教师_角色设定板",
-          "src": "media/img-821780192037003e0f80.png"
+          "src": "media/img-821780192037003e0f80.webp"
         },
         {
           "label": "R07_美术学生_角色设定板",
-          "src": "media/img-335eff14e1451289230b.png"
+          "src": "media/img-335eff14e1451289230b.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--77d4315db61bd3e81634.mp4",
@@ -1930,35 +1930,35 @@ window.registerProject({
       "refs": [
         {
           "label": "R03_学生_角色设定板",
-          "src": "media/img-a81505b8e951106f80a6.png"
+          "src": "media/img-a81505b8e951106f80a6.webp"
         },
         {
           "label": "R05_表演者_角色设定板",
-          "src": "media/img-c0a61fa99e6cedab6dec.png"
+          "src": "media/img-c0a61fa99e6cedab6dec.webp"
         },
         {
           "label": "R07_美术学生_角色设定板",
-          "src": "media/img-335eff14e1451289230b.png"
+          "src": "media/img-335eff14e1451289230b.webp"
         },
         {
           "label": "R01_她_角色设定板",
-          "src": "media/img-15c8b2af34c2aa54e8c6.png"
+          "src": "media/img-15c8b2af34c2aa54e8c6.webp"
         },
         {
           "label": "R08_录音学生_角色设定板",
-          "src": "media/img-2f4002acda6c575ef000.png"
+          "src": "media/img-2f4002acda6c575ef000.webp"
         },
         {
           "label": "R06_摄影学生_角色设定板",
-          "src": "media/img-719e86d0fdf04b06b428.png"
+          "src": "media/img-719e86d0fdf04b06b428.webp"
         },
         {
           "label": "R04_教师_角色设定板",
-          "src": "media/img-821780192037003e0f80.png"
+          "src": "media/img-821780192037003e0f80.webp"
         },
         {
           "label": "S02_场景_未来片场_21比9",
-          "src": "media/img-7a15be5b55a8308e5096.png"
+          "src": "media/img-7a15be5b55a8308e5096.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--6b765fce6b740e86188d.mp4",
@@ -1992,39 +1992,39 @@ window.registerProject({
       "refs": [
         {
           "label": "R06_摄影学生_角色设定板",
-          "src": "media/img-719e86d0fdf04b06b428.png"
+          "src": "media/img-719e86d0fdf04b06b428.webp"
         },
         {
           "label": "R02_片中角色_角色设定板",
-          "src": "media/img-e36cd9faae2a63ef0340.png"
+          "src": "media/img-e36cd9faae2a63ef0340.webp"
         },
         {
           "label": "R04_教师_角色设定板",
-          "src": "media/img-821780192037003e0f80.png"
+          "src": "media/img-821780192037003e0f80.webp"
         },
         {
           "label": "R03_学生_角色设定板",
-          "src": "media/img-a81505b8e951106f80a6.png"
+          "src": "media/img-a81505b8e951106f80a6.webp"
         },
         {
           "label": "R05_表演者_角色设定板",
-          "src": "media/img-c0a61fa99e6cedab6dec.png"
+          "src": "media/img-c0a61fa99e6cedab6dec.webp"
         },
         {
           "label": "R01_她_角色设定板",
-          "src": "media/img-15c8b2af34c2aa54e8c6.png"
+          "src": "media/img-15c8b2af34c2aa54e8c6.webp"
         },
         {
           "label": "R07_美术学生_角色设定板",
-          "src": "media/img-335eff14e1451289230b.png"
+          "src": "media/img-335eff14e1451289230b.webp"
         },
         {
           "label": "S10_场景_预演空间_21比9",
-          "src": "media/img-053ee32d6f30e1ac6498.png"
+          "src": "media/img-053ee32d6f30e1ac6498.webp"
         },
         {
           "label": "R08_录音学生_角色设定板",
-          "src": "media/img-2f4002acda6c575ef000.png"
+          "src": "media/img-2f4002acda6c575ef000.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--6906adef73ef79735c36.mp4",
@@ -2056,7 +2056,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S04_场景_光门_21比9",
-          "src": "media/img-d61878e7dad5ba5fe293.png"
+          "src": "media/img-d61878e7dad5ba5fe293.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--33319a72d5c5e5b2836a.mp4",
@@ -2088,7 +2088,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S04_场景_光门_21比9",
-          "src": "media/img-d61878e7dad5ba5fe293.png"
+          "src": "media/img-d61878e7dad5ba5fe293.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--ca20ee0201e75c5c6302.mp4",
@@ -2120,7 +2120,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S13_场景_档案屏_21比9",
-          "src": "media/img-5c41a9c539b484b8bc56.png"
+          "src": "media/img-5c41a9c539b484b8bc56.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--bc4230c084bfab4ea876.mp4",
@@ -2152,7 +2152,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S13_场景_档案屏_21比9",
-          "src": "media/img-5c41a9c539b484b8bc56.png"
+          "src": "media/img-5c41a9c539b484b8bc56.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--d08d728d4b5c2fba9d46.mp4",
@@ -2186,11 +2186,11 @@ window.registerProject({
       "refs": [
         {
           "label": "S02_场景_未来片场_21比9",
-          "src": "media/img-7a15be5b55a8308e5096.png"
+          "src": "media/img-7a15be5b55a8308e5096.webp"
         },
         {
           "label": "R01_她_角色设定板",
-          "src": "media/img-15c8b2af34c2aa54e8c6.png"
+          "src": "media/img-15c8b2af34c2aa54e8c6.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--c32a0b55e693cb4af105.mp4",
@@ -2224,11 +2224,11 @@ window.registerProject({
       "refs": [
         {
           "label": "S02_场景_未来片场_21比9",
-          "src": "media/img-7a15be5b55a8308e5096.png"
+          "src": "media/img-7a15be5b55a8308e5096.webp"
         },
         {
           "label": "R01_她_角色设定板",
-          "src": "media/img-15c8b2af34c2aa54e8c6.png"
+          "src": "media/img-15c8b2af34c2aa54e8c6.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--01423096ce4733bd3e54.mp4",
@@ -2260,7 +2260,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S14_场景_签约桌_21比9",
-          "src": "media/img-294b844beb965a326dcf.png"
+          "src": "media/img-294b844beb965a326dcf.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--71909f7c7ea8d31748b3.mp4",
@@ -2294,27 +2294,27 @@ window.registerProject({
       "refs": [
         {
           "label": "角色 #22",
-          "src": "media/img-dbc386f178fac879cd6e.png"
+          "src": "media/img-dbc386f178fac879cd6e.webp"
         },
         {
           "label": "角色 #36",
-          "src": "media/img-d1136a43b7bc3b135cc9.png"
+          "src": "media/img-d1136a43b7bc3b135cc9.webp"
         },
         {
           "label": "角色 #34",
-          "src": "media/img-6df3b4428783dec5dc59.png"
+          "src": "media/img-6df3b4428783dec5dc59.webp"
         },
         {
           "label": "R04_教师_角色设定板",
-          "src": "media/img-821780192037003e0f80.png"
+          "src": "media/img-821780192037003e0f80.webp"
         },
         {
           "label": "角色 #35",
-          "src": "media/img-eb410ecbb0dc47379c7a.png"
+          "src": "media/img-eb410ecbb0dc47379c7a.webp"
         },
         {
           "label": "05_签约全景_电影走向现实_21比9",
-          "src": "media/img-3751bef7bac64442bfb6.png"
+          "src": "media/img-3751bef7bac64442bfb6.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--b9510518a93ed90a6b11.mp4",
@@ -2349,31 +2349,31 @@ window.registerProject({
       "refs": [
         {
           "label": "R01_她_角色设定板",
-          "src": "media/img-15c8b2af34c2aa54e8c6.png"
+          "src": "media/img-15c8b2af34c2aa54e8c6.webp"
         },
         {
           "label": "角色 #37",
-          "src": "media/img-a7759a4e39a4b0951f15.png"
+          "src": "media/img-a7759a4e39a4b0951f15.webp"
         },
         {
           "label": "角色 #35",
-          "src": "media/img-eb410ecbb0dc47379c7a.png"
+          "src": "media/img-eb410ecbb0dc47379c7a.webp"
         },
         {
           "label": "角色 #36",
-          "src": "media/img-d1136a43b7bc3b135cc9.png"
+          "src": "media/img-d1136a43b7bc3b135cc9.webp"
         },
         {
           "label": "角色 #34",
-          "src": "media/img-6df3b4428783dec5dc59.png"
+          "src": "media/img-6df3b4428783dec5dc59.webp"
         },
         {
           "label": "角色 #22",
-          "src": "media/img-dbc386f178fac879cd6e.png"
+          "src": "media/img-dbc386f178fac879cd6e.webp"
         },
         {
           "label": "R09_金泰创作人员_角色设定板",
-          "src": "media/img-09eced8251c172376fd8.png"
+          "src": "media/img-09eced8251c172376fd8.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--2442efb17583379e267a.mp4",
@@ -2408,31 +2408,31 @@ window.registerProject({
       "refs": [
         {
           "label": "角色 #35",
-          "src": "media/img-eb410ecbb0dc47379c7a.png"
+          "src": "media/img-eb410ecbb0dc47379c7a.webp"
         },
         {
           "label": "R09_金泰创作人员_角色设定板",
-          "src": "media/img-09eced8251c172376fd8.png"
+          "src": "media/img-09eced8251c172376fd8.webp"
         },
         {
           "label": "角色 #36",
-          "src": "media/img-d1136a43b7bc3b135cc9.png"
+          "src": "media/img-d1136a43b7bc3b135cc9.webp"
         },
         {
           "label": "角色 #34",
-          "src": "media/img-6df3b4428783dec5dc59.png"
+          "src": "media/img-6df3b4428783dec5dc59.webp"
         },
         {
           "label": "R04_教师_角色设定板",
-          "src": "media/img-821780192037003e0f80.png"
+          "src": "media/img-821780192037003e0f80.webp"
         },
         {
           "label": "角色 #22",
-          "src": "media/img-dbc386f178fac879cd6e.png"
+          "src": "media/img-dbc386f178fac879cd6e.webp"
         },
         {
           "label": "角色 #37",
-          "src": "media/img-a7759a4e39a4b0951f15.png"
+          "src": "media/img-a7759a4e39a4b0951f15.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--234d8cd3fd04c9692046.mp4",
@@ -2467,31 +2467,31 @@ window.registerProject({
       "refs": [
         {
           "label": "角色 #35",
-          "src": "media/img-eb410ecbb0dc47379c7a.png"
+          "src": "media/img-eb410ecbb0dc47379c7a.webp"
         },
         {
           "label": "角色 #22",
-          "src": "media/img-dbc386f178fac879cd6e.png"
+          "src": "media/img-dbc386f178fac879cd6e.webp"
         },
         {
           "label": "角色 #37",
-          "src": "media/img-a7759a4e39a4b0951f15.png"
+          "src": "media/img-a7759a4e39a4b0951f15.webp"
         },
         {
           "label": "R09_金泰创作人员_角色设定板",
-          "src": "media/img-09eced8251c172376fd8.png"
+          "src": "media/img-09eced8251c172376fd8.webp"
         },
         {
           "label": "角色 #34",
-          "src": "media/img-6df3b4428783dec5dc59.png"
+          "src": "media/img-6df3b4428783dec5dc59.webp"
         },
         {
           "label": "角色 #36",
-          "src": "media/img-d1136a43b7bc3b135cc9.png"
+          "src": "media/img-d1136a43b7bc3b135cc9.webp"
         },
         {
           "label": "R04_教师_角色设定板",
-          "src": "media/img-821780192037003e0f80.png"
+          "src": "media/img-821780192037003e0f80.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--a77aa245addc00c8eede.mp4",
@@ -2523,7 +2523,7 @@ window.registerProject({
       "refs": [
         {
           "label": "角色 #38",
-          "src": "media/img-c1af5e0e4fb1847c6a69.png"
+          "src": "media/img-c1af5e0e4fb1847c6a69.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--7c64613507c1502d512a.mp4",
@@ -2560,7 +2560,7 @@ window.registerProject({
       "refs": [
         {
           "label": "S01_场景_未来城_21比9",
-          "src": "media/img-90202466818301f88d34.png"
+          "src": "media/img-90202466818301f88d34.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/scene-zero--76bab4b262945dcbe756.mp4",

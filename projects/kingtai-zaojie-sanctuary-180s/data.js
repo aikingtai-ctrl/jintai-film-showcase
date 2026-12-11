@@ -16,7 +16,7 @@ window.registerProject({
   ],
   "model": "Three.js Deterministic 60fps Renderer + MiniMax Music 3 (180s 整轨)",
   "modelShort": "Three.js + Music 3",
-  "poster": "media/img-86fbf92489b12442f64b.jpg",
+  "poster": "media/img-86fbf92489b12442f64b.webp",
   "film": {
     "src": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-zaojie-sanctuary-180s--f83b408ce68ad117c75e.mp4",
     "duration": 180,
@@ -72,13 +72,13 @@ window.registerProject({
       "id": "QA-4V",
       "name": "影视四联标准检视板 (9.13 PASS)",
       "desc": "终审签发板，NotoSansSC-VF 中文无乱码、全项指标汇总。",
-      "image": "media/img-b6257a6d03dc965a8c47.jpg"
+      "image": "media/img-b6257a6d03dc965a8c47.webp"
     },
     {
       "id": "QA-20",
       "name": "全片 20 镜抽帧总览接触表",
       "desc": "f_0005.00 至 f_0177.00 二十帧完整时间轴检视。",
-      "image": "media/img-32ecb9c93597b298d6a0.jpg"
+      "image": "media/img-32ecb9c93597b298d6a0.webp"
     }
   ],
   "shots": [
@@ -94,11 +94,11 @@ window.registerProject({
       "refs": [
         {
           "label": "影视四联标准检视板 (9.13 PASS)",
-          "src": "media/img-b6257a6d03dc965a8c47.jpg"
+          "src": "media/img-b6257a6d03dc965a8c47.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-zaojie-sanctuary-180s--a8c9fba91a01696d621a.mp4",
-      "thumb": "media/img-2518bdfa960b36d10c1f.jpg",
+      "thumb": "media/img-2518bdfa960b36d10c1f.webp",
       "model": "Three.js 60fps Engine + MiniMax Music 3",
       "params": "1920×1080 @ 60fps · Web 优化压制版 (原母带 1.02 GB)",
       "status": "已合入成片 (9.13 PASS)"
@@ -115,11 +115,11 @@ window.registerProject({
       "refs": [
         {
           "label": "影视四联标准检视板 (9.13 PASS)",
-          "src": "media/img-b6257a6d03dc965a8c47.jpg"
+          "src": "media/img-b6257a6d03dc965a8c47.webp"
         }
       ],
       "video": "",
-      "thumb": "media/img-9c72eeccf14d66de3ca2.jpg",
+      "thumb": "media/img-9c72eeccf14d66de3ca2.webp",
       "model": "Three.js 60fps Engine + MiniMax Music 3",
       "params": "1920×1080 @ 60fps · Web 优化压制版 (原母带 1.02 GB)",
       "status": "已合入成片 (9.13 PASS)"
@@ -136,11 +136,11 @@ window.registerProject({
       "refs": [
         {
           "label": "影视四联标准检视板 (9.13 PASS)",
-          "src": "media/img-b6257a6d03dc965a8c47.jpg"
+          "src": "media/img-b6257a6d03dc965a8c47.webp"
         }
       ],
       "video": "",
-      "thumb": "media/img-29bae379c4d202d7cdba.jpg",
+      "thumb": "media/img-29bae379c4d202d7cdba.webp",
       "model": "Three.js 60fps Engine + MiniMax Music 3",
       "params": "1920×1080 @ 60fps · Web 优化压制版 (原母带 1.02 GB)",
       "status": "已合入成片 (9.13 PASS)"
@@ -157,11 +157,11 @@ window.registerProject({
       "refs": [
         {
           "label": "影视四联标准检视板 (9.13 PASS)",
-          "src": "media/img-b6257a6d03dc965a8c47.jpg"
+          "src": "media/img-b6257a6d03dc965a8c47.webp"
         }
       ],
       "video": "",
-      "thumb": "media/img-1d58c0d9c489dba5f1d8.jpg",
+      "thumb": "media/img-1d58c0d9c489dba5f1d8.webp",
       "model": "Three.js 60fps Engine + MiniMax Music 3",
       "params": "1920×1080 @ 60fps · Web 优化压制版 (原母带 1.02 GB)",
       "status": "已合入成片 (9.13 PASS)"
@@ -178,11 +178,11 @@ window.registerProject({
       "refs": [
         {
           "label": "影视四联标准检视板 (9.13 PASS)",
-          "src": "media/img-b6257a6d03dc965a8c47.jpg"
+          "src": "media/img-b6257a6d03dc965a8c47.webp"
         }
       ],
       "video": "",
-      "thumb": "media/img-ed33034994162a0cc885.jpg",
+      "thumb": "media/img-ed33034994162a0cc885.webp",
       "model": "Three.js 60fps Engine + MiniMax Music 3",
       "params": "1920×1080 @ 60fps · Web 优化压制版 (原母带 1.02 GB)",
       "status": "已合入成片 (9.13 PASS)"
@@ -199,11 +199,11 @@ window.registerProject({
       "refs": [
         {
           "label": "影视四联标准检视板 (9.13 PASS)",
-          "src": "media/img-b6257a6d03dc965a8c47.jpg"
+          "src": "media/img-b6257a6d03dc965a8c47.webp"
         }
       ],
       "video": "",
-      "thumb": "media/img-dac0be4f353fa9744098.jpg",
+      "thumb": "media/img-dac0be4f353fa9744098.webp",
       "model": "Three.js 60fps Engine + MiniMax Music 3",
       "params": "1920×1080 @ 60fps · Web 优化压制版 (原母带 1.02 GB)",
       "status": "已合入成片 (9.13 PASS)"
@@ -220,11 +220,11 @@ window.registerProject({
       "refs": [
         {
           "label": "影视四联标准检视板 (9.13 PASS)",
-          "src": "media/img-b6257a6d03dc965a8c47.jpg"
+          "src": "media/img-b6257a6d03dc965a8c47.webp"
         }
       ],
       "video": "",
-      "thumb": "media/img-08c0da0bb46409364af9.jpg",
+      "thumb": "media/img-08c0da0bb46409364af9.webp",
       "model": "Three.js 60fps Engine + MiniMax Music 3",
       "params": "1920×1080 @ 60fps · Web 优化压制版 (原母带 1.02 GB)",
       "status": "已合入成片 (9.13 PASS)"
@@ -241,11 +241,11 @@ window.registerProject({
       "refs": [
         {
           "label": "影视四联标准检视板 (9.13 PASS)",
-          "src": "media/img-b6257a6d03dc965a8c47.jpg"
+          "src": "media/img-b6257a6d03dc965a8c47.webp"
         }
       ],
       "video": "",
-      "thumb": "media/img-c9c2391c63856b1d0a87.jpg",
+      "thumb": "media/img-c9c2391c63856b1d0a87.webp",
       "model": "Three.js 60fps Engine + MiniMax Music 3",
       "params": "1920×1080 @ 60fps · Web 优化压制版 (原母带 1.02 GB)",
       "status": "已合入成片 (9.13 PASS)"
@@ -262,11 +262,11 @@ window.registerProject({
       "refs": [
         {
           "label": "影视四联标准检视板 (9.13 PASS)",
-          "src": "media/img-b6257a6d03dc965a8c47.jpg"
+          "src": "media/img-b6257a6d03dc965a8c47.webp"
         }
       ],
       "video": "",
-      "thumb": "media/img-1e0d21c0623298cff977.jpg",
+      "thumb": "media/img-1e0d21c0623298cff977.webp",
       "model": "Three.js 60fps Engine + MiniMax Music 3",
       "params": "1920×1080 @ 60fps · Web 优化压制版 (原母带 1.02 GB)",
       "status": "已合入成片 (9.13 PASS)"
@@ -283,11 +283,11 @@ window.registerProject({
       "refs": [
         {
           "label": "影视四联标准检视板 (9.13 PASS)",
-          "src": "media/img-b6257a6d03dc965a8c47.jpg"
+          "src": "media/img-b6257a6d03dc965a8c47.webp"
         }
       ],
       "video": "",
-      "thumb": "media/img-d2b0369122f4e886f910.jpg",
+      "thumb": "media/img-d2b0369122f4e886f910.webp",
       "model": "Three.js 60fps Engine + MiniMax Music 3",
       "params": "1920×1080 @ 60fps · Web 优化压制版 (原母带 1.02 GB)",
       "status": "已合入成片 (9.13 PASS)"
@@ -321,12 +321,12 @@ window.registerProject({
     },
     {
       "name": "影视四联标准检视板.jpg",
-      "src": "media/img-b6257a6d03dc965a8c47.jpg",
+      "src": "media/img-b6257a6d03dc965a8c47.webp",
       "note": "06 终审 9.13 PASS 四联板"
     },
     {
       "name": "全片20镜接触表_sheet.jpg",
-      "src": "media/img-32ecb9c93597b298d6a0.jpg",
+      "src": "media/img-32ecb9c93597b298d6a0.webp",
       "note": "20 镜抽帧总表"
     }
   ]

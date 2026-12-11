@@ -50,7 +50,7 @@ window.registerProject({
     {
       "id": "QA01",
       "name": "qa_v2_compare",
-      "image": "media/img-d1bfae4e11da4a0e581e.jpg",
+      "image": "media/img-d1bfae4e11da4a0e581e.webp",
       "desc": "V2 终版验收图卡；来源与哈希见本地账本。"
     }
   ],
@@ -71,7 +71,7 @@ window.registerProject({
       "refs": [
         {
           "label": "qa_v2_compare",
-          "src": "media/img-d1bfae4e11da4a0e581e.jpg"
+          "src": "media/img-d1bfae4e11da4a0e581e.webp"
         }
       ]
     }

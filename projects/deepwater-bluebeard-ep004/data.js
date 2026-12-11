@@ -80,7 +80,7 @@ window.registerProject({
         },
         {
           "label": "上传参考图",
-          "src": "../../assets/media/img-b27bc663e4556ae5b65d.png"
+          "src": "../../assets/media/img-b27bc663e4556ae5b65d.webp"
         },
         {
           "label": "上传参考图",
@@ -120,7 +120,7 @@ window.registerProject({
         },
         {
           "label": "上传参考图",
-          "src": "../../assets/media/img-b27bc663e4556ae5b65d.png"
+          "src": "../../assets/media/img-b27bc663e4556ae5b65d.webp"
         },
         {
           "label": "上传参考图",
@@ -212,7 +212,7 @@ window.registerProject({
         },
         {
           "label": "上传参考图",
-          "src": "../../assets/media/img-b27bc663e4556ae5b65d.png"
+          "src": "../../assets/media/img-b27bc663e4556ae5b65d.webp"
         },
         {
           "label": "上传参考图",
@@ -260,7 +260,7 @@ window.registerProject({
         },
         {
           "label": "上传参考图",
-          "src": "../../assets/media/img-b27bc663e4556ae5b65d.png"
+          "src": "../../assets/media/img-b27bc663e4556ae5b65d.webp"
         },
         {
           "label": "上传参考图",
@@ -300,7 +300,7 @@ window.registerProject({
         },
         {
           "label": "上传参考图",
-          "src": "../../assets/media/img-b27bc663e4556ae5b65d.png"
+          "src": "../../assets/media/img-b27bc663e4556ae5b65d.webp"
         },
         {
           "label": "上传参考图",

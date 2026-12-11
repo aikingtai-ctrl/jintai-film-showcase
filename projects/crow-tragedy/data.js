@@ -30,7 +30,7 @@ window.registerProject({
       "id": "CH01",
       "name": "CH01_老蔡_当下",
       "kind": "人物",
-      "image": "media/img-f74a62486e493c53d083.png",
+      "image": "media/img-f74a62486e493c53d083.webp",
       "uses": 2,
       "nodeId": "4jye5Tb5_HHHyAzwHD0tl",
       "audio": ""
@@ -39,7 +39,7 @@ window.registerProject({
       "id": "CH01",
       "name": "CH01_老蔡_当下_无红铅笔版",
       "kind": "人物",
-      "image": "media/img-f462f1d125cb1bc73150.png",
+      "image": "media/img-f462f1d125cb1bc73150.webp",
       "uses": 18,
       "nodeId": "SETOZhXKN8kslAjm4q6Fm",
       "audio": ""
@@ -48,7 +48,7 @@ window.registerProject({
       "id": "CH02",
       "name": "CH02_青年蔡康明_1991",
       "kind": "人物",
-      "image": "media/img-0a1d5b0097fc4ea491b1.png",
+      "image": "media/img-0a1d5b0097fc4ea491b1.webp",
       "uses": 1,
       "nodeId": "JiFTA1Oi0IHEV_knrzIrB"
     },
@@ -56,7 +56,7 @@ window.registerProject({
       "id": "CH03",
       "name": "CH03_师娘",
       "kind": "人物",
-      "image": "media/img-faf768ed1302e755a9c7.png",
+      "image": "media/img-faf768ed1302e755a9c7.webp",
       "uses": 3,
       "nodeId": "8uk8WhrdQbrLOn7FmD7xq"
     },
@@ -64,7 +64,7 @@ window.registerProject({
       "id": "CH04",
       "name": "CH04_年轻师兄",
       "kind": "人物",
-      "image": "media/img-7b1361001a559ce232bf.png",
+      "image": "media/img-7b1361001a559ce232bf.webp",
       "uses": 1,
       "nodeId": "o1esC1dFTAa52jw9gp2ur"
     },
@@ -72,7 +72,7 @@ window.registerProject({
       "id": "CH05",
       "name": "CH05_张大为",
       "kind": "人物",
-      "image": "media/img-f25f9e5640d531c2e771.png",
+      "image": "media/img-f25f9e5640d531c2e771.webp",
       "uses": 5,
       "nodeId": "MfWdS_XvE7BTUpic9SvQu"
     },
@@ -80,7 +80,7 @@ window.registerProject({
       "id": "CH06",
       "name": "CH06_老苗",
       "kind": "人物",
-      "image": "media/img-4a47fc4d095f3be8f102.png",
+      "image": "media/img-4a47fc4d095f3be8f102.webp",
       "uses": 3,
       "nodeId": "mWJjM6RzeFgT-5uJin5Lx"
     },
@@ -88,7 +88,7 @@ window.registerProject({
       "id": "CH07",
       "name": "CH07_李西蔓",
       "kind": "人物",
-      "image": "media/img-1e9a35f5edbfcd10ef83.png",
+      "image": "media/img-1e9a35f5edbfcd10ef83.webp",
       "uses": 13,
       "nodeId": "cUNQvu4p9Fuelcml7hzc-"
     },
@@ -96,7 +96,7 @@ window.registerProject({
       "id": "CH08",
       "name": "CH08_张化舟",
       "kind": "人物",
-      "image": "media/img-6579e9e43f44b72cd29e.png",
+      "image": "media/img-6579e9e43f44b72cd29e.webp",
       "uses": 6,
       "nodeId": "noLaWDjO43mmICjFdem_R"
     },
@@ -104,7 +104,7 @@ window.registerProject({
       "id": "CH09",
       "name": "CH09_薛莉",
       "kind": "人物",
-      "image": "media/img-56031f2cb0a168efd9eb.png",
+      "image": "media/img-56031f2cb0a168efd9eb.webp",
       "uses": 2,
       "nodeId": "PcR3FW6LgAW3PdLVrTqE6"
     },
@@ -112,7 +112,7 @@ window.registerProject({
       "id": "CH10",
       "name": "CH10_蒋冀",
       "kind": "人物",
-      "image": "media/img-5e9c26578a7b4bf05406.png",
+      "image": "media/img-5e9c26578a7b4bf05406.webp",
       "uses": 1,
       "nodeId": "VBzTy1LrmfgBCAaZUT2B4"
     },
@@ -120,7 +120,7 @@ window.registerProject({
       "id": "CH11",
       "name": "CH11_女警_1991",
       "kind": "人物",
-      "image": "media/img-64b5718ee16be38dd2dc.png",
+      "image": "media/img-64b5718ee16be38dd2dc.webp",
       "uses": 1,
       "nodeId": "psLxgTEHVsc9O5Q5TBR3L"
     },
@@ -128,7 +128,7 @@ window.registerProject({
       "id": "CH12",
       "name": "CH12_乌鸦_连续性母图",
       "kind": "人物",
-      "image": "media/img-68217ee368a21cf74048.png",
+      "image": "media/img-68217ee368a21cf74048.webp",
       "uses": 2,
       "nodeId": "uApI-NhWcByVFhHlcYZ8T"
     },
@@ -136,7 +136,7 @@ window.registerProject({
       "id": "CH13",
       "name": "CH13_化肥厂门卫_1991",
       "kind": "人物",
-      "image": "media/img-5bbad7c781b4c34ae1d7.png",
+      "image": "media/img-5bbad7c781b4c34ae1d7.webp",
       "uses": 1,
       "nodeId": "U3tgLhoaiKrN-pEN0aCD8"
     },
@@ -144,7 +144,7 @@ window.registerProject({
       "id": "CH14",
       "name": "CH14_婴儿_包被连续性母图",
       "kind": "人物",
-      "image": "media/img-3aa3112f2e2d65947706.png",
+      "image": "media/img-3aa3112f2e2d65947706.webp",
       "uses": 1,
       "nodeId": "Xs4-MvGq0VlxSlxA2l9P-"
     },
@@ -152,7 +152,7 @@ window.registerProject({
       "id": "CH15",
       "name": "CH15_众人_老蔡家饭局群像",
       "kind": "人物",
-      "image": "media/img-ff2ff5ea80593caf2db9.png",
+      "image": "media/img-ff2ff5ea80593caf2db9.webp",
       "uses": 0,
       "nodeId": "ZbNa_KfSYlJ_wD6OVVOVr"
     },
@@ -160,7 +160,7 @@ window.registerProject({
       "id": "K7ksw2v0kSr1",
       "name": "K7ksw2v0kSr1HGsIAnY0W-SC01_老蔡家饭厅_当下_12be4a1b",
       "kind": "人物",
-      "image": "media/img-c20806f29a97e8dff7d0.png",
+      "image": "media/img-c20806f29a97e8dff7d0.webp",
       "uses": 2,
       "nodeId": "lpHKW1vt7fW18Sm4jwTpl"
     },
@@ -168,7 +168,7 @@ window.registerProject({
       "id": "绣花针",
       "name": "绣花针",
       "kind": "人物",
-      "image": "media/img-a879399657701b609520.png",
+      "image": "media/img-a879399657701b609520.webp",
       "uses": 1,
       "nodeId": "sHlOSQyHFVrajFFAEAFQ8"
     }
@@ -178,7 +178,7 @@ window.registerProject({
       "id": "BG01",
       "name": "BG01_片头_乌鸦眼中的水坟_无字",
       "kind": "场景",
-      "image": "media/img-7bc33767037461d27120.png",
+      "image": "media/img-7bc33767037461d27120.webp",
       "uses": 1,
       "nodeId": "OkhuTF06KcnFdn-TJHu7k"
     },
@@ -186,7 +186,7 @@ window.registerProject({
       "id": "BG02",
       "name": "BG02_片尾_守住的鸟窝_无字",
       "kind": "场景",
-      "image": "media/img-99da50b98f9e5e6c80ad.png",
+      "image": "media/img-99da50b98f9e5e6c80ad.webp",
       "uses": 1,
       "nodeId": "oLsIIv8mQnI5wvniS9U9V"
     },
@@ -194,7 +194,7 @@ window.registerProject({
       "id": "SC02",
       "name": "SC02_老蔡家屋檐_乌鸦造窝",
       "kind": "场景",
-      "image": "media/img-e413274eb687faf02858.png",
+      "image": "media/img-e413274eb687faf02858.webp",
       "uses": 1,
       "nodeId": "_OifiyE1XrNRQRkbr2Ly7"
     },
@@ -202,7 +202,7 @@ window.registerProject({
       "id": "SC03",
       "name": "SC03_S县坟地_水坟_无人版",
       "kind": "场景",
-      "image": "media/img-e792173f3f29294e9992.png",
+      "image": "media/img-e792173f3f29294e9992.webp",
       "uses": 3,
       "nodeId": "cLlkhYzoYU5elX_bRBON4"
     },
@@ -210,7 +210,7 @@ window.registerProject({
       "id": "SC06",
       "name": "SC06_公安局询问室AB",
       "kind": "场景",
-      "image": "media/img-fcbf067f79a1aa40f670.png",
+      "image": "media/img-fcbf067f79a1aa40f670.webp",
       "uses": 6,
       "nodeId": "Ufmiuj1CXpCtc5-kLc6i9"
     },
@@ -218,7 +218,7 @@ window.registerProject({
       "id": "SC07",
       "name": "SC07_公安局审讯室",
       "kind": "场景",
-      "image": "media/img-323282a8da5935b43cac.png",
+      "image": "media/img-323282a8da5935b43cac.webp",
       "uses": 9,
       "nodeId": "EZ19k9y163Y9HBSvZ3npL"
     },
@@ -226,7 +226,7 @@ window.registerProject({
       "id": "SC08",
       "name": "SC08_蒋家院与厨房",
       "kind": "场景",
-      "image": "media/img-d4ff97fcad6c3fd3a089.png",
+      "image": "media/img-d4ff97fcad6c3fd3a089.webp",
       "uses": 1,
       "nodeId": "OlvGa4ByJQCWhaDNHnO6d"
     },
@@ -234,7 +234,7 @@ window.registerProject({
       "id": "SC09",
       "name": "SC09_公安检验室",
       "kind": "场景",
-      "image": "media/img-c0059ceca3693c32ab62.png",
+      "image": "media/img-c0059ceca3693c32ab62.webp",
       "uses": 1,
       "nodeId": "o6P4vRd7yVjPR6ce7lBZb"
     },
@@ -242,7 +242,7 @@ window.registerProject({
       "id": "SC10",
       "name": "SC10_阳光小学走廊与教室",
       "kind": "场景",
-      "image": "media/img-51fda91875fcb68fc6e6.png",
+      "image": "media/img-51fda91875fcb68fc6e6.webp",
       "uses": 1,
       "nodeId": "LZxqD3ElBVluBdgxipEJk"
     },
@@ -250,7 +250,7 @@ window.registerProject({
       "id": "SC10B",
       "name": "SC10B_阳光小学教室_夜_空景",
       "kind": "场景",
-      "image": "media/img-1866ee76a229e1ed7ea8.png",
+      "image": "media/img-1866ee76a229e1ed7ea8.webp",
       "uses": 1,
       "nodeId": "mW4ntoaCwPqJVbGxwHVj0"
     },
@@ -258,7 +258,7 @@ window.registerProject({
       "id": "SC11",
       "name": "SC11_化肥厂门口",
       "kind": "场景",
-      "image": "media/img-3b7e14c213047fc25929.png",
+      "image": "media/img-3b7e14c213047fc25929.webp",
       "uses": 1,
       "nodeId": "wJx9ehxkW1BK3OxYolWGZ"
     },
@@ -266,7 +266,7 @@ window.registerProject({
       "id": "SC12",
       "name": "SC12_四面山坡寓言组",
       "kind": "场景",
-      "image": "media/img-2cc1887f263d3a612492.png",
+      "image": "media/img-2cc1887f263d3a612492.webp",
       "uses": 4,
       "nodeId": "JqGxt4_u280rG1poAZ-4W"
     },
@@ -274,7 +274,7 @@ window.registerProject({
       "id": "SC13",
       "name": "SC13_婴儿埋葬处_克制物证",
       "kind": "场景",
-      "image": "media/img-77b0d4c07a4fc7d11360.png",
+      "image": "media/img-77b0d4c07a4fc7d11360.webp",
       "uses": 1,
       "nodeId": "SmMSmi5pt__4kUHdwKEIh"
     },
@@ -290,7 +290,7 @@ window.registerProject({
       "id": "SC15",
       "name": "SC15_西坡白桦_乌鸦造窝",
       "kind": "场景",
-      "image": "media/img-afd5a3dbb47579f32eee.png",
+      "image": "media/img-afd5a3dbb47579f32eee.webp",
       "uses": 0,
       "nodeId": "mIfYV8Pf79F4iyv0YWRdN"
     },
@@ -298,7 +298,7 @@ window.registerProject({
       "id": "SC16",
       "name": "SC16_北坡霜林_乌鸦造窝",
       "kind": "场景",
-      "image": "media/img-8921ff36e68e702afb70.png",
+      "image": "media/img-8921ff36e68e702afb70.webp",
       "uses": 0,
       "nodeId": "OOgT52eM4zF-tT3ItY0Ge"
     },
@@ -306,7 +306,7 @@ window.registerProject({
       "id": "SC17",
       "name": "SC17_南坡低林_乌鸦造窝",
       "kind": "场景",
-      "image": "media/img-8991e5c668c129bb0f93.png",
+      "image": "media/img-8991e5c668c129bb0f93.webp",
       "uses": 0,
       "nodeId": "HP9nQNOmZK6gjayL375zj"
     },
@@ -314,7 +314,7 @@ window.registerProject({
       "id": "SC18",
       "name": "SC18_蒋家卧室_孩子认罪",
       "kind": "场景",
-      "image": "media/img-1e5b9b7a00f0310bf688.png",
+      "image": "media/img-1e5b9b7a00f0310bf688.webp",
       "uses": 1,
       "nodeId": "DilpZ3KM55Z7Gt00iy49Y"
     }
@@ -551,15 +551,15 @@ window.registerProject({
       "refs": [
         {
           "label": "CH01_老蔡_当下_无红铅笔版",
-          "src": "media/img-f462f1d125cb1bc73150.png"
+          "src": "media/img-f462f1d125cb1bc73150.webp"
         },
         {
           "label": "SC03_S县坟地_水坟_无人版",
-          "src": "media/img-e792173f3f29294e9992.png"
+          "src": "media/img-e792173f3f29294e9992.webp"
         },
         {
           "label": "CH05_张大为",
-          "src": "media/img-f25f9e5640d531c2e771.png"
+          "src": "media/img-f25f9e5640d531c2e771.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--d12b57f2e4ac97e5d679.mp4",
@@ -595,19 +595,19 @@ window.registerProject({
       "refs": [
         {
           "label": "SC10_阳光小学走廊与教室",
-          "src": "media/img-51fda91875fcb68fc6e6.png"
+          "src": "media/img-51fda91875fcb68fc6e6.webp"
         },
         {
           "label": "CH01_老蔡_当下_无红铅笔版",
-          "src": "media/img-f462f1d125cb1bc73150.png"
+          "src": "media/img-f462f1d125cb1bc73150.webp"
         },
         {
           "label": "CH11_女警_1991",
-          "src": "media/img-64b5718ee16be38dd2dc.png"
+          "src": "media/img-64b5718ee16be38dd2dc.webp"
         },
         {
           "label": "CH07_李西蔓",
-          "src": "media/img-1e9a35f5edbfcd10ef83.png"
+          "src": "media/img-1e9a35f5edbfcd10ef83.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--a7556a6b85c0994066c5.mp4",
@@ -643,15 +643,15 @@ window.registerProject({
       "refs": [
         {
           "label": "SC10B_阳光小学教室_夜_空景",
-          "src": "media/img-1866ee76a229e1ed7ea8.png"
+          "src": "media/img-1866ee76a229e1ed7ea8.webp"
         },
         {
           "label": "CH07_李西蔓",
-          "src": "media/img-1e9a35f5edbfcd10ef83.png"
+          "src": "media/img-1e9a35f5edbfcd10ef83.webp"
         },
         {
           "label": "CH01_老蔡_当下_无红铅笔版",
-          "src": "media/img-f462f1d125cb1bc73150.png"
+          "src": "media/img-f462f1d125cb1bc73150.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--cbb8751286615af25fbf.mp4",
@@ -687,19 +687,19 @@ window.registerProject({
       "refs": [
         {
           "label": "CH05_张大为",
-          "src": "media/img-f25f9e5640d531c2e771.png"
+          "src": "media/img-f25f9e5640d531c2e771.webp"
         },
         {
           "label": "CH01_老蔡_当下_无红铅笔版",
-          "src": "media/img-f462f1d125cb1bc73150.png"
+          "src": "media/img-f462f1d125cb1bc73150.webp"
         },
         {
           "label": "CH07_李西蔓",
-          "src": "media/img-1e9a35f5edbfcd10ef83.png"
+          "src": "media/img-1e9a35f5edbfcd10ef83.webp"
         },
         {
           "label": "SC07_公安局审讯室",
-          "src": "media/img-323282a8da5935b43cac.png"
+          "src": "media/img-323282a8da5935b43cac.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--781521e5c35f5b742e46.mp4",
@@ -735,15 +735,15 @@ window.registerProject({
       "refs": [
         {
           "label": "SC07_公安局审讯室",
-          "src": "media/img-323282a8da5935b43cac.png"
+          "src": "media/img-323282a8da5935b43cac.webp"
         },
         {
           "label": "CH01_老蔡_当下_无红铅笔版",
-          "src": "media/img-f462f1d125cb1bc73150.png"
+          "src": "media/img-f462f1d125cb1bc73150.webp"
         },
         {
           "label": "CH07_李西蔓",
-          "src": "media/img-1e9a35f5edbfcd10ef83.png"
+          "src": "media/img-1e9a35f5edbfcd10ef83.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--75bb743333d81de4afea.mp4",
@@ -779,19 +779,19 @@ window.registerProject({
       "refs": [
         {
           "label": "SC07_公安局审讯室",
-          "src": "media/img-323282a8da5935b43cac.png"
+          "src": "media/img-323282a8da5935b43cac.webp"
         },
         {
           "label": "CH01_老蔡_当下_无红铅笔版",
-          "src": "media/img-f462f1d125cb1bc73150.png"
+          "src": "media/img-f462f1d125cb1bc73150.webp"
         },
         {
           "label": "CH07_李西蔓",
-          "src": "media/img-1e9a35f5edbfcd10ef83.png"
+          "src": "media/img-1e9a35f5edbfcd10ef83.webp"
         },
         {
           "label": "CH05_张大为",
-          "src": "media/img-f25f9e5640d531c2e771.png"
+          "src": "media/img-f25f9e5640d531c2e771.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--d7642c81ce99562d17c8.mp4",
@@ -826,15 +826,15 @@ window.registerProject({
       "refs": [
         {
           "label": "CH07_李西蔓",
-          "src": "media/img-1e9a35f5edbfcd10ef83.png"
+          "src": "media/img-1e9a35f5edbfcd10ef83.webp"
         },
         {
           "label": "CH01_老蔡_当下_无红铅笔版",
-          "src": "media/img-f462f1d125cb1bc73150.png"
+          "src": "media/img-f462f1d125cb1bc73150.webp"
         },
         {
           "label": "SC07_公安局审讯室",
-          "src": "media/img-323282a8da5935b43cac.png"
+          "src": "media/img-323282a8da5935b43cac.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--02d8995c3af84348a158.mp4",
@@ -869,15 +869,15 @@ window.registerProject({
       "refs": [
         {
           "label": "SC07_公安局审讯室",
-          "src": "media/img-323282a8da5935b43cac.png"
+          "src": "media/img-323282a8da5935b43cac.webp"
         },
         {
           "label": "CH01_老蔡_当下_无红铅笔版",
-          "src": "media/img-f462f1d125cb1bc73150.png"
+          "src": "media/img-f462f1d125cb1bc73150.webp"
         },
         {
           "label": "CH07_李西蔓",
-          "src": "media/img-1e9a35f5edbfcd10ef83.png"
+          "src": "media/img-1e9a35f5edbfcd10ef83.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--db59065ac3cfa134630e.mp4",
@@ -912,15 +912,15 @@ window.registerProject({
       "refs": [
         {
           "label": "CH07_李西蔓",
-          "src": "media/img-1e9a35f5edbfcd10ef83.png"
+          "src": "media/img-1e9a35f5edbfcd10ef83.webp"
         },
         {
           "label": "CH01_老蔡_当下_无红铅笔版",
-          "src": "media/img-f462f1d125cb1bc73150.png"
+          "src": "media/img-f462f1d125cb1bc73150.webp"
         },
         {
           "label": "SC07_公安局审讯室",
-          "src": "media/img-323282a8da5935b43cac.png"
+          "src": "media/img-323282a8da5935b43cac.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--ce40f7709c61490cd0e7.mp4",
@@ -954,7 +954,7 @@ window.registerProject({
       "refs": [
         {
           "label": "SC12_四面山坡寓言组",
-          "src": "media/img-2cc1887f263d3a612492.png"
+          "src": "media/img-2cc1887f263d3a612492.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--de40b9451c35716d3433.mp4",
@@ -988,7 +988,7 @@ window.registerProject({
       "refs": [
         {
           "label": "SC12_四面山坡寓言组",
-          "src": "media/img-2cc1887f263d3a612492.png"
+          "src": "media/img-2cc1887f263d3a612492.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--c8b193f35d0da562db80.mp4",
@@ -1022,7 +1022,7 @@ window.registerProject({
       "refs": [
         {
           "label": "SC12_四面山坡寓言组",
-          "src": "media/img-2cc1887f263d3a612492.png"
+          "src": "media/img-2cc1887f263d3a612492.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--28a662cd0809148a0c88.mp4",
@@ -1056,7 +1056,7 @@ window.registerProject({
       "refs": [
         {
           "label": "SC12_四面山坡寓言组",
-          "src": "media/img-2cc1887f263d3a612492.png"
+          "src": "media/img-2cc1887f263d3a612492.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--41dabb1b140d876ebef7.mp4",
@@ -1091,15 +1091,15 @@ window.registerProject({
       "refs": [
         {
           "label": "SC07_公安局审讯室",
-          "src": "media/img-323282a8da5935b43cac.png"
+          "src": "media/img-323282a8da5935b43cac.webp"
         },
         {
           "label": "CH01_老蔡_当下_无红铅笔版",
-          "src": "media/img-f462f1d125cb1bc73150.png"
+          "src": "media/img-f462f1d125cb1bc73150.webp"
         },
         {
           "label": "CH07_李西蔓",
-          "src": "media/img-1e9a35f5edbfcd10ef83.png"
+          "src": "media/img-1e9a35f5edbfcd10ef83.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--7ed968a5e8c61200917c.mp4",
@@ -1133,11 +1133,11 @@ window.registerProject({
       "refs": [
         {
           "label": "SC07_公安局审讯室",
-          "src": "media/img-323282a8da5935b43cac.png"
+          "src": "media/img-323282a8da5935b43cac.webp"
         },
         {
           "label": "CH07_李西蔓",
-          "src": "media/img-1e9a35f5edbfcd10ef83.png"
+          "src": "media/img-1e9a35f5edbfcd10ef83.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--3cfb9319f77dc0deeee1.mp4",
@@ -1171,11 +1171,11 @@ window.registerProject({
       "refs": [
         {
           "label": "CH07_李西蔓",
-          "src": "media/img-1e9a35f5edbfcd10ef83.png"
+          "src": "media/img-1e9a35f5edbfcd10ef83.webp"
         },
         {
           "label": "SC08_蒋家院与厨房",
-          "src": "media/img-d4ff97fcad6c3fd3a089.png"
+          "src": "media/img-d4ff97fcad6c3fd3a089.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--77152228ac21bc42a342.mp4",
@@ -1210,15 +1210,15 @@ window.registerProject({
       "refs": [
         {
           "label": "SC11_化肥厂门口",
-          "src": "media/img-3b7e14c213047fc25929.png"
+          "src": "media/img-3b7e14c213047fc25929.webp"
         },
         {
           "label": "CH13_化肥厂门卫_1991",
-          "src": "media/img-5bbad7c781b4c34ae1d7.png"
+          "src": "media/img-5bbad7c781b4c34ae1d7.webp"
         },
         {
           "label": "CH10_蒋冀",
-          "src": "media/img-5e9c26578a7b4bf05406.png"
+          "src": "media/img-5e9c26578a7b4bf05406.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--eec22ec542362c813c78.mp4",
@@ -1253,15 +1253,15 @@ window.registerProject({
       "refs": [
         {
           "label": "SC07_公安局审讯室",
-          "src": "media/img-323282a8da5935b43cac.png"
+          "src": "media/img-323282a8da5935b43cac.webp"
         },
         {
           "label": "CH05_张大为",
-          "src": "media/img-f25f9e5640d531c2e771.png"
+          "src": "media/img-f25f9e5640d531c2e771.webp"
         },
         {
           "label": "CH07_李西蔓",
-          "src": "media/img-1e9a35f5edbfcd10ef83.png"
+          "src": "media/img-1e9a35f5edbfcd10ef83.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--ed8938d57e277190bdca.mp4",
@@ -1296,15 +1296,15 @@ window.registerProject({
       "refs": [
         {
           "label": "CH14_婴儿_包被连续性母图",
-          "src": "media/img-3aa3112f2e2d65947706.png"
+          "src": "media/img-3aa3112f2e2d65947706.webp"
         },
         {
           "label": "SC18_蒋家卧室_孩子认罪",
-          "src": "media/img-1e5b9b7a00f0310bf688.png"
+          "src": "media/img-1e5b9b7a00f0310bf688.webp"
         },
         {
           "label": "CH07_李西蔓",
-          "src": "media/img-1e9a35f5edbfcd10ef83.png"
+          "src": "media/img-1e9a35f5edbfcd10ef83.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--c7dd178ffddfd3bdde0b.mp4",
@@ -1339,19 +1339,19 @@ window.registerProject({
       "refs": [
         {
           "label": "CH01_老蔡_当下_无红铅笔版",
-          "src": "media/img-f462f1d125cb1bc73150.png"
+          "src": "media/img-f462f1d125cb1bc73150.webp"
         },
         {
           "label": "CH06_老苗",
-          "src": "media/img-4a47fc4d095f3be8f102.png"
+          "src": "media/img-4a47fc4d095f3be8f102.webp"
         },
         {
           "label": "SC13_婴儿埋葬处_克制物证",
-          "src": "media/img-77b0d4c07a4fc7d11360.png"
+          "src": "media/img-77b0d4c07a4fc7d11360.webp"
         },
         {
           "label": "绣花针",
-          "src": "media/img-a879399657701b609520.png"
+          "src": "media/img-a879399657701b609520.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--cf87829f70f9f2db3b9f.mp4",
@@ -1386,15 +1386,15 @@ window.registerProject({
       "refs": [
         {
           "label": "CH01_老蔡_当下_无红铅笔版",
-          "src": "media/img-f462f1d125cb1bc73150.png"
+          "src": "media/img-f462f1d125cb1bc73150.webp"
         },
         {
           "label": "SC06_公安局询问室AB",
-          "src": "media/img-fcbf067f79a1aa40f670.png"
+          "src": "media/img-fcbf067f79a1aa40f670.webp"
         },
         {
           "label": "CH08_张化舟",
-          "src": "media/img-6579e9e43f44b72cd29e.png"
+          "src": "media/img-6579e9e43f44b72cd29e.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--90357856470fec19fba2.mp4",
@@ -1429,15 +1429,15 @@ window.registerProject({
       "refs": [
         {
           "label": "SC06_公安局询问室AB",
-          "src": "media/img-fcbf067f79a1aa40f670.png"
+          "src": "media/img-fcbf067f79a1aa40f670.webp"
         },
         {
           "label": "CH08_张化舟",
-          "src": "media/img-6579e9e43f44b72cd29e.png"
+          "src": "media/img-6579e9e43f44b72cd29e.webp"
         },
         {
           "label": "CH01_老蔡_当下_无红铅笔版",
-          "src": "media/img-f462f1d125cb1bc73150.png"
+          "src": "media/img-f462f1d125cb1bc73150.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--cb2ac33fab2fb820adee.mp4",
@@ -1473,19 +1473,19 @@ window.registerProject({
       "refs": [
         {
           "label": "CH03_师娘",
-          "src": "media/img-faf768ed1302e755a9c7.png"
+          "src": "media/img-faf768ed1302e755a9c7.webp"
         },
         {
           "label": "K7ksw2v0kSr1HGsIAnY0W-SC01_老蔡家饭厅_当下_12be4a1b",
-          "src": "media/img-c20806f29a97e8dff7d0.png"
+          "src": "media/img-c20806f29a97e8dff7d0.webp"
         },
         {
           "label": "CH01_老蔡_当下",
-          "src": "media/img-f74a62486e493c53d083.png"
+          "src": "media/img-f74a62486e493c53d083.webp"
         },
         {
           "label": "CH04_年轻师兄",
-          "src": "media/img-7b1361001a559ce232bf.png"
+          "src": "media/img-7b1361001a559ce232bf.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--477d682a327acd098652.mp4",
@@ -1520,15 +1520,15 @@ window.registerProject({
       "refs": [
         {
           "label": "K7ksw2v0kSr1HGsIAnY0W-SC01_老蔡家饭厅_当下_12be4a1b",
-          "src": "media/img-c20806f29a97e8dff7d0.png"
+          "src": "media/img-c20806f29a97e8dff7d0.webp"
         },
         {
           "label": "CH01_老蔡_当下",
-          "src": "media/img-f74a62486e493c53d083.png"
+          "src": "media/img-f74a62486e493c53d083.webp"
         },
         {
           "label": "CH03_师娘",
-          "src": "media/img-faf768ed1302e755a9c7.png"
+          "src": "media/img-faf768ed1302e755a9c7.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--321a4786f6758c2b74e0.mp4",
@@ -1563,11 +1563,11 @@ window.registerProject({
       "refs": [
         {
           "label": "CH03_师娘",
-          "src": "media/img-faf768ed1302e755a9c7.png"
+          "src": "media/img-faf768ed1302e755a9c7.webp"
         },
         {
           "label": "SC02_老蔡家屋檐_乌鸦造窝",
-          "src": "media/img-e413274eb687faf02858.png"
+          "src": "media/img-e413274eb687faf02858.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--74cf7d39283972b77950.mp4",
@@ -1602,15 +1602,15 @@ window.registerProject({
       "refs": [
         {
           "label": "CH06_老苗",
-          "src": "media/img-4a47fc4d095f3be8f102.png"
+          "src": "media/img-4a47fc4d095f3be8f102.webp"
         },
         {
           "label": "SC09_公安检验室",
-          "src": "media/img-c0059ceca3693c32ab62.png"
+          "src": "media/img-c0059ceca3693c32ab62.webp"
         },
         {
           "label": "CH01_老蔡_当下_无红铅笔版",
-          "src": "media/img-f462f1d125cb1bc73150.png"
+          "src": "media/img-f462f1d125cb1bc73150.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--1c2358faccd17028e0d1.mp4",
@@ -1646,19 +1646,19 @@ window.registerProject({
       "refs": [
         {
           "label": "CH09_薛莉",
-          "src": "media/img-56031f2cb0a168efd9eb.png"
+          "src": "media/img-56031f2cb0a168efd9eb.webp"
         },
         {
           "label": "SC06_公安局询问室AB",
-          "src": "media/img-fcbf067f79a1aa40f670.png"
+          "src": "media/img-fcbf067f79a1aa40f670.webp"
         },
         {
           "label": "CH01_老蔡_当下_无红铅笔版",
-          "src": "media/img-f462f1d125cb1bc73150.png"
+          "src": "media/img-f462f1d125cb1bc73150.webp"
         },
         {
           "label": "CH08_张化舟",
-          "src": "media/img-6579e9e43f44b72cd29e.png"
+          "src": "media/img-6579e9e43f44b72cd29e.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--4e49610afa34ff498081.mp4",
@@ -1693,15 +1693,15 @@ window.registerProject({
       "refs": [
         {
           "label": "CH01_老蔡_当下_无红铅笔版",
-          "src": "media/img-f462f1d125cb1bc73150.png"
+          "src": "media/img-f462f1d125cb1bc73150.webp"
         },
         {
           "label": "CH08_张化舟",
-          "src": "media/img-6579e9e43f44b72cd29e.png"
+          "src": "media/img-6579e9e43f44b72cd29e.webp"
         },
         {
           "label": "SC06_公安局询问室AB",
-          "src": "media/img-fcbf067f79a1aa40f670.png"
+          "src": "media/img-fcbf067f79a1aa40f670.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--6d875a5662111aedd258.mp4",
@@ -1736,15 +1736,15 @@ window.registerProject({
       "refs": [
         {
           "label": "CH08_张化舟",
-          "src": "media/img-6579e9e43f44b72cd29e.png"
+          "src": "media/img-6579e9e43f44b72cd29e.webp"
         },
         {
           "label": "CH01_老蔡_当下_无红铅笔版",
-          "src": "media/img-f462f1d125cb1bc73150.png"
+          "src": "media/img-f462f1d125cb1bc73150.webp"
         },
         {
           "label": "SC06_公安局询问室AB",
-          "src": "media/img-fcbf067f79a1aa40f670.png"
+          "src": "media/img-fcbf067f79a1aa40f670.webp"
         }
       ],
       "video": "",
@@ -1779,15 +1779,15 @@ window.registerProject({
       "refs": [
         {
           "label": "CH08_张化舟",
-          "src": "media/img-6579e9e43f44b72cd29e.png"
+          "src": "media/img-6579e9e43f44b72cd29e.webp"
         },
         {
           "label": "SC06_公安局询问室AB",
-          "src": "media/img-fcbf067f79a1aa40f670.png"
+          "src": "media/img-fcbf067f79a1aa40f670.webp"
         },
         {
           "label": "CH09_薛莉",
-          "src": "media/img-56031f2cb0a168efd9eb.png"
+          "src": "media/img-56031f2cb0a168efd9eb.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--821038ade41c0486f467.mp4",
@@ -1819,11 +1819,11 @@ window.registerProject({
       "refs": [
         {
           "label": "CH12_乌鸦_连续性母图",
-          "src": "media/img-68217ee368a21cf74048.png"
+          "src": "media/img-68217ee368a21cf74048.webp"
         },
         {
           "label": "BG01_片头_乌鸦眼中的水坟_无字",
-          "src": "media/img-7bc33767037461d27120.png"
+          "src": "media/img-7bc33767037461d27120.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--61c24e411dbca9267ced.mp4",
@@ -1855,11 +1855,11 @@ window.registerProject({
       "refs": [
         {
           "label": "BG02_片尾_守住的鸟窝_无字",
-          "src": "media/img-99da50b98f9e5e6c80ad.png"
+          "src": "media/img-99da50b98f9e5e6c80ad.webp"
         },
         {
           "label": "CH12_乌鸦_连续性母图",
-          "src": "media/img-68217ee368a21cf74048.png"
+          "src": "media/img-68217ee368a21cf74048.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--285d721461126e3d2359.mp4",
@@ -1893,11 +1893,11 @@ window.registerProject({
       "refs": [
         {
           "label": "SC03_S县坟地_水坟_无人版",
-          "src": "media/img-e792173f3f29294e9992.png"
+          "src": "media/img-e792173f3f29294e9992.webp"
         },
         {
           "label": "CH02_青年蔡康明_1991",
-          "src": "media/img-0a1d5b0097fc4ea491b1.png"
+          "src": "media/img-0a1d5b0097fc4ea491b1.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--bfb089ac5c307b920642.mp4",
@@ -1933,19 +1933,19 @@ window.registerProject({
       "refs": [
         {
           "label": "CH06_老苗",
-          "src": "media/img-4a47fc4d095f3be8f102.png"
+          "src": "media/img-4a47fc4d095f3be8f102.webp"
         },
         {
           "label": "CH01_老蔡_当下_无红铅笔版",
-          "src": "media/img-f462f1d125cb1bc73150.png"
+          "src": "media/img-f462f1d125cb1bc73150.webp"
         },
         {
           "label": "CH05_张大为",
-          "src": "media/img-f25f9e5640d531c2e771.png"
+          "src": "media/img-f25f9e5640d531c2e771.webp"
         },
         {
           "label": "SC03_S县坟地_水坟_无人版",
-          "src": "media/img-e792173f3f29294e9992.png"
+          "src": "media/img-e792173f3f29294e9992.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/crow-tragedy--a09aa5349acfd74f128f.mp4",

@@ -50,7 +50,7 @@ window.registerProject({
     {
       "id": "QA01",
       "name": "QA01_全片20拍_原片vs成片_1比1对比总表",
-      "image": "media/img-a2f9033bac15280a8d69.jpg",
+      "image": "media/img-a2f9033bac15280a8d69.webp",
       "desc": "终版 终版验收图卡；来源与哈希见本地账本。"
     },
     {
@@ -83,7 +83,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_全片20拍_原片vs成片_1比1对比总表",
-          "src": "media/img-a2f9033bac15280a8d69.jpg"
+          "src": "media/img-a2f9033bac15280a8d69.webp"
         }
       ]
     },
@@ -103,7 +103,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_全片20拍_原片vs成片_1比1对比总表",
-          "src": "media/img-a2f9033bac15280a8d69.jpg"
+          "src": "media/img-a2f9033bac15280a8d69.webp"
         }
       ]
     },
@@ -123,7 +123,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_全片20拍_原片vs成片_1比1对比总表",
-          "src": "media/img-a2f9033bac15280a8d69.jpg"
+          "src": "media/img-a2f9033bac15280a8d69.webp"
         }
       ]
     },
@@ -143,7 +143,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_全片20拍_原片vs成片_1比1对比总表",
-          "src": "media/img-a2f9033bac15280a8d69.jpg"
+          "src": "media/img-a2f9033bac15280a8d69.webp"
         }
       ]
     },
@@ -163,7 +163,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_全片20拍_原片vs成片_1比1对比总表",
-          "src": "media/img-a2f9033bac15280a8d69.jpg"
+          "src": "media/img-a2f9033bac15280a8d69.webp"
         }
       ]
     },
@@ -183,7 +183,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_全片20拍_原片vs成片_1比1对比总表",
-          "src": "media/img-a2f9033bac15280a8d69.jpg"
+          "src": "media/img-a2f9033bac15280a8d69.webp"
         }
       ]
     },
@@ -203,7 +203,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_全片20拍_原片vs成片_1比1对比总表",
-          "src": "media/img-a2f9033bac15280a8d69.jpg"
+          "src": "media/img-a2f9033bac15280a8d69.webp"
         }
       ]
     },
@@ -223,7 +223,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_全片20拍_原片vs成片_1比1对比总表",
-          "src": "media/img-a2f9033bac15280a8d69.jpg"
+          "src": "media/img-a2f9033bac15280a8d69.webp"
         }
       ]
     },
@@ -243,7 +243,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_全片20拍_原片vs成片_1比1对比总表",
-          "src": "media/img-a2f9033bac15280a8d69.jpg"
+          "src": "media/img-a2f9033bac15280a8d69.webp"
         }
       ]
     },
@@ -263,7 +263,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_全片20拍_原片vs成片_1比1对比总表",
-          "src": "media/img-a2f9033bac15280a8d69.jpg"
+          "src": "media/img-a2f9033bac15280a8d69.webp"
         }
       ]
     },
@@ -283,7 +283,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_全片20拍_原片vs成片_1比1对比总表",
-          "src": "media/img-a2f9033bac15280a8d69.jpg"
+          "src": "media/img-a2f9033bac15280a8d69.webp"
         }
       ]
     },
@@ -303,7 +303,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_全片20拍_原片vs成片_1比1对比总表",
-          "src": "media/img-a2f9033bac15280a8d69.jpg"
+          "src": "media/img-a2f9033bac15280a8d69.webp"
         }
       ]
     }

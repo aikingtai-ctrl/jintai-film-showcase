@@ -50,19 +50,19 @@ window.registerProject({
     {
       "id": "QA01",
       "name": "11月24日_05_全片原片vs成片16拍1比1对比质检总表_V4",
-      "image": "media/img-145d874fc68315167383.jpg",
+      "image": "media/img-145d874fc68315167383.webp",
       "desc": "V4 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA02",
       "name": "11月24日_06_面部相似度与高踢腿转身及双人同框专项核验板_V4",
-      "image": "media/img-fba43286b1d6fe65d3fd.jpg",
+      "image": "media/img-fba43286b1d6fe65d3fd.webp",
       "desc": "V4 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA03",
       "name": "11月24日_07_V1与V4无鬼影自然肤色及光色融合1比1对比核验板",
-      "image": "media/img-b72fc03ea5ed3341b373.jpg",
+      "image": "media/img-b72fc03ea5ed3341b373.webp",
       "desc": "V4 终版验收图卡；来源与哈希见本地账本。"
     }
   ],
@@ -83,7 +83,7 @@ window.registerProject({
       "refs": [
         {
           "label": "11月24日_05_全片原片vs成片16拍1比1对比质检总表_V4",
-          "src": "media/img-145d874fc68315167383.jpg"
+          "src": "media/img-145d874fc68315167383.webp"
         }
       ]
     },
@@ -103,7 +103,7 @@ window.registerProject({
       "refs": [
         {
           "label": "11月24日_05_全片原片vs成片16拍1比1对比质检总表_V4",
-          "src": "media/img-145d874fc68315167383.jpg"
+          "src": "media/img-145d874fc68315167383.webp"
         }
       ]
     },
@@ -123,7 +123,7 @@ window.registerProject({
       "refs": [
         {
           "label": "11月24日_05_全片原片vs成片16拍1比1对比质检总表_V4",
-          "src": "media/img-145d874fc68315167383.jpg"
+          "src": "media/img-145d874fc68315167383.webp"
         }
       ]
     },
@@ -143,7 +143,7 @@ window.registerProject({
       "refs": [
         {
           "label": "11月24日_05_全片原片vs成片16拍1比1对比质检总表_V4",
-          "src": "media/img-145d874fc68315167383.jpg"
+          "src": "media/img-145d874fc68315167383.webp"
         }
       ]
     }

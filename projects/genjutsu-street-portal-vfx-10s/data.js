@@ -72,7 +72,7 @@ window.registerProject({
       "name": "赛博金衣卫参考",
       "role": "mode=3 瞬移换装",
       "look": "未来东方霓虹机甲风衣卫士。",
-      "image": "media/img-1684fca8609cca8ada74.png",
+      "image": "media/img-1684fca8609cca8ada74.webp",
       "uses": 3
     }
   ],
@@ -81,14 +81,14 @@ window.registerProject({
       "id": "RAW-ST",
       "name": "原实拍街头底板帧",
       "desc": "木棍与实拍环境锚点。",
-      "image": "media/img-11a47a8ed2eb460949be.png",
+      "image": "media/img-11a47a8ed2eb460949be.webp",
       "uses": 3
     },
     {
       "id": "CYBER-CITY",
       "name": "霓虹赛博堡垒",
       "desc": "mode=3 背景世界替换参考。",
-      "image": "media/img-7419e910857a2e5c04c0.png",
+      "image": "media/img-7419e910857a2e5c04c0.webp",
       "uses": 2
     }
   ],
@@ -97,25 +97,25 @@ window.registerProject({
       "id": "GEN-4V",
       "name": "Genjutsu 影视四联标准检视板",
       "desc": "全流程特效四联验收面板。",
-      "image": "media/img-9c3b70220a76a7f34137.png"
+      "image": "media/img-9c3b70220a76a7f34137.webp"
     },
     {
       "id": "ODACHI",
       "name": "赤炎等离子大太刀参考",
       "desc": "mode=1 GrowMask 24px 兵器变形目标。",
-      "image": "media/img-dbb6f1af7707f16e295f.png"
+      "image": "media/img-dbb6f1af7707f16e295f.webp"
     },
     {
       "id": "PORTAL",
       "name": "第 k 帧撕裂传送门压力帧",
       "desc": "mode=2 AddGuide 单帧钉桩爆发源图。",
-      "image": "media/img-0a0b2db5175dbc4da426.png"
+      "image": "media/img-0a0b2db5175dbc4da426.webp"
     },
     {
       "id": "SAKUGA",
       "name": "作画动漫风格首帧参考",
       "desc": "mode=4 全画幅风格转描参考。",
-      "image": "media/img-45c19154ade14b3fb2c9.png"
+      "image": "media/img-45c19154ade14b3fb2c9.webp"
     }
   ],
   "shots": [
@@ -131,7 +131,7 @@ window.registerProject({
       "refs": [
         {
           "label": "Genjutsu 影视四联检视板",
-          "src": "media/img-9c3b70220a76a7f34137.png"
+          "src": "media/img-9c3b70220a76a7f34137.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/genjutsu-street-portal-vfx-10s--596eaf4591d2580354a1.mp4",
@@ -152,7 +152,7 @@ window.registerProject({
       "refs": [
         {
           "label": "Genjutsu 影视四联检视板",
-          "src": "media/img-9c3b70220a76a7f34137.png"
+          "src": "media/img-9c3b70220a76a7f34137.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/genjutsu-street-portal-vfx-10s--9d93febd0deead18f67d.mp4",
@@ -173,7 +173,7 @@ window.registerProject({
       "refs": [
         {
           "label": "Genjutsu 影视四联检视板",
-          "src": "media/img-9c3b70220a76a7f34137.png"
+          "src": "media/img-9c3b70220a76a7f34137.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/genjutsu-street-portal-vfx-10s--5b4b77fcef0b56469a37.mp4",
@@ -194,7 +194,7 @@ window.registerProject({
       "refs": [
         {
           "label": "Genjutsu 影视四联检视板",
-          "src": "media/img-9c3b70220a76a7f34137.png"
+          "src": "media/img-9c3b70220a76a7f34137.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/genjutsu-street-portal-vfx-10s--3497a551fd9d48f824f0.mp4",
@@ -215,7 +215,7 @@ window.registerProject({
       "refs": [
         {
           "label": "Genjutsu 影视四联检视板",
-          "src": "media/img-9c3b70220a76a7f34137.png"
+          "src": "media/img-9c3b70220a76a7f34137.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/genjutsu-street-portal-vfx-10s--fb71466cdeb915bfa1a2.mp4",
@@ -236,7 +236,7 @@ window.registerProject({
       "refs": [
         {
           "label": "Genjutsu 影视四联检视板",
-          "src": "media/img-9c3b70220a76a7f34137.png"
+          "src": "media/img-9c3b70220a76a7f34137.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/genjutsu-street-portal-vfx-10s--d315da7a3294aa8d12c3.mp4",
@@ -257,7 +257,7 @@ window.registerProject({
       "refs": [
         {
           "label": "Genjutsu 影视四联检视板",
-          "src": "media/img-9c3b70220a76a7f34137.png"
+          "src": "media/img-9c3b70220a76a7f34137.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/genjutsu-street-portal-vfx-10s--5b4740d3836c22a7108a.mp4",
@@ -300,7 +300,7 @@ window.registerProject({
     },
     {
       "name": "Genjutsu_影视四联标准检视板.png",
-      "src": "media/img-9c3b70220a76a7f34137.png",
+      "src": "media/img-9c3b70220a76a7f34137.webp",
       "note": "四联检视板"
     }
   ]

@@ -65,11 +65,11 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-82db934a279af7521a3c.png"
+          "src": "media/img-82db934a279af7521a3c.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-30159ef62c74167654bf.png"
+          "src": "media/img-30159ef62c74167654bf.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/olive-driver-recast-15s--df09c7607b8a0e7820a7.mp4",
@@ -105,12 +105,12 @@ window.registerProject({
     {
       "name": "新版角色造型卡",
       "note": "橄榄夹克、酒红内搭与细框眼镜",
-      "src": "media/img-e7a6280c1cbc39f799a6.png"
+      "src": "media/img-e7a6280c1cbc39f799a6.webp"
     },
     {
       "name": "车内造型参考帧",
       "note": "用于 Seedance 2.5 的服装与车内尺度参考",
-      "src": "media/img-b3697f1c09b3fd85916a.png"
+      "src": "media/img-b3697f1c09b3fd85916a.webp"
     },
     {
       "name": "原视频参考",

@@ -50,19 +50,19 @@ window.registerProject({
     {
       "id": "QA01",
       "name": "QA01_Xianxia_Orig_vs_Final",
-      "image": "media/img-491a70d5f8185d4ce824.jpg",
+      "image": "media/img-491a70d5f8185d4ce824.webp",
       "desc": "V2 音色终版 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA02",
       "name": "QA02_Xianxia_24x_Timeline",
-      "image": "media/img-5d6c4de6613fa4b836a3.jpg",
+      "image": "media/img-5d6c4de6613fa4b836a3.webp",
       "desc": "V2 音色终版 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA03",
       "name": "00_武丹丹_仙侠全新造型定妆总卡",
-      "image": "media/img-1ba0b5b8072b3e5f8559.png",
+      "image": "media/img-1ba0b5b8072b3e5f8559.webp",
       "desc": "V2 音色终版 终版验收图卡；来源与哈希见本地账本。"
     }
   ],
@@ -83,7 +83,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -103,7 +103,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -123,7 +123,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -143,7 +143,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -163,7 +163,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -183,7 +183,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -203,7 +203,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -223,7 +223,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -243,7 +243,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -263,7 +263,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -283,7 +283,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -303,7 +303,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -323,7 +323,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -343,7 +343,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -363,7 +363,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -383,7 +383,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -403,7 +403,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -423,7 +423,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -443,7 +443,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -463,7 +463,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -483,7 +483,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -503,7 +503,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -523,7 +523,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -543,7 +543,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -563,7 +563,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -583,7 +583,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -603,7 +603,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -623,7 +623,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -643,7 +643,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -663,7 +663,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -683,7 +683,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -703,7 +703,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -723,7 +723,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -743,7 +743,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -763,7 +763,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -783,7 +783,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -803,7 +803,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -823,7 +823,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     },
@@ -843,7 +843,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_Xianxia_Orig_vs_Final",
-          "src": "media/img-491a70d5f8185d4ce824.jpg"
+          "src": "media/img-491a70d5f8185d4ce824.webp"
         }
       ]
     }

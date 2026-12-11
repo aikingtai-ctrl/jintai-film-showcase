@@ -50,19 +50,19 @@ window.registerProject({
     {
       "id": "QA01",
       "name": "11月13日_05_全片十六帧抽检总表",
-      "image": "media/img-bde0ba8f69a1eddc40b7.jpg",
+      "image": "media/img-bde0ba8f69a1eddc40b7.webp",
       "desc": "V2 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA02",
       "name": "11月13日_06_白膜参考vs成片夸张戏服_1比1动作与造型对比表",
-      "image": "media/img-5d608023a57ae4571973.jpg",
+      "image": "media/img-5d608023a57ae4571973.webp",
       "desc": "V2 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA03",
       "name": "11月13日_00_双人书房夸张戏服造型设计定妆总卡",
-      "image": "media/img-aa5b78854a65c49a50e5.png",
+      "image": "media/img-aa5b78854a65c49a50e5.webp",
       "desc": "V2 终版验收图卡；来源与哈希见本地账本。"
     }
   ],
@@ -83,7 +83,7 @@ window.registerProject({
       "refs": [
         {
           "label": "11月13日_05_全片十六帧抽检总表",
-          "src": "media/img-bde0ba8f69a1eddc40b7.jpg"
+          "src": "media/img-bde0ba8f69a1eddc40b7.webp"
         }
       ]
     },
@@ -103,7 +103,7 @@ window.registerProject({
       "refs": [
         {
           "label": "11月13日_05_全片十六帧抽检总表",
-          "src": "media/img-bde0ba8f69a1eddc40b7.jpg"
+          "src": "media/img-bde0ba8f69a1eddc40b7.webp"
         }
       ]
     }

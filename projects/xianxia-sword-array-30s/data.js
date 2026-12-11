@@ -41,7 +41,7 @@ window.registerProject({
       "id": "IMG02",
       "name": "@Ref1｜主角：玄金破阵剑尊（真人1:1多视图造型卡）",
       "kind": "参考图",
-      "image": "media/img-127aa873fcca0de8509d.jpg",
+      "image": "media/img-127aa873fcca0de8509d.webp",
       "uses": 0,
       "nodeId": "xianxia_p371_card_ref1"
     },
@@ -49,7 +49,7 @@ window.registerProject({
       "id": "IMG03",
       "name": "@Ref2｜苍穹多层同心古篆金阵与万剑隧道奇观卡",
       "kind": "参考图",
-      "image": "media/img-44267985f2dfca91d024.jpg",
+      "image": "media/img-44267985f2dfca91d024.webp",
       "uses": 0,
       "nodeId": "xianxia_p371_card_ref2"
     },
@@ -57,7 +57,7 @@ window.registerProject({
       "id": "IMG04",
       "name": "@Ref3｜玄金剑尊凌空镇万军（16:9开场首帧母图）",
       "kind": "参考图",
-      "image": "media/img-3507530616f34cc959df.jpg",
+      "image": "media/img-3507530616f34cc959df.webp",
       "uses": 0,
       "nodeId": "xianxia_p371_card_ref3"
     },
@@ -65,7 +65,7 @@ window.registerProject({
       "id": "IMG05",
       "name": "@Ref4｜玄铁金纹血煞巨剑与百丈金色光剑神兵卡",
       "kind": "参考图",
-      "image": "media/img-e47f4237bf57f00c149f.jpg",
+      "image": "media/img-e47f4237bf57f00c149f.webp",
       "uses": 0,
       "nodeId": "xianxia_p371_card_ref4"
     },
@@ -73,7 +73,7 @@ window.registerProject({
       "id": "IMG06",
       "name": "@Ref5｜玩法12：七大炸裂母型带红箭头动作小抄卡",
       "kind": "参考图",
-      "image": "media/img-0e9aa6ea94eae1ddb8b6.jpg",
+      "image": "media/img-0e9aa6ea94eae1ddb8b6.webp",
       "uses": 0,
       "nodeId": "xianxia_p371_card_ref5"
     },
@@ -81,7 +81,7 @@ window.registerProject({
       "id": "IMG07",
       "name": "@Ref6｜玩法04：古战场苍穹1→6红线编号运镜轨迹图",
       "kind": "参考图",
-      "image": "media/img-8a1e1c6f2c3b59170c07.jpg",
+      "image": "media/img-8a1e1c6f2c3b59170c07.webp",
       "uses": 0,
       "nodeId": "xianxia_p371_card_ref6"
     },
@@ -89,7 +89,7 @@ window.registerProject({
       "id": "IMG08",
       "name": "@Ref7｜玩法05：Codex 3D白模方块六幕走位预演板",
       "kind": "参考图",
-      "image": "media/img-b67d5598ac72abfabb31.jpg",
+      "image": "media/img-b67d5598ac72abfabb31.webp",
       "uses": 0,
       "nodeId": "xianxia_p371_card_ref7"
     },
@@ -97,7 +97,7 @@ window.registerProject({
       "id": "IMG09",
       "name": "关键帧 SEG01 (00.0s - 05.0s)｜#01 苍穹多层同心古篆金纹大阵 + #02 剑尊并指掐诀凝光与指尖金芒爆闪",
       "kind": "参考图",
-      "image": "media/img-5b3f4d81908798169c02.jpg",
+      "image": "media/img-5b3f4d81908798169c02.webp",
       "uses": 0,
       "nodeId": "xianxia_p371_kf_kf_seg01"
     },
@@ -105,7 +105,7 @@ window.registerProject({
       "id": "IMG10",
       "name": "关键帧 SEG02 (05.0s - 10.0s)｜#03 天罡百丈金色巨剑法相凝聚成型 + #04 玄铁金纹血煞巨剑破空挥斩",
       "kind": "参考图",
-      "image": "media/img-39b4a533b9e29ec0a7ce.jpg",
+      "image": "media/img-39b4a533b9e29ec0a7ce.webp",
       "uses": 0,
       "nodeId": "xianxia_p371_kf_kf_seg02"
     },
@@ -113,7 +113,7 @@ window.registerProject({
       "id": "IMG11",
       "name": "关键帧 SEG03 (10.0s - 15.0s)｜#05 黑红劫云漩涡万剑齐发（万剑归宗螺旋隧道）",
       "kind": "参考图",
-      "image": "media/img-820fc06b5dfd32f63d47.jpg",
+      "image": "media/img-820fc06b5dfd32f63d47.webp",
       "uses": 0,
       "nodeId": "xianxia_p371_kf_kf_seg03"
     },
@@ -121,7 +121,7 @@ window.registerProject({
       "id": "IMG12",
       "name": "关键帧 SEG04 (15.0s - 20.0s)｜#06 万剑流光洗地与剑域气浪掀飞千军",
       "kind": "参考图",
-      "image": "media/img-5b9243f2cc1ff2432313.jpg",
+      "image": "media/img-5b9243f2cc1ff2432313.webp",
       "uses": 0,
       "nodeId": "xianxia_p371_kf_kf_seg04"
     },
@@ -129,7 +129,7 @@ window.registerProject({
       "id": "IMG13",
       "name": "关键帧 SEG05 (20.0s - 25.0s)｜#07（上）劫云漏斗百丈主剑垂直贯日坠落（含0.7s屏息静默蓄力）",
       "kind": "参考图",
-      "image": "media/img-6b057c0c37b2ce62f6f6.jpg",
+      "image": "media/img-6b057c0c37b2ce62f6f6.webp",
       "uses": 0,
       "nodeId": "xianxia_p371_kf_kf_seg05"
     },
@@ -137,7 +137,7 @@ window.registerProject({
       "id": "IMG14",
       "name": "关键帧 SEG06 (25.0s - 30.0s)｜#07（下）灭世金红能量穹顶地裂岩浆冲击帧 + 1.5s微时间冻结宗师收势",
       "kind": "参考图",
-      "image": "media/img-be231abd44c913e7f3e2.jpg",
+      "image": "media/img-be231abd44c913e7f3e2.webp",
       "uses": 0,
       "nodeId": "xianxia_p371_kf_kf_seg06"
     }
@@ -179,27 +179,27 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-127aa873fcca0de8509d.jpg"
+          "src": "media/img-127aa873fcca0de8509d.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-44267985f2dfca91d024.jpg"
+          "src": "media/img-44267985f2dfca91d024.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-5b3f4d81908798169c02.jpg"
+          "src": "media/img-5b3f4d81908798169c02.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-e47f4237bf57f00c149f.jpg"
+          "src": "media/img-e47f4237bf57f00c149f.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-0e9aa6ea94eae1ddb8b6.jpg"
+          "src": "media/img-0e9aa6ea94eae1ddb8b6.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-8a1e1c6f2c3b59170c07.jpg"
+          "src": "media/img-8a1e1c6f2c3b59170c07.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/xianxia-sword-array-30s--af5b0c0cb6525d6794a7.mp4",
@@ -231,27 +231,27 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-127aa873fcca0de8509d.jpg"
+          "src": "media/img-127aa873fcca0de8509d.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-44267985f2dfca91d024.jpg"
+          "src": "media/img-44267985f2dfca91d024.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-39b4a533b9e29ec0a7ce.jpg"
+          "src": "media/img-39b4a533b9e29ec0a7ce.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-e47f4237bf57f00c149f.jpg"
+          "src": "media/img-e47f4237bf57f00c149f.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-0e9aa6ea94eae1ddb8b6.jpg"
+          "src": "media/img-0e9aa6ea94eae1ddb8b6.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-8a1e1c6f2c3b59170c07.jpg"
+          "src": "media/img-8a1e1c6f2c3b59170c07.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/xianxia-sword-array-30s--844e7c4cdb02aac4a5a5.mp4",
@@ -283,27 +283,27 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-127aa873fcca0de8509d.jpg"
+          "src": "media/img-127aa873fcca0de8509d.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-44267985f2dfca91d024.jpg"
+          "src": "media/img-44267985f2dfca91d024.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-820fc06b5dfd32f63d47.jpg"
+          "src": "media/img-820fc06b5dfd32f63d47.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-e47f4237bf57f00c149f.jpg"
+          "src": "media/img-e47f4237bf57f00c149f.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-0e9aa6ea94eae1ddb8b6.jpg"
+          "src": "media/img-0e9aa6ea94eae1ddb8b6.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-8a1e1c6f2c3b59170c07.jpg"
+          "src": "media/img-8a1e1c6f2c3b59170c07.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/xianxia-sword-array-30s--da3525b1530336449ad8.mp4",
@@ -335,27 +335,27 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-127aa873fcca0de8509d.jpg"
+          "src": "media/img-127aa873fcca0de8509d.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-44267985f2dfca91d024.jpg"
+          "src": "media/img-44267985f2dfca91d024.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-5b9243f2cc1ff2432313.jpg"
+          "src": "media/img-5b9243f2cc1ff2432313.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-e47f4237bf57f00c149f.jpg"
+          "src": "media/img-e47f4237bf57f00c149f.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-0e9aa6ea94eae1ddb8b6.jpg"
+          "src": "media/img-0e9aa6ea94eae1ddb8b6.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-8a1e1c6f2c3b59170c07.jpg"
+          "src": "media/img-8a1e1c6f2c3b59170c07.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/xianxia-sword-array-30s--c10e9e2707d52348c9c2.mp4",
@@ -387,27 +387,27 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-127aa873fcca0de8509d.jpg"
+          "src": "media/img-127aa873fcca0de8509d.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-44267985f2dfca91d024.jpg"
+          "src": "media/img-44267985f2dfca91d024.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-6b057c0c37b2ce62f6f6.jpg"
+          "src": "media/img-6b057c0c37b2ce62f6f6.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-e47f4237bf57f00c149f.jpg"
+          "src": "media/img-e47f4237bf57f00c149f.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-0e9aa6ea94eae1ddb8b6.jpg"
+          "src": "media/img-0e9aa6ea94eae1ddb8b6.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-8a1e1c6f2c3b59170c07.jpg"
+          "src": "media/img-8a1e1c6f2c3b59170c07.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/xianxia-sword-array-30s--f395c0ff91640364e29b.mp4",
@@ -439,27 +439,27 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-127aa873fcca0de8509d.jpg"
+          "src": "media/img-127aa873fcca0de8509d.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-44267985f2dfca91d024.jpg"
+          "src": "media/img-44267985f2dfca91d024.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-be231abd44c913e7f3e2.jpg"
+          "src": "media/img-be231abd44c913e7f3e2.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-e47f4237bf57f00c149f.jpg"
+          "src": "media/img-e47f4237bf57f00c149f.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-0e9aa6ea94eae1ddb8b6.jpg"
+          "src": "media/img-0e9aa6ea94eae1ddb8b6.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-8a1e1c6f2c3b59170c07.jpg"
+          "src": "media/img-8a1e1c6f2c3b59170c07.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/xianxia-sword-array-30s--fe85875984922c3be6da.mp4",

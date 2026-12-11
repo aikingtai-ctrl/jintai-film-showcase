@@ -50,19 +50,19 @@ window.registerProject({
     {
       "id": "QA01",
       "name": "QA01_V3_全新造型全片16帧_原片vsV3成片_1比1对比总表",
-      "image": "media/img-728becdf49af7c20b989.jpg",
+      "image": "media/img-728becdf49af7c20b989.webp",
       "desc": "V3 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA02",
       "name": "QA02_V3_五官像度_话筒遮挡_闭眼高音与金字字幕_2.5倍核验板",
-      "image": "media/img-e32e78ca8f51004f5137.jpg",
+      "image": "media/img-e32e78ca8f51004f5137.webp",
       "desc": "V3 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA03",
       "name": "00_武丹丹_独角戏全新舞台造型定妆总卡",
-      "image": "media/img-d70d11cc9bf20f860134.png",
+      "image": "media/img-d70d11cc9bf20f860134.webp",
       "desc": "V3 终版验收图卡；来源与哈希见本地账本。"
     }
   ],
@@ -83,7 +83,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V3_全新造型全片16帧_原片vsV3成片_1比1对比总表",
-          "src": "media/img-728becdf49af7c20b989.jpg"
+          "src": "media/img-728becdf49af7c20b989.webp"
         }
       ]
     },
@@ -103,7 +103,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V3_全新造型全片16帧_原片vsV3成片_1比1对比总表",
-          "src": "media/img-728becdf49af7c20b989.jpg"
+          "src": "media/img-728becdf49af7c20b989.webp"
         }
       ]
     },
@@ -123,7 +123,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V3_全新造型全片16帧_原片vsV3成片_1比1对比总表",
-          "src": "media/img-728becdf49af7c20b989.jpg"
+          "src": "media/img-728becdf49af7c20b989.webp"
         }
       ]
     },
@@ -143,7 +143,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V3_全新造型全片16帧_原片vsV3成片_1比1对比总表",
-          "src": "media/img-728becdf49af7c20b989.jpg"
+          "src": "media/img-728becdf49af7c20b989.webp"
         }
       ]
     },
@@ -163,7 +163,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V3_全新造型全片16帧_原片vsV3成片_1比1对比总表",
-          "src": "media/img-728becdf49af7c20b989.jpg"
+          "src": "media/img-728becdf49af7c20b989.webp"
         }
       ]
     },
@@ -183,7 +183,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V3_全新造型全片16帧_原片vsV3成片_1比1对比总表",
-          "src": "media/img-728becdf49af7c20b989.jpg"
+          "src": "media/img-728becdf49af7c20b989.webp"
         }
       ]
     },
@@ -203,7 +203,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V3_全新造型全片16帧_原片vsV3成片_1比1对比总表",
-          "src": "media/img-728becdf49af7c20b989.jpg"
+          "src": "media/img-728becdf49af7c20b989.webp"
         }
       ]
     },
@@ -223,7 +223,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V3_全新造型全片16帧_原片vsV3成片_1比1对比总表",
-          "src": "media/img-728becdf49af7c20b989.jpg"
+          "src": "media/img-728becdf49af7c20b989.webp"
         }
       ]
     },
@@ -243,7 +243,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V3_全新造型全片16帧_原片vsV3成片_1比1对比总表",
-          "src": "media/img-728becdf49af7c20b989.jpg"
+          "src": "media/img-728becdf49af7c20b989.webp"
         }
       ]
     }

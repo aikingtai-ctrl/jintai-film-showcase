@@ -36,7 +36,7 @@ window.registerProject({
       "id": "图二男主｜眼镜武者",
       "name": "图二男主｜眼镜武者",
       "kind": "人物",
-      "image": "media/img-9d99b54c97656e7c815a.png",
+      "image": "media/img-9d99b54c97656e7c815a.webp",
       "uses": 1,
       "nodeId": "roiDaVH7jOv9XZwi8nkgk"
     }
@@ -74,7 +74,7 @@ window.registerProject({
       "refs": [
         {
           "label": "图二男主｜眼镜武者",
-          "src": "media/img-9d99b54c97656e7c815a.png"
+          "src": "media/img-9d99b54c97656e7c815a.webp"
         },
         {
           "label": "素材 · 素材",

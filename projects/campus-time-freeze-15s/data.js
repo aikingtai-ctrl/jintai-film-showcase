@@ -64,7 +64,7 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-0c69acd3eee8d52b92d3.png"
+          "src": "media/img-0c69acd3eee8d52b92d3.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/campus-time-freeze-15s--1415d11e106479e1774c.mp4",

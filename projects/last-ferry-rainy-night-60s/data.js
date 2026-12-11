@@ -50,7 +50,7 @@ window.registerProject({
     {
       "id": "QA01",
       "name": "final_master_10frames",
-      "image": "media/img-8f7cdc709650b5639653.png",
+      "image": "media/img-8f7cdc709650b5639653.webp",
       "desc": "终版验收图卡；来源与哈希见本地账本。"
     },
     {
@@ -84,7 +84,7 @@ window.registerProject({
       "refs": [
         {
           "label": "final_master_10frames",
-          "src": "media/img-8f7cdc709650b5639653.png"
+          "src": "media/img-8f7cdc709650b5639653.webp"
         }
       ],
       "dialogueText": "时间到了，我们该走了。"
@@ -106,7 +106,7 @@ window.registerProject({
       "refs": [
         {
           "label": "final_master_10frames",
-          "src": "media/img-8f7cdc709650b5639653.png"
+          "src": "media/img-8f7cdc709650b5639653.webp"
         }
       ],
       "dialogueText": ""
@@ -128,7 +128,7 @@ window.registerProject({
       "refs": [
         {
           "label": "final_master_10frames",
-          "src": "media/img-8f7cdc709650b5639653.png"
+          "src": "media/img-8f7cdc709650b5639653.webp"
         }
       ],
       "dialogueText": "他们比预计快了十分钟。"
@@ -150,7 +150,7 @@ window.registerProject({
       "refs": [
         {
           "label": "final_master_10frames",
-          "src": "media/img-8f7cdc709650b5639653.png"
+          "src": "media/img-8f7cdc709650b5639653.webp"
         }
       ],
       "dialogueText": ""
@@ -172,7 +172,7 @@ window.registerProject({
       "refs": [
         {
           "label": "final_master_10frames",
-          "src": "media/img-8f7cdc709650b5639653.png"
+          "src": "media/img-8f7cdc709650b5639653.webp"
         }
       ],
       "dialogueText": ""
@@ -194,7 +194,7 @@ window.registerProject({
       "refs": [
         {
           "label": "final_master_10frames",
-          "src": "media/img-8f7cdc709650b5639653.png"
+          "src": "media/img-8f7cdc709650b5639653.webp"
         }
       ],
       "dialogueText": "东西在我手里，码头见。"
@@ -216,7 +216,7 @@ window.registerProject({
       "refs": [
         {
           "label": "final_master_10frames",
-          "src": "media/img-8f7cdc709650b5639653.png"
+          "src": "media/img-8f7cdc709650b5639653.webp"
         }
       ],
       "dialogueText": ""
@@ -238,7 +238,7 @@ window.registerProject({
       "refs": [
         {
           "label": "final_master_10frames",
-          "src": "media/img-8f7cdc709650b5639653.png"
+          "src": "media/img-8f7cdc709650b5639653.webp"
         }
       ],
       "dialogueText": ""
@@ -260,7 +260,7 @@ window.registerProject({
       "refs": [
         {
           "label": "final_master_10frames",
-          "src": "media/img-8f7cdc709650b5639653.png"
+          "src": "media/img-8f7cdc709650b5639653.webp"
         }
       ],
       "dialogueText": "记住，天亮之前别回头。"
@@ -282,7 +282,7 @@ window.registerProject({
       "refs": [
         {
           "label": "final_master_10frames",
-          "src": "media/img-8f7cdc709650b5639653.png"
+          "src": "media/img-8f7cdc709650b5639653.webp"
         }
       ],
       "dialogueText": ""

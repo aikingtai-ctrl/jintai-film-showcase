@@ -50,13 +50,13 @@ window.registerProject({
     {
       "id": "QA01",
       "name": "QA01_V2_全片24拍_原片vsV2终版",
-      "image": "media/img-5201881bbc0f8b2c9d9a.jpg",
+      "image": "media/img-5201881bbc0f8b2c9d9a.webp",
       "desc": "V2 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA02",
       "name": "QA02_V2_双帽与动态马赛克根治专项核验板",
-      "image": "media/img-cf2707f625c308d1e2cf.jpg",
+      "image": "media/img-cf2707f625c308d1e2cf.webp",
       "desc": "V2 终版验收图卡；来源与哈希见本地账本。"
     }
   ],
@@ -78,7 +78,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V2_全片24拍_原片vsV2终版",
-          "src": "media/img-5201881bbc0f8b2c9d9a.jpg"
+          "src": "media/img-5201881bbc0f8b2c9d9a.webp"
         }
       ]
     },
@@ -99,7 +99,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V2_全片24拍_原片vsV2终版",
-          "src": "media/img-5201881bbc0f8b2c9d9a.jpg"
+          "src": "media/img-5201881bbc0f8b2c9d9a.webp"
         }
       ]
     },
@@ -120,7 +120,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V2_全片24拍_原片vsV2终版",
-          "src": "media/img-5201881bbc0f8b2c9d9a.jpg"
+          "src": "media/img-5201881bbc0f8b2c9d9a.webp"
         }
       ]
     },
@@ -141,7 +141,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V2_全片24拍_原片vsV2终版",
-          "src": "media/img-5201881bbc0f8b2c9d9a.jpg"
+          "src": "media/img-5201881bbc0f8b2c9d9a.webp"
         }
       ]
     },
@@ -162,7 +162,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V2_全片24拍_原片vsV2终版",
-          "src": "media/img-5201881bbc0f8b2c9d9a.jpg"
+          "src": "media/img-5201881bbc0f8b2c9d9a.webp"
         }
       ]
     },
@@ -183,7 +183,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V2_全片24拍_原片vsV2终版",
-          "src": "media/img-5201881bbc0f8b2c9d9a.jpg"
+          "src": "media/img-5201881bbc0f8b2c9d9a.webp"
         }
       ]
     },
@@ -204,7 +204,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V2_全片24拍_原片vsV2终版",
-          "src": "media/img-5201881bbc0f8b2c9d9a.jpg"
+          "src": "media/img-5201881bbc0f8b2c9d9a.webp"
         }
       ]
     },
@@ -225,7 +225,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V2_全片24拍_原片vsV2终版",
-          "src": "media/img-5201881bbc0f8b2c9d9a.jpg"
+          "src": "media/img-5201881bbc0f8b2c9d9a.webp"
         }
       ]
     },
@@ -246,7 +246,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V2_全片24拍_原片vsV2终版",
-          "src": "media/img-5201881bbc0f8b2c9d9a.jpg"
+          "src": "media/img-5201881bbc0f8b2c9d9a.webp"
         }
       ]
     },
@@ -267,7 +267,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V2_全片24拍_原片vsV2终版",
-          "src": "media/img-5201881bbc0f8b2c9d9a.jpg"
+          "src": "media/img-5201881bbc0f8b2c9d9a.webp"
         }
       ]
     },
@@ -288,7 +288,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V2_全片24拍_原片vsV2终版",
-          "src": "media/img-5201881bbc0f8b2c9d9a.jpg"
+          "src": "media/img-5201881bbc0f8b2c9d9a.webp"
         }
       ]
     },
@@ -309,7 +309,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V2_全片24拍_原片vsV2终版",
-          "src": "media/img-5201881bbc0f8b2c9d9a.jpg"
+          "src": "media/img-5201881bbc0f8b2c9d9a.webp"
         }
       ]
     },
@@ -330,7 +330,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V2_全片24拍_原片vsV2终版",
-          "src": "media/img-5201881bbc0f8b2c9d9a.jpg"
+          "src": "media/img-5201881bbc0f8b2c9d9a.webp"
         }
       ]
     },
@@ -351,7 +351,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V2_全片24拍_原片vsV2终版",
-          "src": "media/img-5201881bbc0f8b2c9d9a.jpg"
+          "src": "media/img-5201881bbc0f8b2c9d9a.webp"
         }
       ]
     },
@@ -372,7 +372,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V2_全片24拍_原片vsV2终版",
-          "src": "media/img-5201881bbc0f8b2c9d9a.jpg"
+          "src": "media/img-5201881bbc0f8b2c9d9a.webp"
         }
       ]
     }

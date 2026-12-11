@@ -64,7 +64,7 @@ window.registerProject({
       "id": "元二",
       "name": "元二",
       "kind": "人物",
-      "image": "media/img-9a1881c900b97ebc4d80.png",
+      "image": "media/img-9a1881c900b97ebc4d80.webp",
       "uses": 7,
       "nodeId": "0LF7veE7IRIUG1Z2DW8qJ",
       "role": "王维至交·奉使安西的唐代官员",
@@ -79,7 +79,7 @@ window.registerProject({
       "id": "王永利",
       "name": "王永利",
       "kind": "人物",
-      "image": "media/img-3cc1dcad475c1bb24cbf.png",
+      "image": "media/img-3cc1dcad475c1bb24cbf.webp",
       "uses": 5,
       "nodeId": "Y5lsLjUIkijPo_uulll2m",
       "role": "主讲人数字人·现代东方智者",
@@ -94,7 +94,7 @@ window.registerProject({
       "id": "王维",
       "name": "王维",
       "kind": "人物",
-      "image": "media/img-408d9930291731ddc4be.png",
+      "image": "media/img-408d9930291731ddc4be.webp",
       "uses": 9,
       "nodeId": "d7onDbqvQkID6l9l6zAYs",
       "role": "盛唐诗人·诗佛",
@@ -111,7 +111,7 @@ window.registerProject({
       "id": "硬黄纸诗卷",
       "name": "硬黄纸诗卷",
       "kind": "道具",
-      "image": "media/img-f80965e18bec21fc8df0.png",
+      "image": "media/img-f80965e18bec21fc8df0.webp",
       "uses": 3,
       "nodeId": "t0hhaECRuPYng9Gt_cHn4",
       "role": "",
@@ -126,7 +126,7 @@ window.registerProject({
       "id": "赠别柳枝",
       "name": "赠别柳枝",
       "kind": "道具",
-      "image": "media/img-06a8bf7f67fff17b6b30.png",
+      "image": "media/img-06a8bf7f67fff17b6b30.webp",
       "uses": 5,
       "nodeId": "w_WdCe-Jvk20C8jN2PjHB"
     },
@@ -134,7 +134,7 @@ window.registerProject({
       "id": "长沙窑注壶与耳杯",
       "name": "长沙窑注壶与耳杯",
       "kind": "道具",
-      "image": "media/img-410aaf5d019622d62d33.png",
+      "image": "media/img-410aaf5d019622d62d33.webp",
       "uses": 3,
       "nodeId": "h2FaLAnDGYznWi9AHYrHJ",
       "role": "",
@@ -256,7 +256,7 @@ window.registerProject({
       "refs": [
         {
           "label": "硬黄纸诗卷",
-          "src": "media/img-f80965e18bec21fc8df0.png"
+          "src": "media/img-f80965e18bec21fc8df0.webp"
         },
         {
           "label": "首帧图 · S02 首帧图·竹林雅集",
@@ -296,7 +296,7 @@ window.registerProject({
         },
         {
           "label": "硬黄纸诗卷",
-          "src": "media/img-f80965e18bec21fc8df0.png"
+          "src": "media/img-f80965e18bec21fc8df0.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tanghun-ep1--a5ef77c0c31bd4d3bb59.mp4",
@@ -328,7 +328,7 @@ window.registerProject({
       "refs": [
         {
           "label": "王永利",
-          "src": "media/img-3cc1dcad475c1bb24cbf.png"
+          "src": "media/img-3cc1dcad475c1bb24cbf.webp"
         },
         {
           "label": "首帧图 · S04 首帧图·客舍晨雨",
@@ -336,7 +336,7 @@ window.registerProject({
         },
         {
           "label": "王维",
-          "src": "media/img-408d9930291731ddc4be.png"
+          "src": "media/img-408d9930291731ddc4be.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tanghun-ep1--e8bd9d2e7b77a627f4e1.mp4",
@@ -368,19 +368,19 @@ window.registerProject({
       "refs": [
         {
           "label": "硬黄纸诗卷",
-          "src": "media/img-f80965e18bec21fc8df0.png"
+          "src": "media/img-f80965e18bec21fc8df0.webp"
         },
         {
           "label": "长沙窑注壶与耳杯",
-          "src": "media/img-410aaf5d019622d62d33.png"
+          "src": "media/img-410aaf5d019622d62d33.webp"
         },
         {
           "label": "王维",
-          "src": "media/img-408d9930291731ddc4be.png"
+          "src": "media/img-408d9930291731ddc4be.webp"
         },
         {
           "label": "王永利",
-          "src": "media/img-3cc1dcad475c1bb24cbf.png"
+          "src": "media/img-3cc1dcad475c1bb24cbf.webp"
         },
         {
           "label": "首帧图 · S05 首帧图·王维客舍",
@@ -416,7 +416,7 @@ window.registerProject({
       "refs": [
         {
           "label": "王永利",
-          "src": "media/img-3cc1dcad475c1bb24cbf.png"
+          "src": "media/img-3cc1dcad475c1bb24cbf.webp"
         },
         {
           "label": "首帧图 · S06 首帧图·数字人近景",
@@ -456,7 +456,7 @@ window.registerProject({
         },
         {
           "label": "元二",
-          "src": "media/img-9a1881c900b97ebc4d80.png"
+          "src": "media/img-9a1881c900b97ebc4d80.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tanghun-ep1--ecb0c7f245fd3445ee5c.mp4",
@@ -488,7 +488,7 @@ window.registerProject({
       "refs": [
         {
           "label": "元二",
-          "src": "media/img-9a1881c900b97ebc4d80.png"
+          "src": "media/img-9a1881c900b97ebc4d80.webp"
         },
         {
           "label": "首帧图 · S08 首帧图·柳枝近景",
@@ -524,15 +524,15 @@ window.registerProject({
       "refs": [
         {
           "label": "王维",
-          "src": "media/img-408d9930291731ddc4be.png"
+          "src": "media/img-408d9930291731ddc4be.webp"
         },
         {
           "label": "元二",
-          "src": "media/img-9a1881c900b97ebc4d80.png"
+          "src": "media/img-9a1881c900b97ebc4d80.webp"
         },
         {
           "label": "长沙窑注壶与耳杯",
-          "src": "media/img-410aaf5d019622d62d33.png"
+          "src": "media/img-410aaf5d019622d62d33.webp"
         },
         {
           "label": "首帧图 · S09 首帧图·对坐举杯",
@@ -568,7 +568,7 @@ window.registerProject({
       "refs": [
         {
           "label": "王永利",
-          "src": "media/img-3cc1dcad475c1bb24cbf.png"
+          "src": "media/img-3cc1dcad475c1bb24cbf.webp"
         },
         {
           "label": "首帧图 · S10 首帧图·阳关落日",
@@ -604,11 +604,11 @@ window.registerProject({
       "refs": [
         {
           "label": "王永利",
-          "src": "media/img-3cc1dcad475c1bb24cbf.png"
+          "src": "media/img-3cc1dcad475c1bb24cbf.webp"
         },
         {
           "label": "首帧图 · S11首帧·王永利正面近景",
-          "src": "media/img-64729717b3571f447469.png"
+          "src": "media/img-64729717b3571f447469.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tanghun-ep1--d4b1d8882e28b6fb0220.mp4",
@@ -640,19 +640,19 @@ window.registerProject({
       "refs": [
         {
           "label": "赠别柳枝",
-          "src": "media/img-06a8bf7f67fff17b6b30.png"
+          "src": "media/img-06a8bf7f67fff17b6b30.webp"
         },
         {
           "label": "王维",
-          "src": "media/img-408d9930291731ddc4be.png"
+          "src": "media/img-408d9930291731ddc4be.webp"
         },
         {
           "label": "元二",
-          "src": "media/img-9a1881c900b97ebc4d80.png"
+          "src": "media/img-9a1881c900b97ebc4d80.webp"
         },
         {
           "label": "首帧图 · S12上首帧·柳下相对",
-          "src": "media/img-1fcd411ff51fc352be24.png"
+          "src": "media/img-1fcd411ff51fc352be24.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tanghun-ep1--05ad0a9da701f3c08753.mp4",
@@ -684,27 +684,27 @@ window.registerProject({
       "refs": [
         {
           "label": "王维",
-          "src": "media/img-408d9930291731ddc4be.png"
+          "src": "media/img-408d9930291731ddc4be.webp"
         },
         {
           "label": "首帧图 · S12下首帧·檐下持杯",
-          "src": "media/img-0dbf8722b20d9a09395c.png"
+          "src": "media/img-0dbf8722b20d9a09395c.webp"
         },
         {
           "label": "长沙窑注壶与耳杯",
-          "src": "media/img-410aaf5d019622d62d33.png"
+          "src": "media/img-410aaf5d019622d62d33.webp"
         },
         {
           "label": "赠别柳枝",
-          "src": "media/img-06a8bf7f67fff17b6b30.png"
+          "src": "media/img-06a8bf7f67fff17b6b30.webp"
         },
         {
           "label": "元二",
-          "src": "media/img-9a1881c900b97ebc4d80.png"
+          "src": "media/img-9a1881c900b97ebc4d80.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tanghun-ep1--e0f646a6c5da6cc6647a.mp4",
-      "thumb": "media/img-0dbf8722b20d9a09395c.png",
+      "thumb": "media/img-0dbf8722b20d9a09395c.webp",
       "model": "seedance2.5",
       "params": "10s · seedance2.5 · 16:9 · jimeng_multimodal2video",
       "status": "已生成",
@@ -732,19 +732,19 @@ window.registerProject({
       "refs": [
         {
           "label": "首帧图 · S13上首帧·古道启程",
-          "src": "media/img-26d848aaf7e2393913d2.png"
+          "src": "media/img-26d848aaf7e2393913d2.webp"
         },
         {
           "label": "元二",
-          "src": "media/img-9a1881c900b97ebc4d80.png"
+          "src": "media/img-9a1881c900b97ebc4d80.webp"
         },
         {
           "label": "赠别柳枝",
-          "src": "media/img-06a8bf7f67fff17b6b30.png"
+          "src": "media/img-06a8bf7f67fff17b6b30.webp"
         },
         {
           "label": "王维",
-          "src": "media/img-408d9930291731ddc4be.png"
+          "src": "media/img-408d9930291731ddc4be.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tanghun-ep1--61bfd2bf15b594668e89.mp4",
@@ -776,15 +776,15 @@ window.registerProject({
       "refs": [
         {
           "label": "元二",
-          "src": "media/img-9a1881c900b97ebc4d80.png"
+          "src": "media/img-9a1881c900b97ebc4d80.webp"
         },
         {
           "label": "首帧图 · S13下首帧·古道远影",
-          "src": "media/img-1b21b0f631b632baf811.png"
+          "src": "media/img-1b21b0f631b632baf811.webp"
         },
         {
           "label": "王维",
-          "src": "media/img-408d9930291731ddc4be.png"
+          "src": "media/img-408d9930291731ddc4be.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tanghun-ep1--433474ec1235b8967e91.mp4",
@@ -816,11 +816,11 @@ window.registerProject({
       "refs": [
         {
           "label": "首帧图 · S14上首帧·王维落日剪影",
-          "src": "media/img-e327bb57fcc7cea72a08.png"
+          "src": "media/img-e327bb57fcc7cea72a08.webp"
         },
         {
           "label": "王维",
-          "src": "media/img-408d9930291731ddc4be.png"
+          "src": "media/img-408d9930291731ddc4be.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tanghun-ep1--0921cd022961342c01ca.mp4",
@@ -852,11 +852,11 @@ window.registerProject({
       "refs": [
         {
           "label": "王维",
-          "src": "media/img-408d9930291731ddc4be.png"
+          "src": "media/img-408d9930291731ddc4be.webp"
         },
         {
           "label": "首帧图 · S14下首帧·孤雁临落日",
-          "src": "media/img-a3a271f5de45b4c231be.png"
+          "src": "media/img-a3a271f5de45b4c231be.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tanghun-ep1--665a54e28e454e8cee28.mp4",
@@ -888,15 +888,15 @@ window.registerProject({
       "refs": [
         {
           "label": "首帧图 · S15上首帧·无人戈壁暮色",
-          "src": "media/img-15bf49536571029de84c.png"
+          "src": "media/img-15bf49536571029de84c.webp"
         },
         {
           "label": "赠别柳枝",
-          "src": "media/img-06a8bf7f67fff17b6b30.png"
+          "src": "media/img-06a8bf7f67fff17b6b30.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tanghun-ep1--bf1947ff962d436ba16d.mp4",
-      "thumb": "media/img-15bf49536571029de84c.png",
+      "thumb": "media/img-15bf49536571029de84c.webp",
       "model": "seedance2.5",
       "params": "10s · seedance2.5 · 16:9 · jimeng_multimodal2video",
       "status": "已生成",
@@ -924,11 +924,11 @@ window.registerProject({
       "refs": [
         {
           "label": "首帧图 · S15下首帧·暗金余晖",
-          "src": "media/img-3b0fd4e4d6d3211fc95b.png"
+          "src": "media/img-3b0fd4e4d6d3211fc95b.webp"
         },
         {
           "label": "赠别柳枝",
-          "src": "media/img-06a8bf7f67fff17b6b30.png"
+          "src": "media/img-06a8bf7f67fff17b6b30.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tanghun-ep1--56419e43a39a9c4fb4a0.mp4",

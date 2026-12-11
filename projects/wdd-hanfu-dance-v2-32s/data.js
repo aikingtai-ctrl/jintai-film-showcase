@@ -50,7 +50,7 @@ window.registerProject({
     {
       "id": "QA01",
       "name": "QA01_V2_全片18帧_六朝汉服_原片vs成片对比总表",
-      "image": "media/img-657026f5e7cec25f8ae5.jpg",
+      "image": "media/img-657026f5e7cec25f8ae5.webp",
       "desc": "V2 终版验收图卡；来源与哈希见本地账本。"
     },
     {
@@ -83,7 +83,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V2_全片18帧_六朝汉服_原片vs成片对比总表",
-          "src": "media/img-657026f5e7cec25f8ae5.jpg"
+          "src": "media/img-657026f5e7cec25f8ae5.webp"
         }
       ]
     }

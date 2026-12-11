@@ -67,7 +67,7 @@ window.registerProject({
       "id": "REF-王永利",
       "name": "王永利 · 主持人参考图",
       "kind": "人物",
-      "image": "media/img-5e6d8b288e95589eadd6.png",
+      "image": "media/img-5e6d8b288e95589eadd6.webp",
       "uses": 1,
       "nodeId": "1ZAUJB2QLaIVp6jxxj05W"
     }
@@ -158,7 +158,7 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-519bbe2512de5b75400f.png"
+          "src": "media/img-519bbe2512de5b75400f.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tanghun-ep7--21606c205fc0dab04462.mp4",
@@ -190,7 +190,7 @@ window.registerProject({
       "refs": [
         {
           "label": "REF-王永利 王永利 · 主持人参考图",
-          "src": "media/img-5e6d8b288e95589eadd6.png"
+          "src": "media/img-5e6d8b288e95589eadd6.webp"
         },
         {
           "label": "REF-S02 S02 首帧 · 王永利接雨",
@@ -230,7 +230,7 @@ window.registerProject({
         },
         {
           "label": "上传参考图",
-          "src": "media/img-e62de25758295fdea7c8.png"
+          "src": "media/img-e62de25758295fdea7c8.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tanghun-ep7--815261f00ce21e38b32b.mp4",
@@ -390,7 +390,7 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-086dda78511edb0877ce.png"
+          "src": "media/img-086dda78511edb0877ce.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tanghun-ep7--c2ea0415a2284b588121.mp4",
@@ -422,7 +422,7 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-7eab96844a4b43935799.png"
+          "src": "media/img-7eab96844a4b43935799.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tanghun-ep7--9253de07ddbfddc7fc59.mp4",
@@ -486,7 +486,7 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-58a6548849a316ecb2ce.png"
+          "src": "media/img-58a6548849a316ecb2ce.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tanghun-ep7--3d8eba12bd73b864c2c0.mp4",
@@ -550,11 +550,11 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-04aa38d78df58fe87813.png"
+          "src": "media/img-04aa38d78df58fe87813.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-53f024b4490d8b032f20.png"
+          "src": "media/img-53f024b4490d8b032f20.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tanghun-ep7--c0e276a616423784ba90.mp4",
@@ -682,7 +682,7 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-41a05e41a95cc3572084.png"
+          "src": "media/img-41a05e41a95cc3572084.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tanghun-ep7--8feab8f7bcdb6a947ae2.mp4",

@@ -72,7 +72,7 @@ window.registerProject({
       "name": "三套高定造型设计总卡",
       "role": "主角高定总览",
       "look": "圆脸短卷发银框眼镜男士三套豪车高定造型。",
-      "image": "media/img-c7878588146e1441dec5.png",
+      "image": "media/img-c7878588146e1441dec5.webp",
       "uses": 4
     },
     {
@@ -80,7 +80,7 @@ window.registerProject({
       "name": "造型一｜海崖摩卡棕双排扣",
       "role": "海崖公路主体造型",
       "look": "摩卡棕双排扣高定西装套装。",
-      "image": "media/img-909ae77aa86da270d89d.png",
+      "image": "media/img-909ae77aa86da270d89d.webp",
       "uses": 4
     },
     {
@@ -88,7 +88,7 @@ window.registerProject({
       "name": "造型二｜曜境炭黑戗驳领西装",
       "role": "正式讲解造型",
       "look": "旗舰炭黑戗驳领西装配领带。",
-      "image": "media/img-67d227f2e843341e24e8.png",
+      "image": "media/img-67d227f2e843341e24e8.webp",
       "uses": 4
     },
     {
@@ -96,7 +96,7 @@ window.registerProject({
       "name": "造型三｜全景天幕总裁款",
       "role": "松弛驾驶造型",
       "look": "全景天幕商务舱松弛高定穿搭。",
-      "image": "media/img-9c7ede74cdb1659fe5aa.png",
+      "image": "media/img-9c7ede74cdb1659fe5aa.webp",
       "uses": 4
     },
     {
@@ -104,7 +104,7 @@ window.registerProject({
       "name": "正脸与90°右侧脸真骨相双锚",
       "role": "骨相防漂移母图",
       "look": "锁定颧骨、下颌线与半框眼镜框形。",
-      "image": "media/img-d0438a76ac7ca4514aac.png",
+      "image": "media/img-d0438a76ac7ca4514aac.webp",
       "uses": 4
     },
     {
@@ -112,7 +112,7 @@ window.registerProject({
       "name": "V3 新增｜红岩峡谷黑皮衣双锚",
       "role": "01:18/01:35 峡谷连续性修复",
       "look": "高光黑羊皮夹克 + 浅卡其长裤正背双锚母图。",
-      "image": "media/img-51b35f838d9887649ab6.png",
+      "image": "media/img-51b35f838d9887649ab6.webp",
       "uses": 4
     }
   ],
@@ -121,19 +121,19 @@ window.registerProject({
       "id": "REF-01",
       "name": "全片十六镜抽检总表",
       "desc": "覆盖 16 个核心时间轴替换抽检。",
-      "image": "media/img-f09dc42783b075e7306e.jpg"
+      "image": "media/img-f09dc42783b075e7306e.webp"
     },
     {
       "id": "REF-02",
       "name": "原片图1 vs 成片图2 三套造型对照表",
       "desc": "1:1 造型与面部结构对照。",
-      "image": "media/img-235fe3fc3f7be45d24fd.jpg"
+      "image": "media/img-235fe3fc3f7be45d24fd.webp"
     },
     {
       "id": "REF-03",
       "name": "全片 22 段主角零遗漏核验表",
       "desc": "全片 57 镜排查筛选出的 22 段全替换清单。",
-      "image": "media/img-f7946ca903dd2762ce6e.jpg"
+      "image": "media/img-f7946ca903dd2762ce6e.webp"
     }
   ],
   "shots": [
@@ -149,7 +149,7 @@ window.registerProject({
       "refs": [
         {
           "label": "全片十六镜抽检总表",
-          "src": "media/img-f09dc42783b075e7306e.jpg"
+          "src": "media/img-f09dc42783b075e7306e.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/sanbengzi-luxury-h3-lc-136s--a9b89fa5e55adcea920b.mp4",
@@ -170,7 +170,7 @@ window.registerProject({
       "refs": [
         {
           "label": "全片十六镜抽检总表",
-          "src": "media/img-f09dc42783b075e7306e.jpg"
+          "src": "media/img-f09dc42783b075e7306e.webp"
         }
       ],
       "video": "",
@@ -191,7 +191,7 @@ window.registerProject({
       "refs": [
         {
           "label": "全片十六镜抽检总表",
-          "src": "media/img-f09dc42783b075e7306e.jpg"
+          "src": "media/img-f09dc42783b075e7306e.webp"
         }
       ],
       "video": "",
@@ -212,7 +212,7 @@ window.registerProject({
       "refs": [
         {
           "label": "全片十六镜抽检总表",
-          "src": "media/img-f09dc42783b075e7306e.jpg"
+          "src": "media/img-f09dc42783b075e7306e.webp"
         }
       ],
       "video": "",
@@ -254,47 +254,47 @@ window.registerProject({
     },
     {
       "name": "三蹦子豪车大片_00_主角三套高定造型设计定妆总卡.png",
-      "src": "media/img-c7878588146e1441dec5.png",
+      "src": "media/img-c7878588146e1441dec5.webp",
       "note": "三套高定造型设计总卡"
     },
     {
       "name": "三蹦子豪车大片_01_造型一_海崖摩卡棕双排扣高定西装款_灰底.png",
-      "src": "media/img-909ae77aa86da270d89d.png",
+      "src": "media/img-909ae77aa86da270d89d.webp",
       "note": "造型一｜海崖摩卡棕双排扣"
     },
     {
       "name": "三蹦子豪车大片_02_造型二_曜境旗舰炭黑戗驳领西装领带款_灰底.png",
-      "src": "media/img-67d227f2e843341e24e8.png",
+      "src": "media/img-67d227f2e843341e24e8.webp",
       "note": "造型二｜曜境炭黑戗驳领西装"
     },
     {
       "name": "三蹦子豪车大片_03_造型三_全景天幕商务舱松弛总裁款_灰底.png",
-      "src": "media/img-9c7ede74cdb1659fe5aa.png",
+      "src": "media/img-9c7ede74cdb1659fe5aa.webp",
       "note": "造型三｜全景天幕总裁款"
     },
     {
       "name": "三蹦子豪车大片_04_主角正脸与90度右侧脸原生真骨相双锚母图_灰底.png",
-      "src": "media/img-d0438a76ac7ca4514aac.png",
+      "src": "media/img-d0438a76ac7ca4514aac.webp",
       "note": "正脸与90°右侧脸真骨相双锚"
     },
     {
       "name": "三蹦子豪车大片_08_红岩峡谷高定黑皮衣正背双锚定妆母图_灰底.png",
-      "src": "media/img-51b35f838d9887649ab6.png",
+      "src": "media/img-51b35f838d9887649ab6.webp",
       "note": "V3 新增｜红岩峡谷黑皮衣双锚"
     },
     {
       "name": "三蹦子豪车大片_05_全片十六镜抽检总表.jpg",
-      "src": "media/img-f09dc42783b075e7306e.jpg",
+      "src": "media/img-f09dc42783b075e7306e.webp",
       "note": "全片十六镜抽检总表"
     },
     {
       "name": "三蹦子豪车大片_06_原片图1vs成片图2_三套造型1比1对比表.jpg",
-      "src": "media/img-235fe3fc3f7be45d24fd.jpg",
+      "src": "media/img-235fe3fc3f7be45d24fd.webp",
       "note": "原片图1 vs 成片图2 三套造型对照表"
     },
     {
       "name": "三蹦子豪车大片_07_全片22段主角镜头零遗漏替换核验总表.jpg",
-      "src": "media/img-f7946ca903dd2762ce6e.jpg",
+      "src": "media/img-f7946ca903dd2762ce6e.webp",
       "note": "全片 22 段主角零遗漏核验表"
     }
   ]

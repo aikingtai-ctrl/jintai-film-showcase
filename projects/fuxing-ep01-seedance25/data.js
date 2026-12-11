@@ -72,7 +72,7 @@ window.registerProject({
       "name": "七十岁居家康复示范长者",
       "role": "第 1 集《伸腿算数》唯一出镜示范主体",
       "look": "约七十岁中国老年女性，灰白短发整洁，穿深蓝色棉质长袖家居服套装与蓝色防滑布鞋，面容温和自然，坐于稳固浅木色餐椅上。",
-      "image": "media/img-3d5266e7b0b7631fcd7d.png",
+      "image": "media/img-3d5266e7b0b7631fcd7d.webp",
       "uses": 6
     }
   ],
@@ -81,21 +81,21 @@ window.registerProject({
       "id": "SCN-LIVING",
       "name": "明亮居家客厅训练区（坐位基准）",
       "desc": "暖色木地板、背景木餐桌、柔和自然采光，前方留有充足伸腿空间。",
-      "image": "media/img-3d5266e7b0b7631fcd7d.png",
+      "image": "media/img-3d5266e7b0b7631fcd7d.webp",
       "uses": 4
     },
     {
       "id": "SCN-LEFT-HOLD",
       "name": "左腿伸展保持标准首帧（sh03）",
       "desc": "本人左腿前伸、左脚跟贴地、脚尖回勾、躯干从髋部温和前倾。",
-      "image": "media/img-8236bd5a740bd16ac421.png",
+      "image": "media/img-8236bd5a740bd16ac421.webp",
       "uses": 1
     },
     {
       "id": "SCN-RIGHT-HOLD",
       "name": "右腿伸展保持标准首帧（sh05）",
       "desc": "本人右腿前伸、右脚跟贴地、脚尖回勾、左脚平稳踏地支撑。",
-      "image": "media/img-2b871982a4c180703e93.png",
+      "image": "media/img-2b871982a4c180703e93.webp",
       "uses": 1
     }
   ],
@@ -104,42 +104,42 @@ window.registerProject({
       "id": "QC-SH01",
       "name": "sh01 · 坐位开场 抽帧质检表",
       "desc": "每秒关键帧与脚跟接地、膝关节伸展角度医学合规核验。",
-      "image": "media/img-ccfde57345309ae4992e.png",
+      "image": "media/img-ccfde57345309ae4992e.webp",
       "uses": 1
     },
     {
       "id": "QC-SH02",
       "name": "sh02 · 准备左腿 抽帧质检表",
       "desc": "每秒关键帧与脚跟接地、膝关节伸展角度医学合规核验。",
-      "image": "media/img-5dde97485e29dec8598f.png",
+      "image": "media/img-5dde97485e29dec8598f.webp",
       "uses": 1
     },
     {
       "id": "QC-SH03",
       "name": "sh03 · 左腿保持 抽帧质检表",
       "desc": "每秒关键帧与脚跟接地、膝关节伸展角度医学合规核验。",
-      "image": "media/img-459de5a0dd0e67104794.png",
+      "image": "media/img-459de5a0dd0e67104794.webp",
       "uses": 1
     },
     {
       "id": "QC-SH04",
       "name": "sh04 · 恢复并换右腿 抽帧质检表",
       "desc": "每秒关键帧与脚跟接地、膝关节伸展角度医学合规核验。",
-      "image": "media/img-0d7455ea4948d4a4e59f.png",
+      "image": "media/img-0d7455ea4948d4a4e59f.webp",
       "uses": 1
     },
     {
       "id": "QC-SH05",
       "name": "sh05 · 右腿保持 抽帧质检表",
       "desc": "每秒关键帧与脚跟接地、膝关节伸展角度医学合规核验。",
-      "image": "media/img-00b6b21ace208a6fa2e3.png",
+      "image": "media/img-00b6b21ace208a6fa2e3.webp",
       "uses": 1
     },
     {
       "id": "QC-SH06",
       "name": "sh06 · 恢复坐位 抽帧质检表",
       "desc": "每秒关键帧与脚跟接地、膝关节伸展角度医学合规核验。",
-      "image": "media/img-bfbd1b266404dbc85a46.png",
+      "image": "media/img-bfbd1b266404dbc85a46.webp",
       "uses": 1
     }
   ],
@@ -193,11 +193,11 @@ window.registerProject({
       "refs": [
         {
           "label": "居家坐位基准参考图",
-          "src": "media/img-3d5266e7b0b7631fcd7d.png"
+          "src": "media/img-3d5266e7b0b7631fcd7d.webp"
         },
         {
           "label": "sh01 医学QA抽帧接触表",
-          "src": "media/img-ccfde57345309ae4992e.png"
+          "src": "media/img-ccfde57345309ae4992e.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/fuxing-ep01-seedance25--45bed861ad7a31b2fabf.mp4",
@@ -231,11 +231,11 @@ window.registerProject({
       "refs": [
         {
           "label": "居家坐位基准参考图",
-          "src": "media/img-3d5266e7b0b7631fcd7d.png"
+          "src": "media/img-3d5266e7b0b7631fcd7d.webp"
         },
         {
           "label": "sh02 医学QA抽帧接触表",
-          "src": "media/img-5dde97485e29dec8598f.png"
+          "src": "media/img-5dde97485e29dec8598f.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/fuxing-ep01-seedance25--0b67a77a139f25cc2b53.mp4",
@@ -269,11 +269,11 @@ window.registerProject({
       "refs": [
         {
           "label": "左腿伸展保持首帧图",
-          "src": "media/img-8236bd5a740bd16ac421.png"
+          "src": "media/img-8236bd5a740bd16ac421.webp"
         },
         {
           "label": "sh03 医学QA抽帧接触表",
-          "src": "media/img-459de5a0dd0e67104794.png"
+          "src": "media/img-459de5a0dd0e67104794.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/fuxing-ep01-seedance25--2ac9433290a37a9078d3.mp4",
@@ -307,11 +307,11 @@ window.registerProject({
       "refs": [
         {
           "label": "居家坐位基准参考图",
-          "src": "media/img-3d5266e7b0b7631fcd7d.png"
+          "src": "media/img-3d5266e7b0b7631fcd7d.webp"
         },
         {
           "label": "sh04 医学QA抽帧接触表",
-          "src": "media/img-0d7455ea4948d4a4e59f.png"
+          "src": "media/img-0d7455ea4948d4a4e59f.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/fuxing-ep01-seedance25--b775b3412e5465639b4c.mp4",
@@ -345,11 +345,11 @@ window.registerProject({
       "refs": [
         {
           "label": "右腿伸展保持首帧图",
-          "src": "media/img-2b871982a4c180703e93.png"
+          "src": "media/img-2b871982a4c180703e93.webp"
         },
         {
           "label": "sh05 医学QA抽帧接触表",
-          "src": "media/img-00b6b21ace208a6fa2e3.png"
+          "src": "media/img-00b6b21ace208a6fa2e3.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/fuxing-ep01-seedance25--9ef7247756ecf6d755de.mp4",
@@ -383,11 +383,11 @@ window.registerProject({
       "refs": [
         {
           "label": "居家坐位基准参考图",
-          "src": "media/img-3d5266e7b0b7631fcd7d.png"
+          "src": "media/img-3d5266e7b0b7631fcd7d.webp"
         },
         {
           "label": "sh06 医学QA抽帧接触表",
-          "src": "media/img-bfbd1b266404dbc85a46.png"
+          "src": "media/img-bfbd1b266404dbc85a46.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/fuxing-ep01-seedance25--2eab9a0af86dfcfc64d6.mp4",

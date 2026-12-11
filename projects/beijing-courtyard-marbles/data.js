@@ -213,7 +213,7 @@ window.registerProject({
         },
         {
           "label": "10秒竖屏审片接触表",
-          "src": "media/img-e4fa3bf59cb24f99c115.jpg"
+          "src": "media/img-e4fa3bf59cb24f99c115.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/beijing-courtyard-marbles--ed2fc96a2406c76b04b4.mp4",
@@ -249,11 +249,11 @@ window.registerProject({
       "refs": [
         {
           "label": "@image1 4:3大院全景母图",
-          "src": "media/img-463bb0093784786adfdb.png"
+          "src": "media/img-463bb0093784786adfdb.webp"
         },
         {
           "label": "@image2 4:3握球近景母图",
-          "src": "media/img-7af9368bb3158ab47512.png"
+          "src": "media/img-7af9368bb3158ab47512.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/beijing-courtyard-marbles--74f61d7c3992e41ad367.mp4",

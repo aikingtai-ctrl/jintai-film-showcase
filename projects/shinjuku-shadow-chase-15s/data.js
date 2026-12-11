@@ -68,15 +68,15 @@ window.registerProject({
         },
         {
           "label": "上传参考图",
-          "src": "media/img-5743a2197e30d2a2574b.png"
+          "src": "media/img-5743a2197e30d2a2574b.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-a39b667bcaeb175bf21a.png"
+          "src": "media/img-a39b667bcaeb175bf21a.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-46457348f9986c26f9fa.png"
+          "src": "media/img-46457348f9986c26f9fa.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/shinjuku-shadow-chase-15s--a450a012029f55c53ef4.mp4",

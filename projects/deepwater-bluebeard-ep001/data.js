@@ -103,7 +103,7 @@ window.registerProject({
         },
         {
           "label": "上传参考图",
-          "src": "../../assets/media/img-b27bc663e4556ae5b65d.png"
+          "src": "../../assets/media/img-b27bc663e4556ae5b65d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/deepwater-bluebeard-ep001--4be1ff42bdda2d824168.mp4",
@@ -151,7 +151,7 @@ window.registerProject({
         },
         {
           "label": "上传参考图",
-          "src": "../../assets/media/img-b27bc663e4556ae5b65d.png"
+          "src": "../../assets/media/img-b27bc663e4556ae5b65d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/deepwater-bluebeard-ep001--b74ebf2e54557d723950.mp4",
@@ -203,7 +203,7 @@ window.registerProject({
         },
         {
           "label": "上传参考图",
-          "src": "../../assets/media/img-b27bc663e4556ae5b65d.png"
+          "src": "../../assets/media/img-b27bc663e4556ae5b65d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/deepwater-bluebeard-ep001--9d90ffae3cbd041aa4f3.mp4",
@@ -255,7 +255,7 @@ window.registerProject({
         },
         {
           "label": "上传参考图",
-          "src": "../../assets/media/img-b27bc663e4556ae5b65d.png"
+          "src": "../../assets/media/img-b27bc663e4556ae5b65d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/deepwater-bluebeard-ep001--3dba270aca71fd43b349.mp4",

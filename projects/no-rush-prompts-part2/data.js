@@ -110,7 +110,7 @@ window.registerProject({
       "id": "CH001",
       "name": "金老师",
       "kind": "人物",
-      "image": "media/img-835d7841e330c07041bb.png",
+      "image": "media/img-835d7841e330c07041bb.webp",
       "uses": 16,
       "nodeId": "6PdiUnwnRBVGB48Ry7B-v",
       "audio": "",
@@ -128,7 +128,7 @@ window.registerProject({
       "id": "CH002",
       "name": "毛小跃",
       "kind": "人物",
-      "image": "media/img-cc3ce59b7fc64dd405fa.png",
+      "image": "media/img-cc3ce59b7fc64dd405fa.webp",
       "uses": 14,
       "nodeId": "rYpUVGoYt3WqMOBIusjTC",
       "role": "学生 · 20 出头 · AI 短片爱好者",
@@ -144,7 +144,7 @@ window.registerProject({
       "id": "CH003",
       "name": "执行助手「小助」",
       "kind": "人物",
-      "image": "media/img-166cd3d72f9ffc01e319.png",
+      "image": "media/img-166cd3d72f9ffc01e319.webp",
       "uses": 4,
       "nodeId": "uYLTLC1bSnZV_2NcBBuVL",
       "role": "车间自动化系统的拟人形象 · 悬浮机器人",
@@ -163,7 +163,7 @@ window.registerProject({
       "id": "LOC001",
       "name": "金泰前期车间",
       "kind": "场景",
-      "image": "media/img-72ee66ce6d51657a311d.png",
+      "image": "media/img-72ee66ce6d51657a311d.webp",
       "uses": 29,
       "nodeId": "zwTON8QrEyC5u5g7Jq3eF",
       "desc": "改造过的厂房教室，中央一条发光传送带呈 U 形：上排 P0→P4，下排 P5→P9，线尾是交付口。沿线十个工位岛台各挂灯牌；六道红色闸门横跨传送带，每道门正中一个章印凹槽。侧墙目录货架墙 00_project…10_delivery，尽头金属滑梯挂牌 99_archive。线尾红绿灯柱 + 质检大屏 + 金色箱子。",
@@ -178,7 +178,7 @@ window.registerProject({
       "id": "LOC002",
       "name": "母版陈列室",
       "kind": "场景",
-      "image": "media/img-74b0ad288248e7521ec0.png",
+      "image": "media/img-74b0ad288248e7521ec0.webp",
       "uses": 0,
       "nodeId": "i0mIR0sqKuVudrbG7WGfJ",
       "desc": "博物馆式侧厅，一排玻璃展柜：CH004 沈三刀多角度立像、LOC012 落雁客栈模型、CH004-CO02 风雪夜行装、PR008 断柄短刀。柜门带锁，一旦盖章上锁永不再开；资产要改，旁边自动滑出 v2 新柜。柜前地面三条色带 working → review → approved。",
@@ -194,7 +194,7 @@ window.registerProject({
       "id": "PR001",
       "name": "红色批准章 / 红门",
       "kind": "道具",
-      "image": "media/img-f05bff96875599829654.png",
+      "image": "media/img-f05bff96875599829654.webp",
       "uses": 3,
       "nodeId": "ePzFfe5HLzbcFJySpjOKI"
     },
@@ -202,7 +202,7 @@ window.registerProject({
       "id": "PR002",
       "name": "金色就绪包箱",
       "kind": "道具",
-      "image": "media/img-55434ec1351087c4e66a.png",
+      "image": "media/img-55434ec1351087c4e66a.webp",
       "uses": 3,
       "nodeId": "jXizX7_PmGd7dDgTsbrO2"
     },
@@ -210,7 +210,7 @@ window.registerProject({
       "id": "PR003",
       "name": "序幕参考（外景/贴纸电脑）",
       "kind": "道具",
-      "image": "media/img-9f0c452abcb2ce0f8516.png",
+      "image": "media/img-9f0c452abcb2ce0f8516.webp",
       "uses": 0,
       "nodeId": "37pGZk49Tfxe0pbkyEgkD"
     },
@@ -218,7 +218,7 @@ window.registerProject({
       "id": "PR004",
       "name": "事实卡样卡 SRC-044",
       "kind": "道具",
-      "image": "media/img-b6c293af74a5fe938f59.png",
+      "image": "media/img-b6c293af74a5fe938f59.webp",
       "uses": 0,
       "nodeId": "zC7ZhmdxXyjCoNYXStSgY"
     },
@@ -226,7 +226,7 @@ window.registerProject({
       "id": "PR005",
       "name": "导演阐述平板",
       "kind": "道具",
-      "image": "media/img-536a0d8d7c4c2957a7cf.png",
+      "image": "media/img-536a0d8d7c4c2957a7cf.webp",
       "uses": 0,
       "nodeId": "yzkbV5d5w59T9Qgh4vvkx"
     },
@@ -234,7 +234,7 @@ window.registerProject({
       "id": "PR007",
       "name": "分镜卡组",
       "kind": "道具",
-      "image": "media/img-22c2c1092fc5455762a0.png",
+      "image": "media/img-22c2c1092fc5455762a0.webp",
       "uses": 0,
       "nodeId": "FM3XalfdxgUJwJQbgTrG3"
     }
@@ -371,11 +371,11 @@ window.registerProject({
       "refs": [
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         },
         {
           "label": "CH001 金老师",
-          "src": "media/img-835d7841e330c07041bb.png"
+          "src": "media/img-835d7841e330c07041bb.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--29a6192765d632cff41d.mp4",
@@ -415,11 +415,11 @@ window.registerProject({
       "refs": [
         {
           "label": "CH003 执行助手「小助」",
-          "src": "media/img-166cd3d72f9ffc01e319.png"
+          "src": "media/img-166cd3d72f9ffc01e319.webp"
         },
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--00a0d984451e291dc4c0.mp4",
@@ -459,11 +459,11 @@ window.registerProject({
       "refs": [
         {
           "label": "CH002 毛小跃",
-          "src": "media/img-cc3ce59b7fc64dd405fa.png"
+          "src": "media/img-cc3ce59b7fc64dd405fa.webp"
         },
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--7688b61d094347e183d0.mp4",
@@ -502,7 +502,7 @@ window.registerProject({
       "refs": [
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--545e1b82dd30b95687f1.mp4",
@@ -542,11 +542,11 @@ window.registerProject({
       "refs": [
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         },
         {
           "label": "CH003 执行助手「小助」",
-          "src": "media/img-166cd3d72f9ffc01e319.png"
+          "src": "media/img-166cd3d72f9ffc01e319.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--78436f10c6fc695ea700.mp4",
@@ -595,15 +595,15 @@ window.registerProject({
       "refs": [
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         },
         {
           "label": "CH001 金老师",
-          "src": "media/img-835d7841e330c07041bb.png"
+          "src": "media/img-835d7841e330c07041bb.webp"
         },
         {
           "label": "CH002 毛小跃",
-          "src": "media/img-cc3ce59b7fc64dd405fa.png"
+          "src": "media/img-cc3ce59b7fc64dd405fa.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--7fd98bf9f660374a52b0.mp4",
@@ -643,11 +643,11 @@ window.registerProject({
       "refs": [
         {
           "label": "CH001 金老师",
-          "src": "media/img-835d7841e330c07041bb.png"
+          "src": "media/img-835d7841e330c07041bb.webp"
         },
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--e376a270fc78b4b626d2.mp4",
@@ -687,11 +687,11 @@ window.registerProject({
       "refs": [
         {
           "label": "CH003 执行助手「小助」",
-          "src": "media/img-166cd3d72f9ffc01e319.png"
+          "src": "media/img-166cd3d72f9ffc01e319.webp"
         },
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--0a13d1caafab297b7db4.mp4",
@@ -731,11 +731,11 @@ window.registerProject({
       "refs": [
         {
           "label": "CH002 毛小跃",
-          "src": "media/img-cc3ce59b7fc64dd405fa.png"
+          "src": "media/img-cc3ce59b7fc64dd405fa.webp"
         },
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--e72f2e3c61ec85d0b1e1.mp4",
@@ -777,19 +777,19 @@ window.registerProject({
       "refs": [
         {
           "label": "PR002 金色就绪包箱",
-          "src": "media/img-55434ec1351087c4e66a.png"
+          "src": "media/img-55434ec1351087c4e66a.webp"
         },
         {
           "label": "CH001 金老师",
-          "src": "media/img-835d7841e330c07041bb.png"
+          "src": "media/img-835d7841e330c07041bb.webp"
         },
         {
           "label": "PR001 红色批准章 / 红门",
-          "src": "media/img-f05bff96875599829654.png"
+          "src": "media/img-f05bff96875599829654.webp"
         },
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--84e9bf08137d2b39edfe.mp4",
@@ -831,19 +831,19 @@ window.registerProject({
       "refs": [
         {
           "label": "CH002 毛小跃",
-          "src": "media/img-cc3ce59b7fc64dd405fa.png"
+          "src": "media/img-cc3ce59b7fc64dd405fa.webp"
         },
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         },
         {
           "label": "PR002 金色就绪包箱",
-          "src": "media/img-55434ec1351087c4e66a.png"
+          "src": "media/img-55434ec1351087c4e66a.webp"
         },
         {
           "label": "CH001 金老师",
-          "src": "media/img-835d7841e330c07041bb.png"
+          "src": "media/img-835d7841e330c07041bb.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--b05183431b50a1c88a30.mp4",
@@ -877,7 +877,7 @@ window.registerProject({
       "refs": [
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--aa738fb30098e150979f.mp4",
@@ -917,11 +917,11 @@ window.registerProject({
       "refs": [
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         },
         {
           "label": "CH002 毛小跃",
-          "src": "media/img-cc3ce59b7fc64dd405fa.png"
+          "src": "media/img-cc3ce59b7fc64dd405fa.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--ed70a59f6775785b7177.mp4",
@@ -966,15 +966,15 @@ window.registerProject({
       "refs": [
         {
           "label": "CH001 金老师",
-          "src": "media/img-835d7841e330c07041bb.png"
+          "src": "media/img-835d7841e330c07041bb.webp"
         },
         {
           "label": "CH002 毛小跃",
-          "src": "media/img-cc3ce59b7fc64dd405fa.png"
+          "src": "media/img-cc3ce59b7fc64dd405fa.webp"
         },
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--fe343ac68cdb697c6bf6.mp4",
@@ -1015,11 +1015,11 @@ window.registerProject({
       "refs": [
         {
           "label": "CH001 金老师",
-          "src": "media/img-835d7841e330c07041bb.png"
+          "src": "media/img-835d7841e330c07041bb.webp"
         },
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--60fdd3647158144ac149.mp4",
@@ -1059,11 +1059,11 @@ window.registerProject({
       "refs": [
         {
           "label": "CH002 毛小跃",
-          "src": "media/img-cc3ce59b7fc64dd405fa.png"
+          "src": "media/img-cc3ce59b7fc64dd405fa.webp"
         },
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--7f9d0463b3c5f8b1d5cf.mp4",
@@ -1103,11 +1103,11 @@ window.registerProject({
       "refs": [
         {
           "label": "CH001 金老师",
-          "src": "media/img-835d7841e330c07041bb.png"
+          "src": "media/img-835d7841e330c07041bb.webp"
         },
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--871fc499dd69e583b25a.mp4",
@@ -1147,11 +1147,11 @@ window.registerProject({
       "refs": [
         {
           "label": "CH001 金老师",
-          "src": "media/img-835d7841e330c07041bb.png"
+          "src": "media/img-835d7841e330c07041bb.webp"
         },
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--46cc1d2a30a5470aee31.mp4",
@@ -1196,15 +1196,15 @@ window.registerProject({
       "refs": [
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         },
         {
           "label": "CH002 毛小跃",
-          "src": "media/img-cc3ce59b7fc64dd405fa.png"
+          "src": "media/img-cc3ce59b7fc64dd405fa.webp"
         },
         {
           "label": "CH001 金老师",
-          "src": "media/img-835d7841e330c07041bb.png"
+          "src": "media/img-835d7841e330c07041bb.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--59bce2ad962caee33af5.mp4",
@@ -1241,19 +1241,19 @@ window.registerProject({
       "refs": [
         {
           "label": "CH002 毛小跃",
-          "src": "media/img-cc3ce59b7fc64dd405fa.png"
+          "src": "media/img-cc3ce59b7fc64dd405fa.webp"
         },
         {
           "label": "CH001 金老师",
-          "src": "media/img-835d7841e330c07041bb.png"
+          "src": "media/img-835d7841e330c07041bb.webp"
         },
         {
           "label": "PR002 金色就绪包箱",
-          "src": "media/img-55434ec1351087c4e66a.png"
+          "src": "media/img-55434ec1351087c4e66a.webp"
         },
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--09def3aa034fdef62700.mp4",
@@ -1310,15 +1310,15 @@ window.registerProject({
       "refs": [
         {
           "label": "CH001 金老师",
-          "src": "media/img-835d7841e330c07041bb.png"
+          "src": "media/img-835d7841e330c07041bb.webp"
         },
         {
           "label": "CH002 毛小跃",
-          "src": "media/img-cc3ce59b7fc64dd405fa.png"
+          "src": "media/img-cc3ce59b7fc64dd405fa.webp"
         },
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--fa50aaaa9dad0ed9ca96.mp4",
@@ -1352,7 +1352,7 @@ window.registerProject({
       "refs": [
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--4c668c843c4f9c937991.mp4",
@@ -1397,15 +1397,15 @@ window.registerProject({
       "refs": [
         {
           "label": "CH001 金老师",
-          "src": "media/img-835d7841e330c07041bb.png"
+          "src": "media/img-835d7841e330c07041bb.webp"
         },
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         },
         {
           "label": "CH002 毛小跃",
-          "src": "media/img-cc3ce59b7fc64dd405fa.png"
+          "src": "media/img-cc3ce59b7fc64dd405fa.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--469db9ff71cc14363277.mp4",
@@ -1445,11 +1445,11 @@ window.registerProject({
       "refs": [
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         },
         {
           "label": "CH002 毛小跃",
-          "src": "media/img-cc3ce59b7fc64dd405fa.png"
+          "src": "media/img-cc3ce59b7fc64dd405fa.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--05ee00ebe9b2b5be85ce.mp4",
@@ -1489,11 +1489,11 @@ window.registerProject({
       "refs": [
         {
           "label": "CH001 金老师",
-          "src": "media/img-835d7841e330c07041bb.png"
+          "src": "media/img-835d7841e330c07041bb.webp"
         },
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--4e55ca4d91beb4ab22a5.mp4",
@@ -1539,19 +1539,19 @@ window.registerProject({
       "refs": [
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         },
         {
           "label": "CH002 毛小跃",
-          "src": "media/img-cc3ce59b7fc64dd405fa.png"
+          "src": "media/img-cc3ce59b7fc64dd405fa.webp"
         },
         {
           "label": "CH001 金老师",
-          "src": "media/img-835d7841e330c07041bb.png"
+          "src": "media/img-835d7841e330c07041bb.webp"
         },
         {
           "label": "PR001 红色批准章 / 红门",
-          "src": "media/img-f05bff96875599829654.png"
+          "src": "media/img-f05bff96875599829654.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--d86148efdfc2b0206425.mp4",
@@ -1591,11 +1591,11 @@ window.registerProject({
       "refs": [
         {
           "label": "CH002 毛小跃",
-          "src": "media/img-cc3ce59b7fc64dd405fa.png"
+          "src": "media/img-cc3ce59b7fc64dd405fa.webp"
         },
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--97acd1ab4ce22221e386.mp4",
@@ -1657,11 +1657,11 @@ window.registerProject({
       "refs": [
         {
           "label": "CH003 执行助手「小助」",
-          "src": "media/img-166cd3d72f9ffc01e319.png"
+          "src": "media/img-166cd3d72f9ffc01e319.webp"
         },
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--a318b64c6a4ea2f15f07.mp4",
@@ -1702,15 +1702,15 @@ window.registerProject({
       "refs": [
         {
           "label": "CH001 金老师",
-          "src": "media/img-835d7841e330c07041bb.png"
+          "src": "media/img-835d7841e330c07041bb.webp"
         },
         {
           "label": "PR001 红色批准章 / 红门",
-          "src": "media/img-f05bff96875599829654.png"
+          "src": "media/img-f05bff96875599829654.webp"
         },
         {
           "label": "LOC001 金泰前期车间",
-          "src": "media/img-72ee66ce6d51657a311d.png"
+          "src": "media/img-72ee66ce6d51657a311d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/no-rush-prompts-part2--feb1a6a82964cb5c8291.mp4",

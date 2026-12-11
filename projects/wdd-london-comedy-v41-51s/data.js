@@ -50,13 +50,13 @@ window.registerProject({
     {
       "id": "QA01",
       "name": "QA01_V41_全11镜16帧对比表",
-      "image": "media/img-4218a7e85a6e60e92660.jpg",
+      "image": "media/img-4218a7e85a6e60e92660.webp",
       "desc": "V4.1 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA02",
       "name": "QA03_V41_全11镜77帧核验",
-      "image": "media/img-085174a5fa976c320f93.jpg",
+      "image": "media/img-085174a5fa976c320f93.webp",
       "desc": "V4.1 终版验收图卡；来源与哈希见本地账本。"
     },
     {
@@ -84,7 +84,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V41_全11镜16帧对比表",
-          "src": "media/img-4218a7e85a6e60e92660.jpg"
+          "src": "media/img-4218a7e85a6e60e92660.webp"
         }
       ]
     },
@@ -105,7 +105,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V41_全11镜16帧对比表",
-          "src": "media/img-4218a7e85a6e60e92660.jpg"
+          "src": "media/img-4218a7e85a6e60e92660.webp"
         }
       ]
     },
@@ -126,7 +126,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V41_全11镜16帧对比表",
-          "src": "media/img-4218a7e85a6e60e92660.jpg"
+          "src": "media/img-4218a7e85a6e60e92660.webp"
         }
       ]
     },
@@ -147,7 +147,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V41_全11镜16帧对比表",
-          "src": "media/img-4218a7e85a6e60e92660.jpg"
+          "src": "media/img-4218a7e85a6e60e92660.webp"
         }
       ]
     },
@@ -168,7 +168,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V41_全11镜16帧对比表",
-          "src": "media/img-4218a7e85a6e60e92660.jpg"
+          "src": "media/img-4218a7e85a6e60e92660.webp"
         }
       ]
     },
@@ -189,7 +189,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V41_全11镜16帧对比表",
-          "src": "media/img-4218a7e85a6e60e92660.jpg"
+          "src": "media/img-4218a7e85a6e60e92660.webp"
         }
       ]
     },
@@ -210,7 +210,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V41_全11镜16帧对比表",
-          "src": "media/img-4218a7e85a6e60e92660.jpg"
+          "src": "media/img-4218a7e85a6e60e92660.webp"
         }
       ]
     },
@@ -231,7 +231,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V41_全11镜16帧对比表",
-          "src": "media/img-4218a7e85a6e60e92660.jpg"
+          "src": "media/img-4218a7e85a6e60e92660.webp"
         }
       ]
     },
@@ -252,7 +252,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V41_全11镜16帧对比表",
-          "src": "media/img-4218a7e85a6e60e92660.jpg"
+          "src": "media/img-4218a7e85a6e60e92660.webp"
         }
       ]
     },
@@ -273,7 +273,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V41_全11镜16帧对比表",
-          "src": "media/img-4218a7e85a6e60e92660.jpg"
+          "src": "media/img-4218a7e85a6e60e92660.webp"
         }
       ]
     },
@@ -294,7 +294,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V41_全11镜16帧对比表",
-          "src": "media/img-4218a7e85a6e60e92660.jpg"
+          "src": "media/img-4218a7e85a6e60e92660.webp"
         }
       ]
     }

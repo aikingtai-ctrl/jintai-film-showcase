@@ -40,8 +40,8 @@ window.registerProject({
       "name": "钢琴主唱（原照单图身份锁定）",
       "role": "舞台钢琴弹唱主唱",
       "look": "直接锚定原始正脸照脸型与五官比例（淘汰变窄舞台定妆脸），配午夜蓝丝绒外套与酒红开领衬衫。",
-      "image": "media/img-9fb67579b96836c7d473.png",
-      "ref": "media/img-3608d24d0c7659454dab.png",
+      "image": "media/img-9fb67579b96836c7d473.webp",
+      "ref": "media/img-3608d24d0c7659454dab.webp",
       "uses": 11
     }
   ],
@@ -50,7 +50,7 @@ window.registerProject({
       "id": "QC-5S",
       "name": "原照修正版 120 秒全片每 5 秒抽帧总表",
       "desc": "24 个时间节点全片连续性与第 4 段去叠影核验。",
-      "image": "media/img-713480d486d0ec9085e0.png"
+      "image": "media/img-713480d486d0ec9085e0.webp"
     }
   ],
   "shots": [
@@ -66,7 +66,7 @@ window.registerProject({
       "refs": [
         {
           "label": "首镜新旧人脸相似度对照",
-          "src": "media/img-9fb67579b96836c7d473.png"
+          "src": "media/img-9fb67579b96836c7d473.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/pianist-singer-h3-recast-120s--848a3bd7484efebdc5b3.mp4",
@@ -93,7 +93,7 @@ window.registerProject({
       "refs": [
         {
           "label": "首镜新旧人脸相似度对照",
-          "src": "media/img-9fb67579b96836c7d473.png"
+          "src": "media/img-9fb67579b96836c7d473.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/pianist-singer-h3-recast-120s--1cbadc87fc74a2034c09.mp4",
@@ -120,7 +120,7 @@ window.registerProject({
       "refs": [
         {
           "label": "首镜新旧人脸相似度对照",
-          "src": "media/img-9fb67579b96836c7d473.png"
+          "src": "media/img-9fb67579b96836c7d473.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/pianist-singer-h3-recast-120s--b75bb5fb95c30140fd17.mp4",
@@ -147,7 +147,7 @@ window.registerProject({
       "refs": [
         {
           "label": "首镜新旧人脸相似度对照",
-          "src": "media/img-9fb67579b96836c7d473.png"
+          "src": "media/img-9fb67579b96836c7d473.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/pianist-singer-h3-recast-120s--a023e28ddc0778d9b7db.mp4",
@@ -174,7 +174,7 @@ window.registerProject({
       "refs": [
         {
           "label": "首镜新旧人脸相似度对照",
-          "src": "media/img-9fb67579b96836c7d473.png"
+          "src": "media/img-9fb67579b96836c7d473.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/pianist-singer-h3-recast-120s--286be04f4e0b15daf111.mp4",
@@ -201,7 +201,7 @@ window.registerProject({
       "refs": [
         {
           "label": "首镜新旧人脸相似度对照",
-          "src": "media/img-9fb67579b96836c7d473.png"
+          "src": "media/img-9fb67579b96836c7d473.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/pianist-singer-h3-recast-120s--3796d4ce99340b1c7c00.mp4",
@@ -228,7 +228,7 @@ window.registerProject({
       "refs": [
         {
           "label": "首镜新旧人脸相似度对照",
-          "src": "media/img-9fb67579b96836c7d473.png"
+          "src": "media/img-9fb67579b96836c7d473.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/pianist-singer-h3-recast-120s--9c9abeffa7b552ec077e.mp4",
@@ -255,7 +255,7 @@ window.registerProject({
       "refs": [
         {
           "label": "首镜新旧人脸相似度对照",
-          "src": "media/img-9fb67579b96836c7d473.png"
+          "src": "media/img-9fb67579b96836c7d473.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/pianist-singer-h3-recast-120s--d0970f175ea9acf2056e.mp4",
@@ -282,7 +282,7 @@ window.registerProject({
       "refs": [
         {
           "label": "首镜新旧人脸相似度对照",
-          "src": "media/img-9fb67579b96836c7d473.png"
+          "src": "media/img-9fb67579b96836c7d473.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/pianist-singer-h3-recast-120s--a7679b87b808d386b378.mp4",
@@ -309,7 +309,7 @@ window.registerProject({
       "refs": [
         {
           "label": "首镜新旧人脸相似度对照",
-          "src": "media/img-9fb67579b96836c7d473.png"
+          "src": "media/img-9fb67579b96836c7d473.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/pianist-singer-h3-recast-120s--f2ce23455921b554ef3f.mp4",
@@ -336,7 +336,7 @@ window.registerProject({
       "refs": [
         {
           "label": "首镜新旧人脸相似度对照",
-          "src": "media/img-9fb67579b96836c7d473.png"
+          "src": "media/img-9fb67579b96836c7d473.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/pianist-singer-h3-recast-120s--539cadce4baa131337d6.mp4",

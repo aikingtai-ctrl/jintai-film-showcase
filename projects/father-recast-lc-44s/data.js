@@ -39,7 +39,7 @@ window.registerProject({
       "name": "图二父亲角色造型卡",
       "role": "替换原片母亲的父亲角色",
       "look": "整洁黑色短发（彻底去除旧版发髻残留）、细金属框眼镜、深蓝立领夹克衫配浅灰内搭。",
-      "image": "media/img-82967aa50a77be193381.png",
+      "image": "media/img-82967aa50a77be193381.webp",
       "uses": 11
     }
   ],
@@ -48,7 +48,7 @@ window.registerProject({
       "id": "QC-CONTACT",
       "name": "43.52秒返工终版全片接触表",
       "desc": "1088 帧完整解码通过，含 30s 切点前后连续性核验。",
-      "image": "media/img-cfc5d441db6ce2add858.png"
+      "image": "media/img-cfc5d441db6ce2add858.webp"
     }
   ],
   "shots": [
@@ -64,11 +64,11 @@ window.registerProject({
       "refs": [
         {
           "label": "父亲角色造型卡",
-          "src": "media/img-82967aa50a77be193381.png"
+          "src": "media/img-82967aa50a77be193381.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/father-recast-lc-44s--f57fc25fa4136e339f89.mp4",
-      "thumb": "media/img-23f127b20af312f72291.png",
+      "thumb": "media/img-23f127b20af312f72291.webp",
       "model": "局部跟踪重绘 + Seed-VC V2 (LC) + LatentSync",
       "params": "3.2s · 1080×1920 · 25fps",
       "status": "已生成"
@@ -85,7 +85,7 @@ window.registerProject({
       "refs": [
         {
           "label": "父亲角色造型卡",
-          "src": "media/img-82967aa50a77be193381.png"
+          "src": "media/img-82967aa50a77be193381.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/father-recast-lc-44s--f57fc25fa4136e339f89.mp4",
@@ -106,11 +106,11 @@ window.registerProject({
       "refs": [
         {
           "label": "父亲角色造型卡",
-          "src": "media/img-82967aa50a77be193381.png"
+          "src": "media/img-82967aa50a77be193381.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/father-recast-lc-44s--f57fc25fa4136e339f89.mp4",
-      "thumb": "media/img-611546b82f5957d3a592.png",
+      "thumb": "media/img-611546b82f5957d3a592.webp",
       "model": "局部跟踪重绘 + Seed-VC V2 (LC) + LatentSync",
       "params": "4.5s · 1080×1920 · 25fps",
       "status": "已生成"
@@ -127,7 +127,7 @@ window.registerProject({
       "refs": [
         {
           "label": "父亲角色造型卡",
-          "src": "media/img-82967aa50a77be193381.png"
+          "src": "media/img-82967aa50a77be193381.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/father-recast-lc-44s--f57fc25fa4136e339f89.mp4",
@@ -148,7 +148,7 @@ window.registerProject({
       "refs": [
         {
           "label": "父亲角色造型卡",
-          "src": "media/img-82967aa50a77be193381.png"
+          "src": "media/img-82967aa50a77be193381.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/father-recast-lc-44s--f57fc25fa4136e339f89.mp4",
@@ -169,7 +169,7 @@ window.registerProject({
       "refs": [
         {
           "label": "父亲角色造型卡",
-          "src": "media/img-82967aa50a77be193381.png"
+          "src": "media/img-82967aa50a77be193381.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/father-recast-lc-44s--f57fc25fa4136e339f89.mp4",
@@ -190,11 +190,11 @@ window.registerProject({
       "refs": [
         {
           "label": "父亲角色造型卡",
-          "src": "media/img-82967aa50a77be193381.png"
+          "src": "media/img-82967aa50a77be193381.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/father-recast-lc-44s--f57fc25fa4136e339f89.mp4",
-      "thumb": "media/img-061e182c546d23919c14.png",
+      "thumb": "media/img-061e182c546d23919c14.webp",
       "model": "局部跟踪重绘 + Seed-VC V2 (LC) + LatentSync",
       "params": "5.5s · 1080×1920 · 25fps",
       "status": "已生成"
@@ -211,11 +211,11 @@ window.registerProject({
       "refs": [
         {
           "label": "父亲角色造型卡",
-          "src": "media/img-82967aa50a77be193381.png"
+          "src": "media/img-82967aa50a77be193381.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/father-recast-lc-44s--6e26db4bd234adcf77a9.mp4",
-      "thumb": "media/img-e4ea855cb799cb8d3115.png",
+      "thumb": "media/img-e4ea855cb799cb8d3115.webp",
       "model": "局部跟踪重绘 + Seed-VC V2 (LC) + LatentSync",
       "params": "3.5s · 1080×1920 · 25fps",
       "status": "已生成"
@@ -232,11 +232,11 @@ window.registerProject({
       "refs": [
         {
           "label": "父亲角色造型卡",
-          "src": "media/img-82967aa50a77be193381.png"
+          "src": "media/img-82967aa50a77be193381.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/father-recast-lc-44s--6e26db4bd234adcf77a9.mp4",
-      "thumb": "media/img-efd4a12b7db1797922b7.png",
+      "thumb": "media/img-efd4a12b7db1797922b7.webp",
       "model": "局部跟踪重绘 + Seed-VC V2 (LC) + LatentSync",
       "params": "3.5s · 1080×1920 · 25fps",
       "status": "已生成"
@@ -253,11 +253,11 @@ window.registerProject({
       "refs": [
         {
           "label": "父亲角色造型卡",
-          "src": "media/img-82967aa50a77be193381.png"
+          "src": "media/img-82967aa50a77be193381.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/father-recast-lc-44s--6e26db4bd234adcf77a9.mp4",
-      "thumb": "media/img-116a0a60245acaf47c70.png",
+      "thumb": "media/img-116a0a60245acaf47c70.webp",
       "model": "局部跟踪重绘 + Seed-VC V2 (LC) + LatentSync",
       "params": "3.0s · 1080×1920 · 25fps",
       "status": "已生成"
@@ -274,7 +274,7 @@ window.registerProject({
       "refs": [
         {
           "label": "父亲角色造型卡",
-          "src": "media/img-82967aa50a77be193381.png"
+          "src": "media/img-82967aa50a77be193381.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/father-recast-lc-44s--6e26db4bd234adcf77a9.mp4",

@@ -74,8 +74,8 @@ window.registerProject({
       "name": "图一男主 · 末日飞车幸存者",
       "role": "全片唯一人类主角",
       "look": "华裔中年男士，圆润温和脸型、微卷黑短发、银色细金属半框眼镜；穿深棕色重磅做旧牛皮立领机车夹克、炭灰水洗亨利领内搭、黑色露指战术皮手套。",
-      "image": "media/img-3486806fe4daefb3d99a.png",
-      "ref": "media/img-614aaa618a246ae4fe73.png",
+      "image": "media/img-3486806fe4daefb3d99a.webp",
+      "ref": "media/img-614aaa618a246ae4fe73.webp",
       "uses": 4
     }
   ],
@@ -84,19 +84,19 @@ window.registerProject({
       "id": "CARD-01",
       "name": "主角末日飞车手五联造型定妆总卡",
       "desc": "2240×1460 五联定妆总卡（三视角灰底母图 + 战损皮夹克材质细节）。",
-      "image": "media/img-a98f15d01de975a4fff3.png"
+      "image": "media/img-a98f15d01de975a4fff3.webp"
     },
     {
       "id": "CARD-02",
       "name": "四镜首帧定妆目标板合集",
       "desc": "Shot 01 / 04 / 06 / 07 零白人像素车内首帧锚点合集。",
-      "image": "media/img-f6d7e35014dd621e5422.jpg"
+      "image": "media/img-f6d7e35014dd621e5422.webp"
     },
     {
       "id": "QC-12",
       "name": "成片十二帧跨镜抽检表",
       "desc": "覆盖全部 7 镜的骨相、眼镜、手套与去水印一致性核验表。",
-      "image": "media/img-256cbc13afd6fd031caa.jpg"
+      "image": "media/img-256cbc13afd6fd031caa.webp"
     }
   ],
   "shots": [
@@ -115,11 +115,11 @@ window.registerProject({
       "refs": [
         {
           "label": "末日飞车手五联定妆总卡",
-          "src": "media/img-a98f15d01de975a4fff3.png"
+          "src": "media/img-a98f15d01de975a4fff3.webp"
         },
         {
           "label": "四镜首帧定妆目标板",
-          "src": "media/img-f6d7e35014dd621e5422.jpg"
+          "src": "media/img-f6d7e35014dd621e5422.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/apocalyptic-bridge-escape-h3-15s--f370b1c85e7e92438b48.mp4",
@@ -143,11 +143,11 @@ window.registerProject({
       "refs": [
         {
           "label": "末日飞车手五联定妆总卡",
-          "src": "media/img-a98f15d01de975a4fff3.png"
+          "src": "media/img-a98f15d01de975a4fff3.webp"
         },
         {
           "label": "四镜首帧定妆目标板",
-          "src": "media/img-f6d7e35014dd621e5422.jpg"
+          "src": "media/img-f6d7e35014dd621e5422.webp"
         }
       ],
       "video": "",
@@ -171,11 +171,11 @@ window.registerProject({
       "refs": [
         {
           "label": "末日飞车手五联定妆总卡",
-          "src": "media/img-a98f15d01de975a4fff3.png"
+          "src": "media/img-a98f15d01de975a4fff3.webp"
         },
         {
           "label": "四镜首帧定妆目标板",
-          "src": "media/img-f6d7e35014dd621e5422.jpg"
+          "src": "media/img-f6d7e35014dd621e5422.webp"
         }
       ],
       "video": "",
@@ -199,11 +199,11 @@ window.registerProject({
       "refs": [
         {
           "label": "末日飞车手五联定妆总卡",
-          "src": "media/img-a98f15d01de975a4fff3.png"
+          "src": "media/img-a98f15d01de975a4fff3.webp"
         },
         {
           "label": "四镜首帧定妆目标板",
-          "src": "media/img-f6d7e35014dd621e5422.jpg"
+          "src": "media/img-f6d7e35014dd621e5422.webp"
         }
       ],
       "video": "",
@@ -227,11 +227,11 @@ window.registerProject({
       "refs": [
         {
           "label": "末日飞车手五联定妆总卡",
-          "src": "media/img-a98f15d01de975a4fff3.png"
+          "src": "media/img-a98f15d01de975a4fff3.webp"
         },
         {
           "label": "四镜首帧定妆目标板",
-          "src": "media/img-f6d7e35014dd621e5422.jpg"
+          "src": "media/img-f6d7e35014dd621e5422.webp"
         }
       ],
       "video": "",
@@ -255,11 +255,11 @@ window.registerProject({
       "refs": [
         {
           "label": "末日飞车手五联定妆总卡",
-          "src": "media/img-a98f15d01de975a4fff3.png"
+          "src": "media/img-a98f15d01de975a4fff3.webp"
         },
         {
           "label": "四镜首帧定妆目标板",
-          "src": "media/img-f6d7e35014dd621e5422.jpg"
+          "src": "media/img-f6d7e35014dd621e5422.webp"
         }
       ],
       "video": "",
@@ -283,11 +283,11 @@ window.registerProject({
       "refs": [
         {
           "label": "末日飞车手五联定妆总卡",
-          "src": "media/img-a98f15d01de975a4fff3.png"
+          "src": "media/img-a98f15d01de975a4fff3.webp"
         },
         {
           "label": "四镜首帧定妆目标板",
-          "src": "media/img-f6d7e35014dd621e5422.jpg"
+          "src": "media/img-f6d7e35014dd621e5422.webp"
         }
       ],
       "video": "",
@@ -330,12 +330,12 @@ window.registerProject({
     },
     {
       "name": "11月5日_01_主角末日飞车手_造型设计定妆总卡.png",
-      "src": "media/img-a98f15d01de975a4fff3.png",
+      "src": "media/img-a98f15d01de975a4fff3.webp",
       "note": "五联造型设计定妆总卡"
     },
     {
       "name": "11月5日_03_末日断桥飞车_H3成片十二帧抽检表.jpg",
-      "src": "media/img-256cbc13afd6fd031caa.jpg",
+      "src": "media/img-256cbc13afd6fd031caa.webp",
       "note": "十二帧全片抽检表"
     }
   ]

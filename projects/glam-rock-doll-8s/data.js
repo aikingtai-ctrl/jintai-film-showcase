@@ -33,7 +33,7 @@ window.registerProject({
       "id": "CH01",
       "name": "人物造型参考图",
       "kind": "人物",
-      "image": "media/img-7c4f674a377441501605.png",
+      "image": "media/img-7c4f674a377441501605.webp",
       "uses": 1,
       "nodeId": "TGtppS8bpj58mpXXasqub",
       "desc": "画布 293 中连接到视频生成节点的参考图。"
@@ -72,7 +72,7 @@ window.registerProject({
       "refs": [
         {
           "label": "CH01 人物造型参考图",
-          "src": "media/img-7c4f674a377441501605.png"
+          "src": "media/img-7c4f674a377441501605.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/glam-rock-doll-8s--9bae9bf60da913bd73b1.mp4",

@@ -67,7 +67,7 @@ window.registerProject({
       "name": "真人明光铠校尉",
       "role": "HL-TANG-CO-0004 攻方",
       "look": "铁兜鍪红缨、双圆护、兽头披膊、两米单头陌刀。",
-      "image": "media/img-f6600a2616499ba3a056.png",
+      "image": "media/img-f6600a2616499ba3a056.webp",
       "uses": 2
     },
     {
@@ -75,7 +75,7 @@ window.registerProject({
       "name": "灰甲圆盾戍卒",
       "role": "受力退三步崩防方",
       "look": "灰甲装束双手死扛包铁圆木盾。",
-      "image": "media/img-a07bfdde55672221b35a.png",
+      "image": "media/img-a07bfdde55672221b35a.webp",
       "uses": 2
     },
     {
@@ -83,7 +83,7 @@ window.registerProject({
       "name": "3D 国漫银鳞明光铠武将",
       "role": "轨道 A 英雄核心",
       "look": "银白战甲搭鲜红 S 形高张力长披风。",
-      "image": "media/img-3c4cbd2a34b2a027a464.png",
+      "image": "media/img-3c4cbd2a34b2a027a464.webp",
       "uses": 2
     }
   ],
@@ -92,7 +92,7 @@ window.registerProject({
       "id": "QC-DUAL",
       "name": "双轨反着写与四问因果逐帧检视板",
       "desc": "逐帧检验劈盾时刻火星木屑、退三步砂砾土浪与国漫 S 形定格。",
-      "image": "media/img-e640dc1d164c573152da.jpg"
+      "image": "media/img-e640dc1d164c573152da.webp"
     }
   ],
   "shots": [
@@ -108,7 +108,7 @@ window.registerProject({
       "refs": [
         {
           "label": "双轨对照逐帧检视板",
-          "src": "media/img-e640dc1d164c573152da.jpg"
+          "src": "media/img-e640dc1d164c573152da.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tang-modao-dual-combat-10s--dba073b7eaf42f3a45f8.mp4",
@@ -129,7 +129,7 @@ window.registerProject({
       "refs": [
         {
           "label": "图库考证明光铠校尉母图",
-          "src": "media/img-f6600a2616499ba3a056.png"
+          "src": "media/img-f6600a2616499ba3a056.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tang-modao-dual-combat-10s--408f193c9cdb55b9ae01.mp4",
@@ -150,7 +150,7 @@ window.registerProject({
       "refs": [
         {
           "label": "3D国漫银鳞明光铠武将母图",
-          "src": "media/img-3c4cbd2a34b2a027a464.png"
+          "src": "media/img-3c4cbd2a34b2a027a464.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tang-modao-dual-combat-10s--0cd546c28a414720709b.mp4",
@@ -198,7 +198,7 @@ window.registerProject({
     },
     {
       "name": "03_双轨反着写与四问因果逐帧检视板.jpg",
-      "src": "media/img-e640dc1d164c573152da.jpg",
+      "src": "media/img-e640dc1d164c573152da.webp",
       "note": "逐帧对照检视板"
     }
   ]

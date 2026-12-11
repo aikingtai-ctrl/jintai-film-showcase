@@ -50,13 +50,13 @@ window.registerProject({
     {
       "id": "QA01",
       "name": "算力的形状_7幕视觉验收板",
-      "image": "media/img-084d7ce34bf8f2f08a61.png",
+      "image": "media/img-084d7ce34bf8f2f08a61.webp",
       "desc": "终版 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA02",
       "name": "算力的形状_成片终审8帧抽检板",
-      "image": "media/img-c8dbb5a5563ec8f96de5.png",
+      "image": "media/img-c8dbb5a5563ec8f96de5.webp",
       "desc": "终版 终版验收图卡；来源与哈希见本地账本。"
     }
   ],
@@ -78,7 +78,7 @@ window.registerProject({
       "refs": [
         {
           "label": "算力的形状_7幕视觉验收板",
-          "src": "media/img-084d7ce34bf8f2f08a61.png"
+          "src": "media/img-084d7ce34bf8f2f08a61.webp"
         }
       ]
     },
@@ -99,7 +99,7 @@ window.registerProject({
       "refs": [
         {
           "label": "算力的形状_7幕视觉验收板",
-          "src": "media/img-084d7ce34bf8f2f08a61.png"
+          "src": "media/img-084d7ce34bf8f2f08a61.webp"
         }
       ]
     },
@@ -120,7 +120,7 @@ window.registerProject({
       "refs": [
         {
           "label": "算力的形状_7幕视觉验收板",
-          "src": "media/img-084d7ce34bf8f2f08a61.png"
+          "src": "media/img-084d7ce34bf8f2f08a61.webp"
         }
       ]
     },
@@ -141,7 +141,7 @@ window.registerProject({
       "refs": [
         {
           "label": "算力的形状_7幕视觉验收板",
-          "src": "media/img-084d7ce34bf8f2f08a61.png"
+          "src": "media/img-084d7ce34bf8f2f08a61.webp"
         }
       ]
     },
@@ -162,7 +162,7 @@ window.registerProject({
       "refs": [
         {
           "label": "算力的形状_7幕视觉验收板",
-          "src": "media/img-084d7ce34bf8f2f08a61.png"
+          "src": "media/img-084d7ce34bf8f2f08a61.webp"
         }
       ]
     },
@@ -183,7 +183,7 @@ window.registerProject({
       "refs": [
         {
           "label": "算力的形状_7幕视觉验收板",
-          "src": "media/img-084d7ce34bf8f2f08a61.png"
+          "src": "media/img-084d7ce34bf8f2f08a61.webp"
         }
       ]
     },
@@ -204,7 +204,7 @@ window.registerProject({
       "refs": [
         {
           "label": "算力的形状_7幕视觉验收板",
-          "src": "media/img-084d7ce34bf8f2f08a61.png"
+          "src": "media/img-084d7ce34bf8f2f08a61.webp"
         }
       ]
     }

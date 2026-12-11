@@ -17,7 +17,7 @@ window.registerProject({
   ],
   "model": "确定性 16-Bit 像素渲染引擎 (cue.js 帧级同源) + Python FM/PSG 芯片音乐合成器",
   "modelShort": "Pixel Engine",
-  "poster": "media/img-f88c3930bd43c9ecb0ea.png",
+  "poster": "media/img-f88c3930bd43c9ecb0ea.webp",
   "film": {
     "src": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/pixel-quest-arcade-30s--3cc6672812d08ca2cfbe.mp4",
     "duration": 30,
@@ -39,19 +39,19 @@ window.registerProject({
       "id": "BOARD-A",
       "name": "四联标准检视板 A · 全五幕关键帧",
       "desc": "06 视觉审计官 9.34 分 / 07 交叉审计官 9.51 分双签 PASS。",
-      "image": "media/img-8187e3cb921512668f8c.png"
+      "image": "media/img-8187e3cb921512668f8c.webp"
     },
     {
       "id": "BOARD-B",
       "name": "四联标准检视板 B · BOSS 战爆发细节",
       "desc": "核验像素边缘零抗锯齿污染与顿帧打击感。",
-      "image": "media/img-4f7121798446aaa74b08.png"
+      "image": "media/img-4f7121798446aaa74b08.webp"
     },
     {
       "id": "BOARD-D",
       "name": "声画帧级对齐频谱检视板 D",
       "desc": "cue.js 单一事实源驱动跳跃、金币、激光、爆炸音效零帧偏差。",
-      "image": "media/img-4f4f5a55cdd596e40233.png"
+      "image": "media/img-4f4f5a55cdd596e40233.webp"
     }
   ],
   "shots": [
@@ -67,11 +67,11 @@ window.registerProject({
       "refs": [
         {
           "label": "四联检视板 A",
-          "src": "media/img-8187e3cb921512668f8c.png"
+          "src": "media/img-8187e3cb921512668f8c.webp"
         },
         {
           "label": "高潮检视板 B",
-          "src": "media/img-4f7121798446aaa74b08.png"
+          "src": "media/img-4f7121798446aaa74b08.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/pixel-quest-arcade-30s--3cc6672812d08ca2cfbe.mp4",
@@ -81,7 +81,7 @@ window.registerProject({
           "src": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/pixel-quest-arcade-30s--e308e662e855b8b69cd5.mp4"
         }
       ],
-      "thumb": "media/img-fa94ed84246214899523.png",
+      "thumb": "media/img-fa94ed84246214899523.webp",
       "model": "金泰 Pixel-Art Canvas2D 确定性逐帧引擎 + Python Chiptune 合成器",
       "params": "384×216×5 = 1920×1080 · 30fps · 150 BPM",
       "status": "已生成"
@@ -98,16 +98,16 @@ window.registerProject({
       "refs": [
         {
           "label": "四联检视板 A",
-          "src": "media/img-8187e3cb921512668f8c.png"
+          "src": "media/img-8187e3cb921512668f8c.webp"
         },
         {
           "label": "高潮检视板 B",
-          "src": "media/img-4f7121798446aaa74b08.png"
+          "src": "media/img-4f7121798446aaa74b08.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/pixel-quest-arcade-30s--3cc6672812d08ca2cfbe.mp4",
       "alts": [],
-      "thumb": "media/img-10f7ad8dc92e28a2c6ee.png",
+      "thumb": "media/img-10f7ad8dc92e28a2c6ee.webp",
       "model": "金泰 Pixel-Art Canvas2D 确定性逐帧引擎 + Python Chiptune 合成器",
       "params": "384×216×5 = 1920×1080 · 30fps · 150 BPM",
       "status": "已生成"
@@ -124,16 +124,16 @@ window.registerProject({
       "refs": [
         {
           "label": "四联检视板 A",
-          "src": "media/img-8187e3cb921512668f8c.png"
+          "src": "media/img-8187e3cb921512668f8c.webp"
         },
         {
           "label": "高潮检视板 B",
-          "src": "media/img-4f7121798446aaa74b08.png"
+          "src": "media/img-4f7121798446aaa74b08.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/pixel-quest-arcade-30s--3cc6672812d08ca2cfbe.mp4",
       "alts": [],
-      "thumb": "media/img-66cb6dee13e63813b326.png",
+      "thumb": "media/img-66cb6dee13e63813b326.webp",
       "model": "金泰 Pixel-Art Canvas2D 确定性逐帧引擎 + Python Chiptune 合成器",
       "params": "384×216×5 = 1920×1080 · 30fps · 150 BPM",
       "status": "已生成"
@@ -150,16 +150,16 @@ window.registerProject({
       "refs": [
         {
           "label": "四联检视板 A",
-          "src": "media/img-8187e3cb921512668f8c.png"
+          "src": "media/img-8187e3cb921512668f8c.webp"
         },
         {
           "label": "高潮检视板 B",
-          "src": "media/img-4f7121798446aaa74b08.png"
+          "src": "media/img-4f7121798446aaa74b08.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/pixel-quest-arcade-30s--3cc6672812d08ca2cfbe.mp4",
       "alts": [],
-      "thumb": "media/img-b7e8dfcc8b6915f76eba.png",
+      "thumb": "media/img-b7e8dfcc8b6915f76eba.webp",
       "model": "金泰 Pixel-Art Canvas2D 确定性逐帧引擎 + Python Chiptune 合成器",
       "params": "384×216×5 = 1920×1080 · 30fps · 150 BPM",
       "status": "已生成"
@@ -176,16 +176,16 @@ window.registerProject({
       "refs": [
         {
           "label": "四联检视板 A",
-          "src": "media/img-8187e3cb921512668f8c.png"
+          "src": "media/img-8187e3cb921512668f8c.webp"
         },
         {
           "label": "高潮检视板 B",
-          "src": "media/img-4f7121798446aaa74b08.png"
+          "src": "media/img-4f7121798446aaa74b08.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/pixel-quest-arcade-30s--3cc6672812d08ca2cfbe.mp4",
       "alts": [],
-      "thumb": "media/img-14bfd28a1b0ad8141b1a.png",
+      "thumb": "media/img-14bfd28a1b0ad8141b1a.webp",
       "model": "金泰 Pixel-Art Canvas2D 确定性逐帧引擎 + Python Chiptune 合成器",
       "params": "384×216×5 = 1920×1080 · 30fps · 150 BPM",
       "status": "已生成"

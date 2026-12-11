@@ -68,7 +68,7 @@ window.registerProject({
       "name": "计春华 · 段延庆",
       "role": "段延庆（恶贯满盈·四大恶人居首）",
       "look": "武学流派：双拐点穴 · 腹语摄魂 · 以杖代足 · 阴鸷宗师",
-      "image": "media/img-f8a8d716f4c3fe79b508.png",
+      "image": "media/img-f8a8d716f4c3fe79b508.webp",
       "uses": 1
     },
     {
@@ -76,7 +76,7 @@ window.registerProject({
       "name": "董志华 · 油炸鬼",
       "role": "油炸鬼（五郎八卦棍传人 · 深巷隐世高手）",
       "look": "武学流派：五郎八卦棍 · 京剧武生身段 · 圈拦点枪 · 借物打力",
-      "image": "media/img-fee486c3b7e0e3cba5f6.png",
+      "image": "media/img-fee486c3b7e0e3cba5f6.webp",
       "uses": 1
     },
     {
@@ -84,7 +84,7 @@ window.registerProject({
       "name": "杜玉明 · 逍遥王",
       "role": "逍遥王（西域奇门宗师 · 冷面霸主）",
       "look": "武学流派：负手立界 · 拂袖卸力 · 奇门寸劲 · 寒冰掌风",
-      "image": "media/img-372a91b0898a1963b04f.png",
+      "image": "media/img-372a91b0898a1963b04f.webp",
       "uses": 1
     },
     {
@@ -92,7 +92,7 @@ window.registerProject({
       "name": "王赤 · 黑沙掌传人",
       "role": "黑沙掌传人（江南铁掌硬功巨汉 · 刚猛无俦）",
       "look": "武学流派：铁砂重掌 · 硬桥硬马 · 沉肩撞木 · 掌碎巨石",
-      "image": "media/img-cbe918036af1babf4dd7.png",
+      "image": "media/img-cbe918036af1babf4dd7.webp",
       "uses": 1
     },
     {
@@ -100,7 +100,7 @@ window.registerProject({
       "name": "徐向东 · 慧能大师",
       "role": "慧能大师（禅武合一 · 鹰爪棍宗 · 大宗师）",
       "look": "武学流派：木棉袈裟 · 禅门齐眉棍 · 鹰爪寸拿 · 慈悲止戈",
-      "image": "media/img-694407f2053113b3d6a8.png",
+      "image": "media/img-694407f2053113b3d6a8.webp",
       "uses": 1
     },
     {
@@ -108,7 +108,7 @@ window.registerProject({
       "name": "马毅 · 秦甲武者",
       "role": "秦甲武者（战国秦锐士什长 · 铁血冷兵器战神）",
       "look": "武学流派：秦制八面青铜剑 · 窄巷盾甲冲撞 · 战车掩体 · 破甲斩戟",
-      "image": "media/img-a1390cb33c31f62757ac.png",
+      "image": "media/img-a1390cb33c31f62757ac.webp",
       "uses": 1
     },
     {
@@ -116,7 +116,7 @@ window.registerProject({
       "name": "程亚霖 · 李教练",
       "role": "李教练（当代国家级武术总教练 · 传武实战名家）",
       "look": "武学流派：白蜡杆听劲 · 木人桩寸劲 · 摔法借力 · 名师身教",
-      "image": "media/img-ee729c0c3a5b1bc4c7ea.png",
+      "image": "media/img-ee729c0c3a5b1bc4c7ea.webp",
       "uses": 1
     },
     {
@@ -124,7 +124,7 @@ window.registerProject({
       "name": "康凯 · 张飞",
       "role": "张飞（燕人张翼德 · 当阳长坂坡万夫莫敌）",
       "look": "武学流派：丈八蛇矛 · 横矛立马 · 暴喝退敌 · 拆桥断水",
-      "image": "media/img-e99a8f840b8db481cae6.png",
+      "image": "media/img-e99a8f840b8db481cae6.webp",
       "uses": 1
     }
   ],
@@ -133,56 +133,56 @@ window.registerProject({
       "id": "S01",
       "name": "S01 · 大理天龙寺外·寒夜雨雾青石长廊",
       "desc": "跨三空间流转：大理天龙寺外·寒夜雨雾青石长廊 → 封门木槛 → 禅房内室案台",
-      "image": "media/img-268958a4da2f3c7b5a00.jpg",
+      "image": "media/img-268958a4da2f3c7b5a00.webp",
       "uses": 1
     },
     {
       "id": "S02",
       "name": "S02 · 1930年代老上海清晨早点铺灶台",
       "desc": "跨三空间流转：1930年代老上海清晨早点铺灶台 → 石库门弄堂青石板街心 → 砖墙竹棚下",
-      "image": "media/img-812e6cea8a6796c02b68.jpg",
+      "image": "media/img-812e6cea8a6796c02b68.webp",
       "uses": 1
     },
     {
       "id": "S03",
       "name": "S03 · 明代黑石王府内院界线前",
       "desc": "跨三空间流转：明代黑石王府内院界线前 → 青铜香炉石阶 → 廊下黑漆木柱区",
-      "image": "media/img-2ba1f6ff2b9609abed8b.jpg",
+      "image": "media/img-2ba1f6ff2b9609abed8b.webp",
       "uses": 1
     },
     {
       "id": "S04",
       "name": "S04 · 清末民初江南老粮仓石磨坊前院",
       "desc": "跨三空间流转：清末民初江南老粮仓石磨坊前院 → 谷袋堆叠区 → 包铁厚木大门廊下",
-      "image": "media/img-115bb8db03e6d5e8ebcd.jpg",
+      "image": "media/img-115bb8db03e6d5e8ebcd.webp",
       "uses": 1
     },
     {
       "id": "S05",
       "name": "S05 · 唐代古刹山门古柏石阶",
       "desc": "跨三空间流转：唐代古刹山门古柏石阶 → 藏经阁木廊 → 殿前青石平台武器架旁",
-      "image": "media/img-ce567e7ef5b39a9c7b9c.jpg",
+      "image": "media/img-ce567e7ef5b39a9c7b9c.webp",
       "uses": 1
     },
     {
       "id": "S06",
       "name": "S06 · 战国夯土城门火把窄巷",
       "desc": "跨三空间流转：战国夯土城门火把窄巷 → 古战车木轮掩体区 → 城门烽火铜盆高台",
-      "image": "media/img-81e8de3758fbc4a02174.jpg",
+      "image": "media/img-81e8de3758fbc4a02174.webp",
       "uses": 1
     },
     {
       "id": "S07",
       "name": "S07 · 当代专业武术训练馆实木赛场中心",
       "desc": "跨三空间流转：当代专业武术训练馆实木赛场中心 → 木人桩与兵器架区 → 落地窗阳光走廊边",
-      "image": "media/img-f092feb05952423cffbc.jpg",
+      "image": "media/img-f092feb05952423cffbc.webp",
       "uses": 1
     },
     {
       "id": "S08",
       "name": "S08 · 三国当阳长坂坡乱石滩桥头碑",
       "desc": "跨三空间流转：三国当阳长坂坡乱石滩桥头碑 → 古木桥面中段 → 断崖桥栏激流之上",
-      "image": "media/img-df565ff571e8b7fb93eb.jpg",
+      "image": "media/img-df565ff571e8b7fb93eb.webp",
       "uses": 1
     }
   ],
@@ -191,7 +191,7 @@ window.registerProject({
       "id": "W01",
       "name": "W01 · 段延庆 · 双铁拐与封门密函资产卡",
       "desc": "计春华专属兵器与场景交互道具资产卡",
-      "image": "media/img-b98838b3763cc931a98b.jpg",
+      "image": "media/img-b98838b3763cc931a98b.webp",
       "uses": 1
     },
     {
@@ -205,35 +205,35 @@ window.registerProject({
       "id": "W03",
       "name": "W03 · 逍遥王 · 银冠玉扳指与青石界线灯笼资产卡",
       "desc": "杜玉明专属兵器与场景交互道具资产卡",
-      "image": "media/img-c011a21af1e6db7f2154.jpg",
+      "image": "media/img-c011a21af1e6db7f2154.webp",
       "uses": 1
     },
     {
       "id": "W04",
       "name": "W04 · 黑沙掌 · 铁砂黑掌药钵与粮仓厚木门栓资产卡",
       "desc": "王赤专属兵器与场景交互道具资产卡",
-      "image": "media/img-f741998186d2a8e2e07d.jpg",
+      "image": "media/img-f741998186d2a8e2e07d.webp",
       "uses": 1
     },
     {
       "id": "W05",
       "name": "W05 · 慧能 · 木棉袈裟束包卷轴与齐眉棍资产卡",
       "desc": "徐向东专属兵器与场景交互道具资产卡",
-      "image": "media/img-c68ea865657b74cefb47.jpg",
+      "image": "media/img-c68ea865657b74cefb47.webp",
       "uses": 1
     },
     {
       "id": "W06",
       "name": "W06 · 秦甲武者 · 秦式青铜直剑连鞘与黑漆札甲资产卡",
       "desc": "马毅专属兵器与场景交互道具资产卡",
-      "image": "media/img-b7b5748bdba9e76d977c.jpg",
+      "image": "media/img-b7b5748bdba9e76d977c.webp",
       "uses": 1
     },
     {
       "id": "W07",
       "name": "W07 · 李教练 · 武术训练脚靶与兵器架木人桩资产卡",
       "desc": "程亚霖专属兵器与场景交互道具资产卡",
-      "image": "media/img-b314d70546995a3ccf26.jpg",
+      "image": "media/img-b314d70546995a3ccf26.webp",
       "uses": 1
     },
     {
@@ -247,14 +247,14 @@ window.registerProject({
       "id": "OPP-P03",
       "name": "P03 独立对手定妆 · 青衫江湖剑客",
       "desc": "用于 P03 杜玉明 V3 重提版，提供明确独立的对手身份，避免AI将刺客脸克隆成主角。",
-      "image": "media/img-0be46af6c03cee0caef2.jpg",
+      "image": "media/img-0be46af6c03cee0caef2.webp",
       "uses": 1
     },
     {
       "id": "OPP-P04",
       "name": "P04 独立对手定妆 · 漕帮刀客",
       "desc": "用于 P04 王赤后段局部重做（taskId 2341），替换原版中与王赤撞脸的光头对手。",
-      "image": "media/img-83aa81d31b78ede1582b.jpg",
+      "image": "media/img-83aa81d31b78ede1582b.webp",
       "uses": 1
     }
   ],
@@ -316,15 +316,15 @@ window.registerProject({
       "refs": [
         {
           "label": "@P01 人物造型卡",
-          "src": "media/img-f8a8d716f4c3fe79b508.png"
+          "src": "media/img-f8a8d716f4c3fe79b508.webp"
         },
         {
           "label": "@S01 场景空镜",
-          "src": "media/img-268958a4da2f3c7b5a00.jpg"
+          "src": "media/img-268958a4da2f3c7b5a00.webp"
         },
         {
           "label": "@W01 兵器道具卡",
-          "src": "media/img-b98838b3763cc931a98b.jpg"
+          "src": "media/img-b98838b3763cc931a98b.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kungfu-echo-8masters--a76ce9353247491b8325.mp4",
@@ -358,11 +358,11 @@ window.registerProject({
       "refs": [
         {
           "label": "@P02 人物造型卡",
-          "src": "media/img-fee486c3b7e0e3cba5f6.png"
+          "src": "media/img-fee486c3b7e0e3cba5f6.webp"
         },
         {
           "label": "@S02 场景空镜",
-          "src": "media/img-812e6cea8a6796c02b68.jpg"
+          "src": "media/img-812e6cea8a6796c02b68.webp"
         },
         {
           "label": "@W02 兵器道具卡",
@@ -400,23 +400,23 @@ window.registerProject({
       "refs": [
         {
           "label": "@P03 人物造型卡",
-          "src": "media/img-372a91b0898a1963b04f.png"
+          "src": "media/img-372a91b0898a1963b04f.webp"
         },
         {
           "label": "@S03 场景空镜",
-          "src": "media/img-2ba1f6ff2b9609abed8b.jpg"
+          "src": "media/img-2ba1f6ff2b9609abed8b.webp"
         },
         {
           "label": "@W03 兵器道具卡",
-          "src": "media/img-c011a21af1e6db7f2154.jpg"
+          "src": "media/img-c011a21af1e6db7f2154.webp"
         },
         {
           "label": "P03单人电影定妆（去风控）",
-          "src": "media/img-159686c9ae978dfe045f.jpg"
+          "src": "media/img-159686c9ae978dfe045f.webp"
         },
         {
           "label": "独立对手·青衫江湖剑客",
-          "src": "media/img-0be46af6c03cee0caef2.jpg"
+          "src": "media/img-0be46af6c03cee0caef2.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kungfu-echo-8masters--f62b4b8051d70c8e7fd3.mp4",
@@ -450,19 +450,19 @@ window.registerProject({
       "refs": [
         {
           "label": "@P04 人物造型卡",
-          "src": "media/img-cbe918036af1babf4dd7.png"
+          "src": "media/img-cbe918036af1babf4dd7.webp"
         },
         {
           "label": "@S04 场景空镜",
-          "src": "media/img-115bb8db03e6d5e8ebcd.jpg"
+          "src": "media/img-115bb8db03e6d5e8ebcd.webp"
         },
         {
           "label": "@W04 兵器道具卡",
-          "src": "media/img-f741998186d2a8e2e07d.jpg"
+          "src": "media/img-f741998186d2a8e2e07d.webp"
         },
         {
           "label": "换对手定妆·漕帮刀客",
-          "src": "media/img-83aa81d31b78ede1582b.jpg"
+          "src": "media/img-83aa81d31b78ede1582b.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kungfu-echo-8masters--f5643f8bb815bdff2e08.mp4",
@@ -505,15 +505,15 @@ window.registerProject({
       "refs": [
         {
           "label": "@P05 人物造型卡",
-          "src": "media/img-694407f2053113b3d6a8.png"
+          "src": "media/img-694407f2053113b3d6a8.webp"
         },
         {
           "label": "@S05 场景空镜",
-          "src": "media/img-ce567e7ef5b39a9c7b9c.jpg"
+          "src": "media/img-ce567e7ef5b39a9c7b9c.webp"
         },
         {
           "label": "@W05 兵器道具卡",
-          "src": "media/img-c68ea865657b74cefb47.jpg"
+          "src": "media/img-c68ea865657b74cefb47.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kungfu-echo-8masters--abc11134af22b61794a2.mp4",
@@ -547,15 +547,15 @@ window.registerProject({
       "refs": [
         {
           "label": "@P06 人物造型卡",
-          "src": "media/img-a1390cb33c31f62757ac.png"
+          "src": "media/img-a1390cb33c31f62757ac.webp"
         },
         {
           "label": "@S06 场景空镜",
-          "src": "media/img-81e8de3758fbc4a02174.jpg"
+          "src": "media/img-81e8de3758fbc4a02174.webp"
         },
         {
           "label": "@W06 兵器道具卡",
-          "src": "media/img-b7b5748bdba9e76d977c.jpg"
+          "src": "media/img-b7b5748bdba9e76d977c.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kungfu-echo-8masters--29abe4891129b7bcfcc2.mp4",
@@ -589,15 +589,15 @@ window.registerProject({
       "refs": [
         {
           "label": "@P07 人物造型卡",
-          "src": "media/img-ee729c0c3a5b1bc4c7ea.png"
+          "src": "media/img-ee729c0c3a5b1bc4c7ea.webp"
         },
         {
           "label": "@S07 场景空镜",
-          "src": "media/img-f092feb05952423cffbc.jpg"
+          "src": "media/img-f092feb05952423cffbc.webp"
         },
         {
           "label": "@W07 兵器道具卡",
-          "src": "media/img-b314d70546995a3ccf26.jpg"
+          "src": "media/img-b314d70546995a3ccf26.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kungfu-echo-8masters--fd6d741b272b77418486.mp4",
@@ -640,11 +640,11 @@ window.registerProject({
       "refs": [
         {
           "label": "@P08 人物造型卡",
-          "src": "media/img-e99a8f840b8db481cae6.png"
+          "src": "media/img-e99a8f840b8db481cae6.webp"
         },
         {
           "label": "@S08 场景空镜",
-          "src": "media/img-df565ff571e8b7fb93eb.jpg"
+          "src": "media/img-df565ff571e8b7fb93eb.webp"
         },
         {
           "label": "@W08 兵器道具卡",

@@ -67,7 +67,7 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-4ca151d18c4fe17be4e5.png"
+          "src": "media/img-4ca151d18c4fe17be4e5.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/jinyi-rooftop-chase--c82254270b1bb4706bcd.mp4",

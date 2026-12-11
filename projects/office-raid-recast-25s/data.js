@@ -64,7 +64,7 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-797b15e30b67b5be9840.png"
+          "src": "media/img-797b15e30b67b5be9840.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/office-raid-recast-25s--2b5ed6714d050e9a9d1f.mp4",

@@ -69,7 +69,7 @@ window.registerProject({
         },
         {
           "label": "上传参考图",
-          "src": "media/img-c77cf08638ac9f51a4b1.png"
+          "src": "media/img-c77cf08638ac9f51a4b1.webp"
         },
         {
           "label": "上传参考图",

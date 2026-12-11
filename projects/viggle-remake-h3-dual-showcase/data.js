@@ -84,13 +84,13 @@ window.registerProject({
       "id": "SHEET-SWAP",
       "name": "角色替换 Contact Sheet",
       "desc": "凤梨吉祥物逐帧接触检查板。",
-      "image": "media/img-79ddd06160ff8873cde5.png"
+      "image": "media/img-79ddd06160ff8873cde5.webp"
     },
     {
       "id": "SHEET-EDIT",
       "name": "涡轮移除 Contact Sheet",
       "desc": "风车清除逐帧接触检查板。",
-      "image": "media/img-c20b0f865114ec305759.png"
+      "image": "media/img-c20b0f865114ec305759.webp"
     }
   ],
   "shots": [
@@ -106,7 +106,7 @@ window.registerProject({
       "refs": [
         {
           "label": "接触核验表",
-          "src": "media/img-79ddd06160ff8873cde5.png"
+          "src": "media/img-79ddd06160ff8873cde5.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/viggle-remake-h3-dual-showcase--180f71077a6b028e5c95.mp4",
@@ -127,7 +127,7 @@ window.registerProject({
       "refs": [
         {
           "label": "接触核验表",
-          "src": "media/img-79ddd06160ff8873cde5.png"
+          "src": "media/img-79ddd06160ff8873cde5.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/viggle-remake-h3-dual-showcase--1f3ebdffcb877f335ee7.mp4",
@@ -148,7 +148,7 @@ window.registerProject({
       "refs": [
         {
           "label": "接触核验表",
-          "src": "media/img-c20b0f865114ec305759.png"
+          "src": "media/img-c20b0f865114ec305759.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/viggle-remake-h3-dual-showcase--a97c505327b21b781c86.mp4",
@@ -169,7 +169,7 @@ window.registerProject({
       "refs": [
         {
           "label": "接触核验表",
-          "src": "media/img-c20b0f865114ec305759.png"
+          "src": "media/img-c20b0f865114ec305759.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/viggle-remake-h3-dual-showcase--f2441998a5cdc6fe689e.mp4",

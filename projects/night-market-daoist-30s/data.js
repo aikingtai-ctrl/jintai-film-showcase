@@ -37,7 +37,7 @@ window.registerProject({
       "id": "图二人物｜夜市道士",
       "name": "图二人物｜夜市道士",
       "kind": "人物",
-      "image": "media/img-79e907300f71d0eee4b3.png",
+      "image": "media/img-79e907300f71d0eee4b3.webp",
       "uses": 1,
       "nodeId": "nvdlVZ0ef-BADbscuzKox"
     }
@@ -79,7 +79,7 @@ window.registerProject({
         },
         {
           "label": "图二人物｜夜市道士",
-          "src": "media/img-79e907300f71d0eee4b3.png"
+          "src": "media/img-79e907300f71d0eee4b3.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/night-market-daoist-30s--f4f4774e5105f9d42ed4.mp4",

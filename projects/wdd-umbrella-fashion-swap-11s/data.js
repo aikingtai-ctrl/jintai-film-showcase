@@ -50,13 +50,13 @@ window.registerProject({
     {
       "id": "QA01",
       "name": "01_原片vs成片_全片7套造型20拍1比1对比质检板",
-      "image": "media/img-4d8e5f16cd54b8eace95.jpg",
+      "image": "media/img-4d8e5f16cd54b8eace95.webp",
       "desc": "交付版 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA02",
       "name": "02_面部特写放大_相似度与墨镜遮挡专项核验板",
-      "image": "media/img-6654adaad0a7cd886e91.jpg",
+      "image": "media/img-6654adaad0a7cd886e91.webp",
       "desc": "交付版 终版验收图卡；来源与哈希见本地账本。"
     }
   ],
@@ -77,7 +77,7 @@ window.registerProject({
       "refs": [
         {
           "label": "01_原片vs成片_全片7套造型20拍1比1对比质检板",
-          "src": "media/img-4d8e5f16cd54b8eace95.jpg"
+          "src": "media/img-4d8e5f16cd54b8eace95.webp"
         }
       ]
     }

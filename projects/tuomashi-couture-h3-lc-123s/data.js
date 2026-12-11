@@ -73,7 +73,7 @@ window.registerProject({
       "name": "拖马仕高定总卡",
       "role": "全片三套造型与三视角汇总统览",
       "look": "图二短卷发圆脸银框眼镜男士，酒红双排扣西装短裤搭橡胶人字拖。",
-      "image": "media/img-66b3582bdb720814d615.png",
+      "image": "media/img-66b3582bdb720814d615.webp",
       "uses": 4
     },
     {
@@ -81,7 +81,7 @@ window.registerProject({
       "name": "造型一｜酒红西装短裤人字拖",
       "role": "庄园主造型母图",
       "look": "深酒红双排扣西装 + 焦糖棕领带 + 及膝西装短裤 + 深酒红人字拖。",
-      "image": "media/img-00b2fb9433b5337be0bd.png",
+      "image": "media/img-00b2fb9433b5337be0bd.webp",
       "uses": 4
     },
     {
@@ -89,7 +89,7 @@ window.registerProject({
       "name": "造型二｜草垛黑金墨镜款",
       "role": "草垛凹造型专用",
       "look": "黑金窄框墨镜搭配裸眼副锚定防止拉下墨镜叠镜。",
-      "image": "media/img-9ae326463a93f563eca6.png",
+      "image": "media/img-9ae326463a93f563eca6.webp",
       "uses": 4
     },
     {
@@ -97,7 +97,7 @@ window.registerProject({
       "name": "造型三｜侧颜与短发背影双锚",
       "role": "90°侧脸与180°后脑锁头",
       "look": "彻底清理原片长发残影。",
-      "image": "media/img-1e6d4850cc4a52bd88f2.png",
+      "image": "media/img-1e6d4850cc4a52bd88f2.webp",
       "uses": 4
     },
     {
@@ -105,7 +105,7 @@ window.registerProject({
       "name": "整头颈酒红正脸母图",
       "role": "特写肖像强锚点",
       "look": "ArcFace 正脸特写相似度 98.95%。",
-      "image": "media/img-a2b65096c050b5f7ed37.png",
+      "image": "media/img-a2b65096c050b5f7ed37.webp",
       "uses": 4
     }
   ],
@@ -114,25 +114,25 @@ window.registerProject({
       "id": "REF-01",
       "name": "全片十六镜抽检总表",
       "desc": "跨全片 16 个关键时间点替换质量核验图。",
-      "image": "media/img-6e1251755245461622d0.jpg"
+      "image": "media/img-6e1251755245461622d0.webp"
     },
     {
       "id": "REF-02",
       "name": "原片图1 vs 成片图2 1:1 对比表",
       "desc": "逐景别造型与面部 1:1 平行对照。",
-      "image": "media/img-a28cac54a852553d6add.jpg"
+      "image": "media/img-a28cac54a852553d6add.webp"
     },
     {
       "id": "REF-03",
       "name": "三处反馈画面精修核验表",
       "desc": "V5 针对 00:24 叠影、01:04 双眼镜、01:41 远景模糊专项精修对比。",
-      "image": "media/img-5b042f63116a6b44dba9.jpg"
+      "image": "media/img-5b042f63116a6b44dba9.webp"
     },
     {
       "id": "REF-04",
       "name": "全片 19 段零遗漏核验总表",
       "desc": "全片全部 19 段主角出场镜头逐一验讫。",
-      "image": "media/img-3488ba43ceda81fc01d1.jpg"
+      "image": "media/img-3488ba43ceda81fc01d1.webp"
     }
   ],
   "shots": [
@@ -148,7 +148,7 @@ window.registerProject({
       "refs": [
         {
           "label": "全片十六镜抽检总表",
-          "src": "media/img-6e1251755245461622d0.jpg"
+          "src": "media/img-6e1251755245461622d0.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/tuomashi-couture-h3-lc-123s--e9ee5c4606e47326a942.mp4",
@@ -169,7 +169,7 @@ window.registerProject({
       "refs": [
         {
           "label": "全片十六镜抽检总表",
-          "src": "media/img-6e1251755245461622d0.jpg"
+          "src": "media/img-6e1251755245461622d0.webp"
         }
       ],
       "video": "",
@@ -190,7 +190,7 @@ window.registerProject({
       "refs": [
         {
           "label": "全片十六镜抽检总表",
-          "src": "media/img-6e1251755245461622d0.jpg"
+          "src": "media/img-6e1251755245461622d0.webp"
         }
       ],
       "video": "",
@@ -211,7 +211,7 @@ window.registerProject({
       "refs": [
         {
           "label": "全片十六镜抽检总表",
-          "src": "media/img-6e1251755245461622d0.jpg"
+          "src": "media/img-6e1251755245461622d0.webp"
         }
       ],
       "video": "",
@@ -253,47 +253,47 @@ window.registerProject({
     },
     {
       "name": "拖马仕高定大片_00_主角高定造型设计定妆总卡.png",
-      "src": "media/img-66b3582bdb720814d615.png",
+      "src": "media/img-66b3582bdb720814d615.webp",
       "note": "拖马仕高定总卡"
     },
     {
       "name": "拖马仕高定大片_01_造型一_酒红双排扣西装短裤人字拖主造型_灰底.png",
-      "src": "media/img-00b2fb9433b5337be0bd.png",
+      "src": "media/img-00b2fb9433b5337be0bd.webp",
       "note": "造型一｜酒红西装短裤人字拖"
     },
     {
       "name": "拖马仕高定大片_02_造型二_草垛凹造型黑金窄框墨镜款_灰底.png",
-      "src": "media/img-9ae326463a93f563eca6.png",
+      "src": "media/img-9ae326463a93f563eca6.webp",
       "note": "造型二｜草垛黑金墨镜款"
     },
     {
       "name": "拖马仕高定大片_03_造型三_侧颜与利落短发背影双视角锚定款_灰底.png",
-      "src": "media/img-1e6d4850cc4a52bd88f2.png",
+      "src": "media/img-1e6d4850cc4a52bd88f2.webp",
       "note": "造型三｜侧颜与短发背影双锚"
     },
     {
       "name": "拖马仕高定大片_04_主角整头颈酒红西装领带正脸母图_灰底.png",
-      "src": "media/img-a2b65096c050b5f7ed37.png",
+      "src": "media/img-a2b65096c050b5f7ed37.webp",
       "note": "整头颈酒红正脸母图"
     },
     {
       "name": "拖马仕高定大片_05_全片十六镜抽检总表.jpg",
-      "src": "media/img-6e1251755245461622d0.jpg",
+      "src": "media/img-6e1251755245461622d0.webp",
       "note": "全片十六镜抽检总表"
     },
     {
       "name": "拖马仕高定大片_06_原片图1vs成片图2_高定造型1比1对比表.jpg",
-      "src": "media/img-a28cac54a852553d6add.jpg",
+      "src": "media/img-a28cac54a852553d6add.webp",
       "note": "原片图1 vs 成片图2 1:1 对比表"
     },
     {
       "name": "拖马仕高定大片_07_三处反馈画面精修核验表.jpg",
-      "src": "media/img-5b042f63116a6b44dba9.jpg",
+      "src": "media/img-5b042f63116a6b44dba9.webp",
       "note": "三处反馈画面精修核验表"
     },
     {
       "name": "拖马仕高定大片_07_全片19段主角镜头零遗漏替换核验总表.jpg",
-      "src": "media/img-3488ba43ceda81fc01d1.jpg",
+      "src": "media/img-3488ba43ceda81fc01d1.webp",
       "note": "全片 19 段零遗漏核验总表"
     }
   ]

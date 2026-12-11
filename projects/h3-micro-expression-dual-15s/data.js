@@ -16,7 +16,7 @@ window.registerProject({
   ],
   "model": "A 机 FeiHou MiniMax H3 Remix HSA v0.7 + Ref2V Turbo 8-Step + 3D Latent Upscaler bf16 + fp16 VAE",
   "modelShort": "H3",
-  "poster": "media/img-72368ed87990e1ad97bb.jpg",
+  "poster": "media/img-72368ed87990e1ad97bb.webp",
   "film": {
     "src": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/h3-micro-expression-dual-15s--1bd4d42c4c824d9e7062.mp4",
     "duration": 15,
@@ -38,13 +38,13 @@ window.registerProject({
       "id": "QC-DUAL",
       "name": "双男主 15 秒五阶段微表情净肤版对照检视板",
       "desc": "人物 A 与人物 B 在五个情绪阶段的肤质与眼神光对照。",
-      "image": "media/img-9cb7cefed62f4ffab7d1.jpg"
+      "image": "media/img-9cb7cefed62f4ffab7d1.webp"
     },
     {
       "id": "QC-DIFF",
       "name": "净肤根因治理前后对照检视板",
       "desc": "淘汰 Dasiwa/DMAD/LMS/int8VAE 麻点前后的 1:1 面部放大比对。",
-      "image": "media/img-4aaa598c3b9e819a4d03.jpg"
+      "image": "media/img-4aaa598c3b9e819a4d03.webp"
     }
   ],
   "shots": [
@@ -60,7 +60,7 @@ window.registerProject({
       "refs": [
         {
           "label": "双男主净肤对照检视板",
-          "src": "media/img-9cb7cefed62f4ffab7d1.jpg"
+          "src": "media/img-9cb7cefed62f4ffab7d1.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/h3-micro-expression-dual-15s--1bd4d42c4c824d9e7062.mp4",
@@ -81,7 +81,7 @@ window.registerProject({
       "refs": [
         {
           "label": "双男主净肤对照检视板",
-          "src": "media/img-9cb7cefed62f4ffab7d1.jpg"
+          "src": "media/img-9cb7cefed62f4ffab7d1.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/h3-micro-expression-dual-15s--1fa7e70cee2a3d4948f8.mp4",
@@ -102,7 +102,7 @@ window.registerProject({
       "refs": [
         {
           "label": "双男主净肤对照检视板",
-          "src": "media/img-9cb7cefed62f4ffab7d1.jpg"
+          "src": "media/img-9cb7cefed62f4ffab7d1.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/h3-micro-expression-dual-15s--457fbcc0d2353f051347.mp4",
@@ -123,7 +123,7 @@ window.registerProject({
       "refs": [
         {
           "label": "双男主净肤对照检视板",
-          "src": "media/img-9cb7cefed62f4ffab7d1.jpg"
+          "src": "media/img-9cb7cefed62f4ffab7d1.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/h3-micro-expression-dual-15s--9b28b4ea91d252c886e2.mp4",

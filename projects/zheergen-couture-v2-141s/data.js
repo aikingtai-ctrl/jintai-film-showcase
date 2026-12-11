@@ -50,19 +50,19 @@ window.registerProject({
     {
       "id": "QA01",
       "name": "折耳根高定大片_05_全片涉人镜头原片vs成片1比1质检总表",
-      "image": "media/img-78110cc2c8b0c59a899d.jpg",
+      "image": "media/img-78110cc2c8b0c59a899d.webp",
       "desc": "V2 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA02",
       "name": "折耳根高定大片_06_改词改字幕与隐蔽四镜专项核验板",
-      "image": "media/img-89a1f69b0d9d302b8137.jpg",
+      "image": "media/img-89a1f69b0d9d302b8137.webp",
       "desc": "V2 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA03",
       "name": "折耳根高定大片_07_时序连贯与人物1比1尺度核验板",
-      "image": "media/img-d39171a17858476f6444.jpg",
+      "image": "media/img-d39171a17858476f6444.webp",
       "desc": "V2 终版验收图卡；来源与哈希见本地账本。"
     }
   ],
@@ -83,7 +83,7 @@ window.registerProject({
       "refs": [
         {
           "label": "折耳根高定大片_05_全片涉人镜头原片vs成片1比1质检总表",
-          "src": "media/img-78110cc2c8b0c59a899d.jpg"
+          "src": "media/img-78110cc2c8b0c59a899d.webp"
         }
       ]
     },
@@ -103,7 +103,7 @@ window.registerProject({
       "refs": [
         {
           "label": "折耳根高定大片_05_全片涉人镜头原片vs成片1比1质检总表",
-          "src": "media/img-78110cc2c8b0c59a899d.jpg"
+          "src": "media/img-78110cc2c8b0c59a899d.webp"
         }
       ]
     },
@@ -123,7 +123,7 @@ window.registerProject({
       "refs": [
         {
           "label": "折耳根高定大片_05_全片涉人镜头原片vs成片1比1质检总表",
-          "src": "media/img-78110cc2c8b0c59a899d.jpg"
+          "src": "media/img-78110cc2c8b0c59a899d.webp"
         }
       ]
     },
@@ -143,7 +143,7 @@ window.registerProject({
       "refs": [
         {
           "label": "折耳根高定大片_05_全片涉人镜头原片vs成片1比1质检总表",
-          "src": "media/img-78110cc2c8b0c59a899d.jpg"
+          "src": "media/img-78110cc2c8b0c59a899d.webp"
         }
       ]
     },
@@ -163,7 +163,7 @@ window.registerProject({
       "refs": [
         {
           "label": "折耳根高定大片_05_全片涉人镜头原片vs成片1比1质检总表",
-          "src": "media/img-78110cc2c8b0c59a899d.jpg"
+          "src": "media/img-78110cc2c8b0c59a899d.webp"
         }
       ]
     },
@@ -183,7 +183,7 @@ window.registerProject({
       "refs": [
         {
           "label": "折耳根高定大片_05_全片涉人镜头原片vs成片1比1质检总表",
-          "src": "media/img-78110cc2c8b0c59a899d.jpg"
+          "src": "media/img-78110cc2c8b0c59a899d.webp"
         }
       ]
     },
@@ -203,7 +203,7 @@ window.registerProject({
       "refs": [
         {
           "label": "折耳根高定大片_05_全片涉人镜头原片vs成片1比1质检总表",
-          "src": "media/img-78110cc2c8b0c59a899d.jpg"
+          "src": "media/img-78110cc2c8b0c59a899d.webp"
         }
       ]
     },
@@ -223,7 +223,7 @@ window.registerProject({
       "refs": [
         {
           "label": "折耳根高定大片_05_全片涉人镜头原片vs成片1比1质检总表",
-          "src": "media/img-78110cc2c8b0c59a899d.jpg"
+          "src": "media/img-78110cc2c8b0c59a899d.webp"
         }
       ]
     },
@@ -243,7 +243,7 @@ window.registerProject({
       "refs": [
         {
           "label": "折耳根高定大片_05_全片涉人镜头原片vs成片1比1质检总表",
-          "src": "media/img-78110cc2c8b0c59a899d.jpg"
+          "src": "media/img-78110cc2c8b0c59a899d.webp"
         }
       ]
     },
@@ -263,7 +263,7 @@ window.registerProject({
       "refs": [
         {
           "label": "折耳根高定大片_05_全片涉人镜头原片vs成片1比1质检总表",
-          "src": "media/img-78110cc2c8b0c59a899d.jpg"
+          "src": "media/img-78110cc2c8b0c59a899d.webp"
         }
       ]
     },
@@ -283,7 +283,7 @@ window.registerProject({
       "refs": [
         {
           "label": "折耳根高定大片_05_全片涉人镜头原片vs成片1比1质检总表",
-          "src": "media/img-78110cc2c8b0c59a899d.jpg"
+          "src": "media/img-78110cc2c8b0c59a899d.webp"
         }
       ]
     },
@@ -303,7 +303,7 @@ window.registerProject({
       "refs": [
         {
           "label": "折耳根高定大片_05_全片涉人镜头原片vs成片1比1质检总表",
-          "src": "media/img-78110cc2c8b0c59a899d.jpg"
+          "src": "media/img-78110cc2c8b0c59a899d.webp"
         }
       ]
     },
@@ -323,7 +323,7 @@ window.registerProject({
       "refs": [
         {
           "label": "折耳根高定大片_05_全片涉人镜头原片vs成片1比1质检总表",
-          "src": "media/img-78110cc2c8b0c59a899d.jpg"
+          "src": "media/img-78110cc2c8b0c59a899d.webp"
         }
       ]
     },
@@ -343,7 +343,7 @@ window.registerProject({
       "refs": [
         {
           "label": "折耳根高定大片_05_全片涉人镜头原片vs成片1比1质检总表",
-          "src": "media/img-78110cc2c8b0c59a899d.jpg"
+          "src": "media/img-78110cc2c8b0c59a899d.webp"
         }
       ]
     },
@@ -363,7 +363,7 @@ window.registerProject({
       "refs": [
         {
           "label": "折耳根高定大片_05_全片涉人镜头原片vs成片1比1质检总表",
-          "src": "media/img-78110cc2c8b0c59a899d.jpg"
+          "src": "media/img-78110cc2c8b0c59a899d.webp"
         }
       ]
     },
@@ -383,7 +383,7 @@ window.registerProject({
       "refs": [
         {
           "label": "折耳根高定大片_05_全片涉人镜头原片vs成片1比1质检总表",
-          "src": "media/img-78110cc2c8b0c59a899d.jpg"
+          "src": "media/img-78110cc2c8b0c59a899d.webp"
         }
       ]
     },
@@ -403,7 +403,7 @@ window.registerProject({
       "refs": [
         {
           "label": "折耳根高定大片_05_全片涉人镜头原片vs成片1比1质检总表",
-          "src": "media/img-78110cc2c8b0c59a899d.jpg"
+          "src": "media/img-78110cc2c8b0c59a899d.webp"
         }
       ]
     },
@@ -423,7 +423,7 @@ window.registerProject({
       "refs": [
         {
           "label": "折耳根高定大片_05_全片涉人镜头原片vs成片1比1质检总表",
-          "src": "media/img-78110cc2c8b0c59a899d.jpg"
+          "src": "media/img-78110cc2c8b0c59a899d.webp"
         }
       ]
     }

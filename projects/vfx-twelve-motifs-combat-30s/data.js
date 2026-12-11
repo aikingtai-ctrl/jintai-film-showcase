@@ -69,23 +69,23 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-ba368c3da5571a3c0d2b.jpg"
+          "src": "media/img-ba368c3da5571a3c0d2b.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-07d577f7439b7ed12bce.jpg"
+          "src": "media/img-07d577f7439b7ed12bce.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-bc15329712fd3af3470a.jpg"
+          "src": "media/img-bc15329712fd3af3470a.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-b6958654037d631f62ec.jpg"
+          "src": "media/img-b6958654037d631f62ec.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-644aacd0171d061284d6.jpg"
+          "src": "media/img-644aacd0171d061284d6.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/vfx-twelve-motifs-combat-30s--3b6f9ceb633b9f5255a5.mp4",
@@ -117,23 +117,23 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-8234161416089f45f7e8.jpg"
+          "src": "media/img-8234161416089f45f7e8.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-6ee259ef9cbb39f251e7.jpg"
+          "src": "media/img-6ee259ef9cbb39f251e7.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-9afd7402f1343a2a7dcc.jpg"
+          "src": "media/img-9afd7402f1343a2a7dcc.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-97e249a03137925764a2.jpg"
+          "src": "media/img-97e249a03137925764a2.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-6cc950153340fd00b628.jpg"
+          "src": "media/img-6cc950153340fd00b628.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/vfx-twelve-motifs-combat-30s--45b77ffe670cb1a7c20b.mp4",
@@ -165,23 +165,23 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-8234161416089f45f7e8.jpg"
+          "src": "media/img-8234161416089f45f7e8.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-6ee259ef9cbb39f251e7.jpg"
+          "src": "media/img-6ee259ef9cbb39f251e7.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-e7bf235dc270d9cbe496.jpg"
+          "src": "media/img-e7bf235dc270d9cbe496.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-97e249a03137925764a2.jpg"
+          "src": "media/img-97e249a03137925764a2.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-6cc950153340fd00b628.jpg"
+          "src": "media/img-6cc950153340fd00b628.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/vfx-twelve-motifs-combat-30s--c3d5a6e692e48cb2fe4c.mp4",
@@ -213,23 +213,23 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-8234161416089f45f7e8.jpg"
+          "src": "media/img-8234161416089f45f7e8.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-6ee259ef9cbb39f251e7.jpg"
+          "src": "media/img-6ee259ef9cbb39f251e7.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-2c8032fadc9a2694456f.jpg"
+          "src": "media/img-2c8032fadc9a2694456f.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-97e249a03137925764a2.jpg"
+          "src": "media/img-97e249a03137925764a2.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-6cc950153340fd00b628.jpg"
+          "src": "media/img-6cc950153340fd00b628.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/vfx-twelve-motifs-combat-30s--baafd058c3f1c78cf3f8.mp4",
@@ -261,23 +261,23 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-8234161416089f45f7e8.jpg"
+          "src": "media/img-8234161416089f45f7e8.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-6ee259ef9cbb39f251e7.jpg"
+          "src": "media/img-6ee259ef9cbb39f251e7.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-fd1c292a36c5263d1355.jpg"
+          "src": "media/img-fd1c292a36c5263d1355.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-97e249a03137925764a2.jpg"
+          "src": "media/img-97e249a03137925764a2.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-6cc950153340fd00b628.jpg"
+          "src": "media/img-6cc950153340fd00b628.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/vfx-twelve-motifs-combat-30s--d9ccf5eb42402283e58d.mp4",
@@ -309,23 +309,23 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-8234161416089f45f7e8.jpg"
+          "src": "media/img-8234161416089f45f7e8.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-6ee259ef9cbb39f251e7.jpg"
+          "src": "media/img-6ee259ef9cbb39f251e7.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-1c910ab3fc5755942e6c.jpg"
+          "src": "media/img-1c910ab3fc5755942e6c.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-97e249a03137925764a2.jpg"
+          "src": "media/img-97e249a03137925764a2.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-6cc950153340fd00b628.jpg"
+          "src": "media/img-6cc950153340fd00b628.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/vfx-twelve-motifs-combat-30s--7021abb6d3d9acf76574.mp4",

@@ -82,7 +82,7 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-01ddaaee88ca06f9327c.png"
+          "src": "media/img-01ddaaee88ca06f9327c.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/qixi-anliu-7faces--ecb362fbc27479b0fa6c.mp4",

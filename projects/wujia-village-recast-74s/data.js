@@ -50,19 +50,19 @@ window.registerProject({
     {
       "id": "QA01",
       "name": "吴家村神人篇_07_全片十段替换镜头逐镜抽检总表",
-      "image": "media/img-4d1a3a72cabdb3999304.jpg",
+      "image": "media/img-4d1a3a72cabdb3999304.webp",
       "desc": "V2 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA02",
       "name": "吴家村神人篇_08_原片图1图2图3_vs_成片图4图5_名场面1比1对比表",
-      "image": "media/img-80dd10eeb0ab9a92c272.jpg",
+      "image": "media/img-80dd10eeb0ab9a92c272.webp",
       "desc": "V2 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA03",
       "name": "吴家村神人篇_00_三角色造型设计定妆总卡",
-      "image": "media/img-3a1c602e510e36d73638.png",
+      "image": "media/img-3a1c602e510e36d73638.webp",
       "desc": "V2 终版验收图卡；来源与哈希见本地账本。"
     }
   ],
@@ -83,7 +83,7 @@ window.registerProject({
       "refs": [
         {
           "label": "吴家村神人篇_07_全片十段替换镜头逐镜抽检总表",
-          "src": "media/img-4d1a3a72cabdb3999304.jpg"
+          "src": "media/img-4d1a3a72cabdb3999304.webp"
         }
       ]
     }

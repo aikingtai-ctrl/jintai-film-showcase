@@ -50,7 +50,7 @@ window.registerProject({
     {
       "id": "QA01",
       "name": "QA01_V3_全片16帧_原片vsV3终版",
-      "image": "media/img-dc1850e434ac74102f01.jpg",
+      "image": "media/img-dc1850e434ac74102f01.webp",
       "desc": "V3 终版验收图卡；来源与哈希见本地账本。"
     },
     {
@@ -78,7 +78,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V3_全片16帧_原片vsV3终版",
-          "src": "media/img-dc1850e434ac74102f01.jpg"
+          "src": "media/img-dc1850e434ac74102f01.webp"
         }
       ]
     },
@@ -99,7 +99,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V3_全片16帧_原片vsV3终版",
-          "src": "media/img-dc1850e434ac74102f01.jpg"
+          "src": "media/img-dc1850e434ac74102f01.webp"
         }
       ]
     },
@@ -120,7 +120,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V3_全片16帧_原片vsV3终版",
-          "src": "media/img-dc1850e434ac74102f01.jpg"
+          "src": "media/img-dc1850e434ac74102f01.webp"
         }
       ]
     },
@@ -141,7 +141,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V3_全片16帧_原片vsV3终版",
-          "src": "media/img-dc1850e434ac74102f01.jpg"
+          "src": "media/img-dc1850e434ac74102f01.webp"
         }
       ]
     },
@@ -162,7 +162,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V3_全片16帧_原片vsV3终版",
-          "src": "media/img-dc1850e434ac74102f01.jpg"
+          "src": "media/img-dc1850e434ac74102f01.webp"
         }
       ]
     },
@@ -183,7 +183,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V3_全片16帧_原片vsV3终版",
-          "src": "media/img-dc1850e434ac74102f01.jpg"
+          "src": "media/img-dc1850e434ac74102f01.webp"
         }
       ]
     },
@@ -204,7 +204,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V3_全片16帧_原片vsV3终版",
-          "src": "media/img-dc1850e434ac74102f01.jpg"
+          "src": "media/img-dc1850e434ac74102f01.webp"
         }
       ]
     },
@@ -225,7 +225,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V3_全片16帧_原片vsV3终版",
-          "src": "media/img-dc1850e434ac74102f01.jpg"
+          "src": "media/img-dc1850e434ac74102f01.webp"
         }
       ]
     },
@@ -246,7 +246,7 @@ window.registerProject({
       "refs": [
         {
           "label": "QA01_V3_全片16帧_原片vsV3终版",
-          "src": "media/img-dc1850e434ac74102f01.jpg"
+          "src": "media/img-dc1850e434ac74102f01.webp"
         }
       ]
     }

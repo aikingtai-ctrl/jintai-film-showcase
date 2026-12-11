@@ -67,7 +67,7 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-1f5401c6d7da6feff39c.png"
+          "src": "media/img-1f5401c6d7da6feff39c.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/jinyi-courtyard-duel--806e16496455a7975acd.mp4",

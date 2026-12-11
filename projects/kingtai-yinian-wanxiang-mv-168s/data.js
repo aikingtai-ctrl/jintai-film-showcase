@@ -39,13 +39,13 @@ window.registerProject({
       "id": "BOARD-V1",
       "name": "影视四联标准检视板（06号 9.48 / 07号 9.77 PASS）",
       "desc": "21 个关键时码画面与频谱响度验收板。",
-      "image": "media/img-406c328524c7624f4388.jpg"
+      "image": "media/img-406c328524c7624f4388.webp"
     },
     {
       "id": "CUTS-ALL",
       "name": "全 14 幕节拍切点拼图",
       "desc": "boot 至 outro 全部 14 幕视觉母题一览。",
-      "image": "media/img-56360db0ea5e62cc2b32.jpg"
+      "image": "media/img-56360db0ea5e62cc2b32.webp"
     }
   ],
   "shots": [
@@ -62,7 +62,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14幕全切点总览",
-          "src": "media/img-56360db0ea5e62cc2b32.jpg"
+          "src": "media/img-56360db0ea5e62cc2b32.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-yinian-wanxiang-mv-168s--836607c67a21e65d4a34.mp4",
@@ -84,7 +84,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14幕全切点总览",
-          "src": "media/img-56360db0ea5e62cc2b32.jpg"
+          "src": "media/img-56360db0ea5e62cc2b32.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-yinian-wanxiang-mv-168s--836607c67a21e65d4a34.mp4",
@@ -106,11 +106,11 @@ window.registerProject({
       "refs": [
         {
           "label": "14幕全切点总览",
-          "src": "media/img-56360db0ea5e62cc2b32.jpg"
+          "src": "media/img-56360db0ea5e62cc2b32.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-yinian-wanxiang-mv-168s--836607c67a21e65d4a34.mp4",
-      "thumb": "media/img-613a90ab313dc3356ece.jpg",
+      "thumb": "media/img-613a90ab313dc3356ece.webp",
       "model": "MiniMax Music 3 + TypeScript/WebGL2 60fps Engine",
       "params": "1920×1080 · 60fps · Deterministic f.t",
       "status": "已生成"
@@ -128,7 +128,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14幕全切点总览",
-          "src": "media/img-56360db0ea5e62cc2b32.jpg"
+          "src": "media/img-56360db0ea5e62cc2b32.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-yinian-wanxiang-mv-168s--836607c67a21e65d4a34.mp4",
@@ -150,7 +150,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14幕全切点总览",
-          "src": "media/img-56360db0ea5e62cc2b32.jpg"
+          "src": "media/img-56360db0ea5e62cc2b32.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-yinian-wanxiang-mv-168s--836607c67a21e65d4a34.mp4",
@@ -172,11 +172,11 @@ window.registerProject({
       "refs": [
         {
           "label": "14幕全切点总览",
-          "src": "media/img-56360db0ea5e62cc2b32.jpg"
+          "src": "media/img-56360db0ea5e62cc2b32.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-yinian-wanxiang-mv-168s--836607c67a21e65d4a34.mp4",
-      "thumb": "media/img-8836480b4bd8b7105763.jpg",
+      "thumb": "media/img-8836480b4bd8b7105763.webp",
       "model": "MiniMax Music 3 + TypeScript/WebGL2 60fps Engine",
       "params": "1920×1080 · 60fps · Deterministic f.t",
       "status": "已生成"
@@ -194,7 +194,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14幕全切点总览",
-          "src": "media/img-56360db0ea5e62cc2b32.jpg"
+          "src": "media/img-56360db0ea5e62cc2b32.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-yinian-wanxiang-mv-168s--836607c67a21e65d4a34.mp4",
@@ -216,7 +216,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14幕全切点总览",
-          "src": "media/img-56360db0ea5e62cc2b32.jpg"
+          "src": "media/img-56360db0ea5e62cc2b32.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-yinian-wanxiang-mv-168s--836607c67a21e65d4a34.mp4",
@@ -238,7 +238,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14幕全切点总览",
-          "src": "media/img-56360db0ea5e62cc2b32.jpg"
+          "src": "media/img-56360db0ea5e62cc2b32.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-yinian-wanxiang-mv-168s--836607c67a21e65d4a34.mp4",
@@ -260,7 +260,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14幕全切点总览",
-          "src": "media/img-56360db0ea5e62cc2b32.jpg"
+          "src": "media/img-56360db0ea5e62cc2b32.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-yinian-wanxiang-mv-168s--836607c67a21e65d4a34.mp4",
@@ -282,11 +282,11 @@ window.registerProject({
       "refs": [
         {
           "label": "14幕全切点总览",
-          "src": "media/img-56360db0ea5e62cc2b32.jpg"
+          "src": "media/img-56360db0ea5e62cc2b32.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-yinian-wanxiang-mv-168s--836607c67a21e65d4a34.mp4",
-      "thumb": "media/img-8026625ce9c6a260b20a.jpg",
+      "thumb": "media/img-8026625ce9c6a260b20a.webp",
       "model": "MiniMax Music 3 + TypeScript/WebGL2 60fps Engine",
       "params": "1920×1080 · 60fps · Deterministic f.t",
       "status": "已生成"
@@ -304,7 +304,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14幕全切点总览",
-          "src": "media/img-56360db0ea5e62cc2b32.jpg"
+          "src": "media/img-56360db0ea5e62cc2b32.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-yinian-wanxiang-mv-168s--836607c67a21e65d4a34.mp4",
@@ -326,7 +326,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14幕全切点总览",
-          "src": "media/img-56360db0ea5e62cc2b32.jpg"
+          "src": "media/img-56360db0ea5e62cc2b32.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-yinian-wanxiang-mv-168s--836607c67a21e65d4a34.mp4",
@@ -348,7 +348,7 @@ window.registerProject({
       "refs": [
         {
           "label": "14幕全切点总览",
-          "src": "media/img-56360db0ea5e62cc2b32.jpg"
+          "src": "media/img-56360db0ea5e62cc2b32.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/kingtai-yinian-wanxiang-mv-168s--836607c67a21e65d4a34.mp4",

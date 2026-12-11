@@ -67,11 +67,11 @@ window.registerProject({
         },
         {
           "label": "上传参考图",
-          "src": "media/img-19fa5012a8823e8261f0.png"
+          "src": "media/img-19fa5012a8823e8261f0.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-33cb6ebf19ae37718b6f.png"
+          "src": "media/img-33cb6ebf19ae37718b6f.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/metro-duo-recast-27s--58a5c92b72a50aec058f.mp4",

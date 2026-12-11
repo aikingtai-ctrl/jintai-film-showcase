@@ -53,7 +53,7 @@ window.registerProject({
       "id": "CH01",
       "name": "陈默",
       "kind": "人物",
-      "image": "media/img-c5565efce04362d33c1d.png",
+      "image": "media/img-c5565efce04362d33c1d.webp",
       "uses": 6,
       "nodeId": "ubnxjlgHWOU5-IxOwV8Mg",
       "role": "大学老师"
@@ -103,11 +103,11 @@ window.registerProject({
       "refs": [
         {
           "label": "CH01 陈默",
-          "src": "media/img-c5565efce04362d33c1d.png"
+          "src": "media/img-c5565efce04362d33c1d.webp"
         },
         {
           "label": "参考图",
-          "src": "media/img-96ad116b936445db7436.png"
+          "src": "media/img-96ad116b936445db7436.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/please-answer-179s--2f735d55e528833cdc94.mp4",
@@ -139,7 +139,7 @@ window.registerProject({
       "refs": [
         {
           "label": "CH01 陈默",
-          "src": "media/img-c5565efce04362d33c1d.png"
+          "src": "media/img-c5565efce04362d33c1d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/please-answer-179s--fbe0c9268f47933cf45c.mp4",
@@ -171,11 +171,11 @@ window.registerProject({
       "refs": [
         {
           "label": "CH01 陈默",
-          "src": "media/img-c5565efce04362d33c1d.png"
+          "src": "media/img-c5565efce04362d33c1d.webp"
         },
         {
           "label": "参考图",
-          "src": "media/img-a29a676dad0d93f672ad.png"
+          "src": "media/img-a29a676dad0d93f672ad.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/please-answer-179s--c0982de1826701c1d162.mp4",
@@ -207,11 +207,11 @@ window.registerProject({
       "refs": [
         {
           "label": "CH01 陈默",
-          "src": "media/img-c5565efce04362d33c1d.png"
+          "src": "media/img-c5565efce04362d33c1d.webp"
         },
         {
           "label": "参考图",
-          "src": "media/img-4ff92b04ce324d7f0195.png"
+          "src": "media/img-4ff92b04ce324d7f0195.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/please-answer-179s--65bd1010c2c672ad9529.mp4",
@@ -243,11 +243,11 @@ window.registerProject({
       "refs": [
         {
           "label": "CH01 陈默",
-          "src": "media/img-c5565efce04362d33c1d.png"
+          "src": "media/img-c5565efce04362d33c1d.webp"
         },
         {
           "label": "参考图",
-          "src": "media/img-92117157d91ce2d135a9.png"
+          "src": "media/img-92117157d91ce2d135a9.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/please-answer-179s--fccfb68562c715be090f.mp4",
@@ -279,11 +279,11 @@ window.registerProject({
       "refs": [
         {
           "label": "CH01 陈默",
-          "src": "media/img-c5565efce04362d33c1d.png"
+          "src": "media/img-c5565efce04362d33c1d.webp"
         },
         {
           "label": "参考图",
-          "src": "media/img-416bdb12a3c740749353.png"
+          "src": "media/img-416bdb12a3c740749353.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/please-answer-179s--7da4e7155562131e5ff7.mp4",

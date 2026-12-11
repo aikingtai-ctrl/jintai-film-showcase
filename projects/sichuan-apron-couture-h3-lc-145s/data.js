@@ -72,7 +72,7 @@ window.registerProject({
       "name": "四川省服三套高定总卡",
       "role": "川渝围裙高定汇总",
       "look": "三套红黑格纹围裙解构高定全览。",
-      "image": "media/img-5a91fb5df22ad3fbdf11.png",
+      "image": "media/img-5a91fb5df22ad3fbdf11.webp",
       "uses": 4
     },
     {
@@ -80,7 +80,7 @@ window.registerProject({
       "name": "造型一｜荒野黑T极简高定款",
       "role": "荒野极简风母图",
       "look": "修身黑短袖配机能短裤与马丁靴。",
-      "image": "media/img-0ebc45de04108823ac14.png",
+      "image": "media/img-0ebc45de04108823ac14.webp",
       "uses": 4
     },
     {
@@ -88,7 +88,7 @@ window.registerProject({
       "name": "造型二｜省耐儿 SHENEL 西装款",
       "role": "白领结礼服叠红黑围裙",
       "look": "黑色戗驳领礼服内搭四川红黑格纹围裙。",
-      "image": "media/img-2f1a4cea5733529610b9.png",
+      "image": "media/img-2f1a4cea5733529610b9.webp",
       "uses": 4
     },
     {
@@ -96,7 +96,7 @@ window.registerProject({
       "name": "造型三｜巴蜀世家反穿风衣款",
       "role": "长袖罩衣围裙反穿风衣",
       "look": "敞开红黑长袖罩衣营造高定风衣廓形。",
-      "image": "media/img-d9828787340fc4086851.png",
+      "image": "media/img-d9828787340fc4086851.webp",
       "uses": 4
     },
     {
@@ -113,13 +113,13 @@ window.registerProject({
       "id": "REF-01",
       "name": "全片十六镜抽检总表",
       "desc": "覆盖全片 16 个关键时段抽检。",
-      "image": "media/img-b8e527cb226bf652b7b7.jpg"
+      "image": "media/img-b8e527cb226bf652b7b7.webp"
     },
     {
       "id": "REF-02",
       "name": "三套造型 1:1 对比表",
       "desc": "原片图2 vs 成片图1 高定造型还原对比。",
-      "image": "media/img-82dc977a8071db89620d.jpg"
+      "image": "media/img-82dc977a8071db89620d.webp"
     }
   ],
   "shots": [
@@ -135,7 +135,7 @@ window.registerProject({
       "refs": [
         {
           "label": "全片十六镜抽检总表",
-          "src": "media/img-b8e527cb226bf652b7b7.jpg"
+          "src": "media/img-b8e527cb226bf652b7b7.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/sichuan-apron-couture-h3-lc-145s--1f676e5e744c78c6e90e.mp4",
@@ -156,7 +156,7 @@ window.registerProject({
       "refs": [
         {
           "label": "全片十六镜抽检总表",
-          "src": "media/img-b8e527cb226bf652b7b7.jpg"
+          "src": "media/img-b8e527cb226bf652b7b7.webp"
         }
       ],
       "video": "",
@@ -177,7 +177,7 @@ window.registerProject({
       "refs": [
         {
           "label": "全片十六镜抽检总表",
-          "src": "media/img-b8e527cb226bf652b7b7.jpg"
+          "src": "media/img-b8e527cb226bf652b7b7.webp"
         }
       ],
       "video": "",
@@ -198,7 +198,7 @@ window.registerProject({
       "refs": [
         {
           "label": "全片十六镜抽检总表",
-          "src": "media/img-b8e527cb226bf652b7b7.jpg"
+          "src": "media/img-b8e527cb226bf652b7b7.webp"
         }
       ],
       "video": "",
@@ -240,22 +240,22 @@ window.registerProject({
     },
     {
       "name": "四川省服高定大片_00_主角三套高定造型设计定妆总卡.png",
-      "src": "media/img-5a91fb5df22ad3fbdf11.png",
+      "src": "media/img-5a91fb5df22ad3fbdf11.webp",
       "note": "四川省服三套高定总卡"
     },
     {
       "name": "四川省服高定大片_01_造型一_荒野黑T极简高定款_灰底.png",
-      "src": "media/img-0ebc45de04108823ac14.png",
+      "src": "media/img-0ebc45de04108823ac14.webp",
       "note": "造型一｜荒野黑T极简高定款"
     },
     {
       "name": "四川省服高定大片_02_造型二_省耐儿SHENEL黑西装白领结叠穿红黑格纹围裙款_灰底.png",
-      "src": "media/img-2f1a4cea5733529610b9.png",
+      "src": "media/img-2f1a4cea5733529610b9.webp",
       "note": "造型二｜省耐儿 SHENEL 西装款"
     },
     {
       "name": "四川省服高定大片_03_造型三_巴蜀世家BASUCIAGA红黑格纹长袖围裙反穿风衣款_灰底.png",
-      "src": "media/img-d9828787340fc4086851.png",
+      "src": "media/img-d9828787340fc4086851.webp",
       "note": "造型三｜巴蜀世家反穿风衣款"
     },
     {
@@ -265,12 +265,12 @@ window.registerProject({
     },
     {
       "name": "四川省服高定大片_05_全片十六镜抽检总表.jpg",
-      "src": "media/img-b8e527cb226bf652b7b7.jpg",
+      "src": "media/img-b8e527cb226bf652b7b7.webp",
       "note": "全片十六镜抽检总表"
     },
     {
       "name": "四川省服高定大片_06_原片图2vs成片图1_三套造型1比1对比表.jpg",
-      "src": "media/img-82dc977a8071db89620d.jpg",
+      "src": "media/img-82dc977a8071db89620d.webp",
       "note": "三套造型 1:1 对比表"
     }
   ]

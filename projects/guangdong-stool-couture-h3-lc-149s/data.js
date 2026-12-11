@@ -73,7 +73,7 @@ window.registerProject({
       "name": "GDSD 高定造型设计总卡",
       "role": "四视图老钱高定总表",
       "look": "橄榄棕灰麂皮短夹克搭绛艳红丝衬衫与暖驼短裤。",
-      "image": "media/img-cb6251ac89c5012fd008.png",
+      "image": "media/img-cb6251ac89c5012fd008.webp",
       "uses": 4
     },
     {
@@ -81,7 +81,7 @@ window.registerProject({
       "name": "正面全身老钱高定母图",
       "role": "全身全景锚点 (95.83%)",
       "look": "完整保留哑光黑乐福皮鞋与灰红横条中筒袜。",
-      "image": "media/img-9e55eeb8c38e099af12c.png",
+      "image": "media/img-9e55eeb8c38e099af12c.webp",
       "uses": 4
     },
     {
@@ -89,7 +89,7 @@ window.registerProject({
       "name": "侧身柱廊松弛姿态母图",
       "role": "3/4 侧身锚点 (92.78%)",
       "look": "匹配石柱长廊侧步动态。",
-      "image": "media/img-8f4bda6494c199c333f7.png",
+      "image": "media/img-8f4bda6494c199c333f7.webp",
       "uses": 4
     },
     {
@@ -97,7 +97,7 @@ window.registerProject({
       "name": "背侧利落短发廓形母图",
       "role": "背侧防长发残影 (77.18%)",
       "look": "利落黑短发后脑轮廓。",
-      "image": "media/img-da8cf503b73b9fd08974.png",
+      "image": "media/img-da8cf503b73b9fd08974.webp",
       "uses": 4
     },
     {
@@ -105,7 +105,7 @@ window.registerProject({
       "name": "整头颈零裁切正脸特写",
       "role": "特写与 FaceRefine 源图 (97.28%)",
       "look": "1024×1024 零裁切头颈肖像。",
-      "image": "media/img-54bfaf747d9ccfa96e18.png",
+      "image": "media/img-54bfaf747d9ccfa96e18.webp",
       "uses": 4
     }
   ],
@@ -114,13 +114,13 @@ window.registerProject({
       "id": "REF-01",
       "name": "全片十六镜抽检总表",
       "desc": "全片 16 帧替换质感与服装细节检视。",
-      "image": "media/img-5603c6ddb265ef18a51a.jpg"
+      "image": "media/img-5603c6ddb265ef18a51a.webp"
     },
     {
       "id": "REF-02",
       "name": "六大名场面 1:1 对比表",
       "desc": "原片图1 vs 成片图2 六大高光场景逐帧对照。",
-      "image": "media/img-b3308cf44f641e2bf291.jpg"
+      "image": "media/img-b3308cf44f641e2bf291.webp"
     }
   ],
   "shots": [
@@ -136,7 +136,7 @@ window.registerProject({
       "refs": [
         {
           "label": "全片十六镜抽检总表",
-          "src": "media/img-5603c6ddb265ef18a51a.jpg"
+          "src": "media/img-5603c6ddb265ef18a51a.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/guangdong-stool-couture-h3-lc-149s--61da6f5407bb6c60d9dc.mp4",
@@ -157,7 +157,7 @@ window.registerProject({
       "refs": [
         {
           "label": "全片十六镜抽检总表",
-          "src": "media/img-5603c6ddb265ef18a51a.jpg"
+          "src": "media/img-5603c6ddb265ef18a51a.webp"
         }
       ],
       "video": "",
@@ -178,7 +178,7 @@ window.registerProject({
       "refs": [
         {
           "label": "全片十六镜抽检总表",
-          "src": "media/img-5603c6ddb265ef18a51a.jpg"
+          "src": "media/img-5603c6ddb265ef18a51a.webp"
         }
       ],
       "video": "",
@@ -199,7 +199,7 @@ window.registerProject({
       "refs": [
         {
           "label": "全片十六镜抽检总表",
-          "src": "media/img-5603c6ddb265ef18a51a.jpg"
+          "src": "media/img-5603c6ddb265ef18a51a.webp"
         }
       ],
       "video": "",
@@ -241,37 +241,37 @@ window.registerProject({
     },
     {
       "name": "广东省凳高定大片_00_图2主角GDSD高定造型设计定妆总卡.png",
-      "src": "media/img-cb6251ac89c5012fd008.png",
+      "src": "media/img-cb6251ac89c5012fd008.webp",
       "note": "GDSD 高定造型设计总卡"
     },
     {
       "name": "广东省凳高定大片_01_图2正面全身_GDSD意式老钱高定母图_灰底.png",
-      "src": "media/img-9e55eeb8c38e099af12c.png",
+      "src": "media/img-9e55eeb8c38e099af12c.webp",
       "note": "正面全身老钱高定母图"
     },
     {
       "name": "广东省凳高定大片_02_图2侧身柱廊松弛姿态_高定母图_灰底.png",
-      "src": "media/img-8f4bda6494c199c333f7.png",
+      "src": "media/img-8f4bda6494c199c333f7.webp",
       "note": "侧身柱廊松弛姿态母图"
     },
     {
       "name": "广东省凳高定大片_03_图2背侧利落短发廓形_高定母图_灰底.png",
-      "src": "media/img-da8cf503b73b9fd08974.png",
+      "src": "media/img-da8cf503b73b9fd08974.webp",
       "note": "背侧利落短发廓形母图"
     },
     {
       "name": "广东省凳高定大片_04_图2整头颈零裁切正脸特写母图_灰底.png",
-      "src": "media/img-54bfaf747d9ccfa96e18.png",
+      "src": "media/img-54bfaf747d9ccfa96e18.webp",
       "note": "整头颈零裁切正脸特写"
     },
     {
       "name": "广东省凳高定大片_05_全片十六镜抽检总表.jpg",
-      "src": "media/img-5603c6ddb265ef18a51a.jpg",
+      "src": "media/img-5603c6ddb265ef18a51a.webp",
       "note": "全片十六镜抽检总表"
     },
     {
       "name": "广东省凳高定大片_06_原片图1vs成片图2_六大名场面1比1对比表.jpg",
-      "src": "media/img-b3308cf44f641e2bf291.jpg",
+      "src": "media/img-b3308cf44f641e2bf291.webp",
       "note": "六大名场面 1:1 对比表"
     }
   ]

@@ -37,7 +37,7 @@ window.registerProject({
       "id": "图3长者｜原片图2",
       "name": "图3长者｜原片图2",
       "kind": "人物",
-      "image": "media/img-eff28bb0260f04d1626e.png",
+      "image": "media/img-eff28bb0260f04d1626e.webp",
       "uses": 0,
       "nodeId": "cy6gEW9ladnRT3m6czb83"
     },
@@ -45,7 +45,7 @@ window.registerProject({
       "id": "图4青年｜原片图1",
       "name": "图4青年｜原片图1",
       "kind": "人物",
-      "image": "media/img-ee581501bd5f28f1d92d.png",
+      "image": "media/img-ee581501bd5f28f1d92d.webp",
       "uses": 0,
       "nodeId": "bPzLOzlhUqYU7myRAMvj9"
     }
@@ -83,11 +83,11 @@ window.registerProject({
       "refs": [
         {
           "label": "上传参考图",
-          "src": "media/img-19278e0b00f3c4d5bc9f.png"
+          "src": "media/img-19278e0b00f3c4d5bc9f.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-fde6dcaee91711aff23a.png"
+          "src": "media/img-fde6dcaee91711aff23a.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/success-father-recast-30s--9ff7311dc27931971785.mp4",

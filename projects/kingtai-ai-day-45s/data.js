@@ -60,13 +60,13 @@ window.registerProject({
     {
       "id": "QA01",
       "name": "九镜终片验收图",
-      "image": "media/img-a6395f8585c45dd2c1fc.jpg",
+      "image": "media/img-a6395f8585c45dd2c1fc.webp",
       "desc": "终片各镜的抽帧核验图。"
     },
     {
       "id": "QA02",
       "name": "H3 五镜一致性图",
-      "image": "media/img-c86268cba57b81f363c8.jpg",
+      "image": "media/img-c86268cba57b81f363c8.webp",
       "desc": "五个 H3 镜头的角色一致性核验图。"
     }
   ],
@@ -88,7 +88,7 @@ window.registerProject({
       "refs": [
         {
           "label": "九镜终片验收图",
-          "src": "media/img-a6395f8585c45dd2c1fc.jpg"
+          "src": "media/img-a6395f8585c45dd2c1fc.webp"
         }
       ],
       "status": "原生 H3 生成片段；终片另加旁白、字幕和音乐。"
@@ -110,7 +110,7 @@ window.registerProject({
       "refs": [
         {
           "label": "九镜终片验收图",
-          "src": "media/img-a6395f8585c45dd2c1fc.jpg"
+          "src": "media/img-a6395f8585c45dd2c1fc.webp"
         }
       ],
       "status": "Playwright 代码动效片段；没有文本生视频提示词或 seed。"
@@ -132,7 +132,7 @@ window.registerProject({
       "refs": [
         {
           "label": "九镜终片验收图",
-          "src": "media/img-a6395f8585c45dd2c1fc.jpg"
+          "src": "media/img-a6395f8585c45dd2c1fc.webp"
         }
       ],
       "status": "原生 H3 生成片段；终片另加旁白、字幕和音乐。"
@@ -154,7 +154,7 @@ window.registerProject({
       "refs": [
         {
           "label": "九镜终片验收图",
-          "src": "media/img-a6395f8585c45dd2c1fc.jpg"
+          "src": "media/img-a6395f8585c45dd2c1fc.webp"
         }
       ],
       "status": "Playwright 代码动效片段；没有文本生视频提示词或 seed。"
@@ -176,7 +176,7 @@ window.registerProject({
       "refs": [
         {
           "label": "九镜终片验收图",
-          "src": "media/img-a6395f8585c45dd2c1fc.jpg"
+          "src": "media/img-a6395f8585c45dd2c1fc.webp"
         }
       ],
       "status": "原生 H3 生成片段；终片另加旁白、字幕和音乐。"
@@ -198,7 +198,7 @@ window.registerProject({
       "refs": [
         {
           "label": "九镜终片验收图",
-          "src": "media/img-a6395f8585c45dd2c1fc.jpg"
+          "src": "media/img-a6395f8585c45dd2c1fc.webp"
         }
       ],
       "status": "Playwright 代码动效片段；没有文本生视频提示词或 seed。"
@@ -220,7 +220,7 @@ window.registerProject({
       "refs": [
         {
           "label": "九镜终片验收图",
-          "src": "media/img-a6395f8585c45dd2c1fc.jpg"
+          "src": "media/img-a6395f8585c45dd2c1fc.webp"
         }
       ],
       "status": "原生 H3 生成片段；终片另加旁白、字幕和音乐。"
@@ -242,7 +242,7 @@ window.registerProject({
       "refs": [
         {
           "label": "九镜终片验收图",
-          "src": "media/img-a6395f8585c45dd2c1fc.jpg"
+          "src": "media/img-a6395f8585c45dd2c1fc.webp"
         }
       ],
       "status": "原生 H3 生成片段；终片另加旁白、字幕和音乐。"
@@ -264,7 +264,7 @@ window.registerProject({
       "refs": [
         {
           "label": "九镜终片验收图",
-          "src": "media/img-a6395f8585c45dd2c1fc.jpg"
+          "src": "media/img-a6395f8585c45dd2c1fc.webp"
         }
       ],
       "status": "Playwright 代码动效片段；没有文本生视频提示词或 seed。"

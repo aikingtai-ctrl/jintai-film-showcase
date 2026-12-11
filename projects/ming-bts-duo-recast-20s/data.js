@@ -69,7 +69,7 @@ window.registerProject({
         },
         {
           "label": "上传参考图",
-          "src": "media/img-d36f779e9f14215cee27.png"
+          "src": "media/img-d36f779e9f14215cee27.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/ming-bts-duo-recast-20s--6ea255cb02fb157f46e7.mp4",

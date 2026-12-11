@@ -74,19 +74,19 @@ window.registerProject({
         },
         {
           "label": "上传参考图",
-          "src": "media/img-3dea84ae2103b4d84c71.png"
+          "src": "media/img-3dea84ae2103b4d84c71.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-336f8bfa62b00cae6bac.png"
+          "src": "media/img-336f8bfa62b00cae6bac.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-9c1f7a91bd0b76f9de77.png"
+          "src": "media/img-9c1f7a91bd0b76f9de77.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-d7e4d835d6edac17519b.png"
+          "src": "media/img-d7e4d835d6edac17519b.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/token-god-recast-146s--d95734b65a6d77245d95.mp4",
@@ -122,11 +122,11 @@ window.registerProject({
         },
         {
           "label": "上传参考图",
-          "src": "media/img-ae16634b53ae5a9c85a6.png"
+          "src": "media/img-ae16634b53ae5a9c85a6.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-dad83e216eec6b1219f2.png"
+          "src": "media/img-dad83e216eec6b1219f2.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/token-god-recast-146s--ec1320a2e8b5ff672322.mp4",
@@ -162,7 +162,7 @@ window.registerProject({
         },
         {
           "label": "上传参考图",
-          "src": "media/img-4a97ad198d7d07ec355d.png"
+          "src": "media/img-4a97ad198d7d07ec355d.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/token-god-recast-146s--b09f8fecb1dc4c654088.mp4",
@@ -198,15 +198,15 @@ window.registerProject({
         },
         {
           "label": "上传参考图",
-          "src": "media/img-7a24945773697409d6c8.png"
+          "src": "media/img-7a24945773697409d6c8.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-0636164295497170d17d.png"
+          "src": "media/img-0636164295497170d17d.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-341a95beb58ee2c1d6e5.png"
+          "src": "media/img-341a95beb58ee2c1d6e5.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/token-god-recast-146s--0ab80dd216f4df9203c7.mp4",
@@ -242,11 +242,11 @@ window.registerProject({
         },
         {
           "label": "上传参考图",
-          "src": "media/img-e5267622e97e0098582b.png"
+          "src": "media/img-e5267622e97e0098582b.webp"
         },
         {
           "label": "上传参考图",
-          "src": "media/img-a0d26fa5e1722cc75631.png"
+          "src": "media/img-a0d26fa5e1722cc75631.webp"
         }
       ],
       "video": "https://github.com/aikingtai-ctrl/jintai-film-showcase/releases/download/media-v1/token-god-recast-146s--07cf2405288ef803b352.mp4",

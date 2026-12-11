@@ -50,13 +50,13 @@ window.registerProject({
     {
       "id": "QA01",
       "name": "屏幕录制2026-11-24_05_全片原片vs成片16拍1比1对比质检总表_V4",
-      "image": "media/img-e74ddc4c0690d148772d.jpg",
+      "image": "media/img-e74ddc4c0690d148772d.webp",
       "desc": "V4 终版验收图卡；来源与哈希见本地账本。"
     },
     {
       "id": "QA02",
       "name": "屏幕录制2026-11-24_06_面部表情光色融合与群舞隔离及硬切接缝专项核验板_V4",
-      "image": "media/img-06d15745ee48c38675c3.jpg",
+      "image": "media/img-06d15745ee48c38675c3.webp",
       "desc": "V4 终版验收图卡；来源与哈希见本地账本。"
     }
   ],
@@ -77,7 +77,7 @@ window.registerProject({
       "refs": [
         {
           "label": "屏幕录制2026-11-24_05_全片原片vs成片16拍1比1对比质检总表_V4",
-          "src": "media/img-e74ddc4c0690d148772d.jpg"
+          "src": "media/img-e74ddc4c0690d148772d.webp"
         }
       ]
     },
@@ -97,7 +97,7 @@ window.registerProject({
       "refs": [
         {
           "label": "屏幕录制2026-11-24_05_全片原片vs成片16拍1比1对比质检总表_V4",
-          "src": "media/img-e74ddc4c0690d148772d.jpg"
+          "src": "media/img-e74ddc4c0690d148772d.webp"
         }
       ]
     },
@@ -117,7 +117,7 @@ window.registerProject({
       "refs": [
         {
           "label": "屏幕录制2026-11-24_05_全片原片vs成片16拍1比1对比质检总表_V4",
-          "src": "media/img-e74ddc4c0690d148772d.jpg"
+          "src": "media/img-e74ddc4c0690d148772d.webp"
         }
       ]
     },
@@ -137,7 +137,7 @@ window.registerProject({
       "refs": [
         {
           "label": "屏幕录制2026-11-24_05_全片原片vs成片16拍1比1对比质检总表_V4",
-          "src": "media/img-e74ddc4c0690d148772d.jpg"
+          "src": "media/img-e74ddc4c0690d148772d.webp"
         }
       ]
     }

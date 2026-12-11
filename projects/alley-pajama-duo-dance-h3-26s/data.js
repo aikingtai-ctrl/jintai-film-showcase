@@ -74,8 +74,8 @@ window.registerProject({
       "name": "前排 C 位主舞 · 图二眼镜男士",
       "role": "前排主舞",
       "look": "黑短发、银色细金属框眼镜；穿酒红色牡丹暗纹白滚边宽松长袖丝绵睡衣套装与酒红格子棉拖鞋。",
-      "image": "media/img-58306e128b9108103db6.png",
-      "ref": "media/img-0b0e576a5df71ec88521.png",
+      "image": "media/img-58306e128b9108103db6.webp",
+      "ref": "media/img-0b0e576a5df71ec88521.webp",
       "uses": 3
     },
     {
@@ -83,8 +83,8 @@ window.registerProject({
       "name": "左后侧伴舞 · 图一青年男士",
       "role": "左后伴舞",
       "look": "蓬松纹理黑短发、干净无须；穿藏青与墨绿大格纹白滚边长袖纯棉睡衣套装与深藏青棉拖鞋。",
-      "image": "media/img-deed1c06693c902af16c.png",
-      "ref": "media/img-3aeaca34f2ce20dd3c24.png",
+      "image": "media/img-deed1c06693c902af16c.webp",
+      "ref": "media/img-3aeaca34f2ce20dd3c24.webp",
       "uses": 3
     }
   ],
@@ -93,7 +93,7 @@ window.registerProject({
       "id": "SCN-ALLEY",
       "name": "北方老胡同双人首帧定妆目标板",
       "desc": "基于无人胡同干净底板与双人 #808080 母图合成的零原片像素首帧锚点。",
-      "image": "media/img-879f76cc6369f4e1dce9.png",
+      "image": "media/img-879f76cc6369f4e1dce9.webp",
       "uses": 3
     }
   ],
@@ -102,13 +102,13 @@ window.registerProject({
       "id": "QC-10",
       "name": "H3 成片十帧全时段抽检表",
       "desc": "覆盖 0–26 秒及两处分段接缝的双人身份与舞步核验表。",
-      "image": "media/img-e755709ff5d2c0c86f8a.jpg"
+      "image": "media/img-e755709ff5d2c0c86f8a.webp"
     },
     {
       "id": "QC-V1V2",
       "name": "V1 贴图感修复前后光影对比表",
       "desc": "V1 贴图感瑕疵 vs V2 自然日光立体光影精修对照核验。",
-      "image": "media/img-01bc2637427a4ba9a9c0.jpg"
+      "image": "media/img-01bc2637427a4ba9a9c0.webp"
     }
   ],
   "shots": [
@@ -124,7 +124,7 @@ window.registerProject({
       "refs": [
         {
           "label": "双人首帧目标板",
-          "src": "media/img-879f76cc6369f4e1dce9.png"
+          "src": "media/img-879f76cc6369f4e1dce9.webp"
         },
         {
           "label": "抖音原片参考",
@@ -149,11 +149,11 @@ window.registerProject({
       "refs": [
         {
           "label": "主舞造型卡",
-          "src": "media/img-58306e128b9108103db6.png"
+          "src": "media/img-58306e128b9108103db6.webp"
         },
         {
           "label": "伴舞造型卡",
-          "src": "media/img-deed1c06693c902af16c.png"
+          "src": "media/img-deed1c06693c902af16c.webp"
         }
       ],
       "video": "",
@@ -174,7 +174,7 @@ window.registerProject({
       "refs": [
         {
           "label": "十帧抽检表",
-          "src": "media/img-e755709ff5d2c0c86f8a.jpg"
+          "src": "media/img-e755709ff5d2c0c86f8a.webp"
         }
       ],
       "video": "",
@@ -216,22 +216,22 @@ window.registerProject({
     },
     {
       "name": "01_前排主舞_眼镜男士_睡衣造型定妆卡.png",
-      "src": "media/img-58306e128b9108103db6.png",
+      "src": "media/img-58306e128b9108103db6.webp",
       "note": "前排主舞定妆卡"
     },
     {
       "name": "02_侧后伴舞_青年男士_睡衣造型定妆卡.png",
-      "src": "media/img-deed1c06693c902af16c.png",
+      "src": "media/img-deed1c06693c902af16c.webp",
       "note": "左后伴舞定妆卡"
     },
     {
       "name": "04_双人睡衣呲牙舞_H3成片十帧抽检表.jpg",
-      "src": "media/img-e755709ff5d2c0c86f8a.jpg",
+      "src": "media/img-e755709ff5d2c0c86f8a.webp",
       "note": "成片十帧抽检表"
     },
     {
       "name": "05_V1贴图感修复前后光影对比表.jpg",
-      "src": "media/img-01bc2637427a4ba9a9c0.jpg",
+      "src": "media/img-01bc2637427a4ba9a9c0.webp",
       "note": "V1/V2 光影精修对比表"
     }
   ]

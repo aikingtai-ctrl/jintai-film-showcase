@@ -81,7 +81,7 @@ window.registerProject({
       "id": "QC-BOARD",
       "name": "V2 逐帧验收板",
       "desc": "QC_01：360° 闭环与三处接缝通过；15.000 秒、1920×1080、24 fps、360 帧、AAC 48 kHz 双声道，ffmpeg -xerror rc=0。",
-      "image": "media/img-5986ae76b4ba122b1d06.jpg"
+      "image": "media/img-5986ae76b4ba122b1d06.webp"
     }
   ],
   "shots": [
